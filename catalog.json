@@ -1,1 +1,61 @@
-
+{
+  "catalogVersion": 2,
+  "packs": [
+    {
+      "id": "504_essential_words",
+      "titleEnglish": "504 Absolutely Essential Words",
+      "titlePersian": "۵۰۴ واژه کاملاً ضروری (۴۲ درس کامل)",
+      "descriptionPersian": "تمام ۴۲ درس مرتب‌شده کتاب ۵۰۴ واژه ضروری (۵۰۴ لغت کامل) با معنی دقیق فارسی و مثال انگلیسی برای یادگیری مرحله‌به‌مرحله در بخش درس‌ها.",
+      "category": "504",
+      "level": "intermediate",
+      "wordCount": 504,
+      "version": 2,
+      "deckName": "۵۰۴ واژه ضروری",
+      "deckDescription": "دوره کامل ۴۲ درسی کتاب 504 Absolutely Essential Words",
+      "file": "packs/504_essential_words.json",
+      "isBuiltInReady": false
+    },
+    {
+      "id": "aef_starter_1_vocab",
+      "titleEnglish": "American English File Starter & Book 1",
+      "titlePersian": "دوره واژگان American English File (مبتدی و جلد ۱)",
+      "descriptionPersian": "۶ درس طبقه‌بندی‌شده شامل واژگان و عبارات کاربردی کتاب‌های Starter و Book 1 همراه با توضیحات فارسی، مثال و ترجمه کامل جملات.",
+      "category": "aef",
+      "level": "beginner",
+      "wordCount": 72,
+      "version": 2,
+      "deckName": "AEF Starter & 1",
+      "deckDescription": "دوره ۶ درسی واژگان پایه American English File (Starter و جلد ۱)",
+      "file": "packs/aef_starter_1_vocab.json",
+      "isBuiltInReady": false
+    },
+    {
+      "id": "aef_2_3_vocab",
+      "titleEnglish": "American English File Books 2 & 3",
+      "titlePersian": "دوره واژگان American English File (جلد ۲ و ۳)",
+      "descriptionPersian": "۷ درس ساختاریافته از کتاب‌های ۲ و ۳ شامل سفر، رستوران، مسکن، آداب معاشرت و کار با توضیح گرامر/کاربرد و مثال دوزبانه.",
+      "category": "aef",
+      "level": "intermediate",
+      "wordCount": 72,
+      "version": 2,
+      "deckName": "AEF 2 & 3",
+      "deckDescription": "دوره ۷ درسی واژگان متوسط American English File (جلد ۲ و ۳)",
+      "file": "packs/aef_2_3_vocab.json",
+      "isBuiltInReady": false
+    },
+    {
+      "id": "aef_4_5_vocab",
+      "titleEnglish": "American English File Books 4 & 5",
+      "titlePersian": "دوره واژگان American English File (جلد ۴ و ۵)",
+      "descriptionPersian": "۷ درس پیشرفته از کتاب‌های ۴ و ۵ شامل مصاحبه شغلی، استدلال، رسانه، کنایه و مکاتبات حرفه‌ای با توضیحات کاربردی و مثال دوزبانه.",
+      "category": "aef",
+      "level": "advanced",
+      "wordCount": 72,
+      "version": 2,
+      "deckName": "AEF 4 & 5",
+      "deckDescription": "دوره ۷ درسی واژگان پیشرفته American English File (جلد ۴ و ۵)",
+      "file": "packs/aef_4_5_vocab.json",
+      "isBuiltInReady": false
+    }
+  ]
+}
