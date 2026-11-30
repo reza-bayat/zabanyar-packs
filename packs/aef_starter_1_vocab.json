@@ -1,0 +1,241 @@
+{
+  "github_aef_starter_1_vocab": {
+    "title": "American English File • Starter & Book 1",
+    "days": {
+      "Lesson 01 • Starter: Introductions & Basics": {
+        "parts": {
+          "Part 01 - Everyday Items & Terms": {
+            "items": [
+              {"english": "Spell", "persian": "هجی کردن حروف یک کلمه", "type": "word", "level": "beginner", "tags": ["aef", "starter", "introductions"], "explanation": "برای پرسیدن املای درست اسم یا کلمات کاربرد دارد."},
+              {"english": "Wallet", "persian": "کیف پول جیبی", "type": "word", "level": "beginner", "tags": ["aef", "starter", "objects"], "explanation": "کیف پول کوچک برای کارت بانکی و اسکناس."},
+              {"english": "Headphones", "persian": "هدفون", "type": "word", "level": "beginner", "tags": ["aef", "starter", "objects"], "explanation": "همیشه به‌صورت جمع (با s) به‌کار می‌رود."},
+              {"english": "Sunglasses", "persian": "عینک آفتابی", "type": "word", "level": "beginner", "tags": ["aef", "starter", "objects"], "explanation": "مثل glasses همیشه به‌شکل جمع استفاده می‌شود."},
+              {"english": "Umbrella", "persian": "چتر", "type": "word", "level": "beginner", "tags": ["aef", "starter", "objects"], "explanation": "چون با حرف صدادار شروع می‌شود، قبل از آن از an استفاده می‌کنیم (an umbrella)."}
+            ],
+            "examples": [
+              {"english": "How do you spell your last name?", "persian": "نام خانوادگی خودتان را چطور هجی می‌کنید؟"},
+              {"english": "I keep my ID card inside my wallet.", "persian": "کارت شناسایی‌ام را داخل کیف پولم نگه می‌دارم."},
+              {"english": "Are these your headphones on the desk?", "persian": "آیا این هدفونِ روی میز مال شماست؟"},
+              {"english": "Don't forget your sunglasses today.", "persian": "امروز عینک آفتابی‌تان را فراموش نکنید."},
+              {"english": "Take an umbrella; it might rain.", "persian": "یک چتر بردار؛ ممکن است باران ببارد."}
+            ]
+          },
+          "Part 02 - Practical Introductions": {
+            "items": [
+              {"english": "Nice to meet you", "persian": "از آشنایی با شما خوشوقتم", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "greetings"], "explanation": "عبارت مودبانه و رایج در اولین برخورد و معرفی."},
+              {"english": "Where are you from?", "persian": "اهل کجا هستید؟", "type": "sentence", "level": "beginner", "tags": ["aef", "starter", "greetings"], "explanation": "در پاسخ معمولاً می‌گوییم I'm from..."},
+              {"english": "First name", "persian": "نام کوچک", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "introductions"], "explanation": "در فرم‌های ثبت‌نام و معرفی رسمی به کار می‌رود."},
+              {"english": "Last name", "persian": "نام خانوادگی", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "introductions"], "explanation": "در انگلیسی بریتانیایی گاهی surname نیز گفته می‌شود."},
+              {"english": "Phone number", "persian": "شماره تلفن", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "introductions"], "explanation": "شماره‌ها در مکالمه انگلیسی معمولاً تک‌رقمی خوانده می‌شوند."}
+            ],
+            "examples": [
+              {"english": "Hi, I'm Sara. Nice to meet you!", "persian": "سلام، من سارا هستم. از آشنایی با شما خوشبختم!"},
+              {"english": "Where are you from? I'm from Shiraz.", "persian": "اهل کجا هستید؟ من اهل شیراز هستم."},
+              {"english": "My first name is Reza.", "persian": "نام کوچک من رضا است."},
+              {"english": "Please write your last name on the form.", "persian": "لطفاً نام خانوادگی خود را روی فرم بنویسید."},
+              {"english": "What's your phone number?", "persian": "شماره تلفن شما چیست؟"}
+            ]
+          }
+        }
+      },
+      "Lesson 02 • Starter: Travel & Telling Time": {
+        "parts": {
+          "Part 01 - Tickets & Money": {
+            "items": [
+              {"english": "Credit card", "persian": "کارت اعتباری", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "shopping"], "explanation": "پرداخت با کارت را با عبارت pay by credit card بیان می‌کنیم."},
+              {"english": "Receipt", "persian": "رسید خرید", "type": "word", "level": "beginner", "tags": ["aef", "starter", "shopping"], "explanation": "تلفظ حرف p در این کلمه خوانده نمی‌شود (/rɪˈsiːt/)."},
+              {"english": "One-way ticket", "persian": "بلیت یک‌طرفه", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "travel"], "explanation": "در انگلیسی بریتانیایی به آن single ticket می‌گویند."},
+              {"english": "Round-trip ticket", "persian": "بلیت رفت‌وبرگشت", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "travel"], "explanation": "در انگلیسی بریتانیایی معادل return ticket است."},
+              {"english": "Track", "persian": "سکو یا ریل حرکت قطار", "type": "word", "level": "beginner", "tags": ["aef", "starter", "travel"], "explanation": "در ایستگاه قطار آمریکا برای شماره ریل/سکو استفاده می‌شود."},
+              {"english": "Quarter after", "persian": "یک ربع گذشته از", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "time"], "explanation": "برای بیان زمان مثلاً ساعت ۳:۱۵ به کار می‌رود."},
+              {"english": "Half past", "persian": "ساعت و نیم", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "time"], "explanation": "برای بیان ساعت و سی دقیقه مثل half past eight استفاده می‌شود."}
+            ],
+            "examples": [
+              {"english": "Can I pay by credit card?", "persian": "آیا می‌توانم با کارت اعتباری پرداخت کنم؟"},
+              {"english": "Would you like your receipt in the bag?", "persian": "آیا می‌خواهید رسیدتان را داخل کیسه بگذارم؟"},
+              {"english": "I need a one-way ticket to Boston.", "persian": "یک بلیت یک‌طرفه به مقصد بوستون می‌خواهم."},
+              {"english": "A round-trip ticket saves money.", "persian": "خرید بلیت رفت‌وبرگشت در هزینه صرفه‌جویی می‌کند."},
+              {"english": "The train leaves from track four.", "persian": "قطار از سکوی شماره چهار حرکت می‌کند."},
+              {"english": "It's a quarter after three.", "persian": "ساعت سه و ربع است."},
+              {"english": "The class starts at half past eight.", "persian": "کلاس ساعت هشت و نیم شروع می‌شود."}
+            ]
+          }
+        }
+      },
+      "Lesson 03 • Starter: Daily Routine & Weather": {
+        "parts": {
+          "Part 01 - Meals & Weather": {
+            "items": [
+              {"english": "Waiter", "persian": "پیشخدمت آقا", "type": "word", "level": "beginner", "tags": ["aef", "starter", "restaurant"], "explanation": "در رستوران برای سفارش دادن غذا و نوشیدنی."},
+              {"english": "Breakfast", "persian": "صبحانه", "type": "word", "level": "beginner", "tags": ["aef", "starter", "food"], "explanation": "با فعل have استفاده می‌شود: have breakfast."},
+              {"english": "Dinner", "persian": "شام", "type": "word", "level": "beginner", "tags": ["aef", "starter", "food"], "explanation": "وعده اصلی عصر/شب: have dinner / eat dinner."},
+              {"english": "Weekdays", "persian": "روزهای کاری هفته", "type": "word", "level": "beginner", "tags": ["aef", "starter", "routine"], "explanation": "با حرف اضافه on می‌آید: on weekdays."},
+              {"english": "Usually", "persian": "معمولاً", "type": "word", "level": "beginner", "tags": ["aef", "starter", "frequency"], "explanation": "قید تکرار که قبل از فعل اصلی و بعد از افعال to be می‌آید."},
+              {"english": "Hardly ever", "persian": "به‌ندرت / تقریباً هیچ‌وقت", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "frequency"], "explanation": "معنای منفی دارد و با فعل مثبت استفاده می‌شود."},
+              {"english": "Rainy", "persian": "بارانی", "type": "word", "level": "beginner", "tags": ["aef", "starter", "weather"], "explanation": "صفت آب‌وهوایی برای توصیف هوای بارانی."},
+              {"english": "Sunny", "persian": "آفتابی", "type": "word", "level": "beginner", "tags": ["aef", "starter", "weather"], "explanation": "صفت آب‌وهوایی به معنی پرنور و آفتابی."},
+              {"english": "Cloudy", "persian": "ابری", "type": "word", "level": "beginner", "tags": ["aef", "starter", "weather"], "explanation": "برای توصیف آسمانی که با ابر پوشیده شده است."}
+            ],
+            "examples": [
+              {"english": "Ask the waiter for the menu.", "persian": "از پیشخدمت بخواهید منو را بیاورد."},
+              {"english": "We usually have tea and cheese for breakfast.", "persian": "ما معمولاً برای صبحانه چای و پنیر می‌خوریم."},
+              {"english": "What time do you eat dinner?", "persian": "ساعت چند شام می‌خورید؟"},
+              {"english": "I take the bus on weekdays.", "persian": "من در روزهای کاری هفته با اتوبوس می‌روم."},
+              {"english": "She usually drinks black coffee.", "persian": "او معمولاً قهوه تلخ می‌نوشد."},
+              {"english": "We hardly ever eat fast food.", "persian": "ما تقریباً هیچ‌وقت فست‌فود نمی‌خوریم."},
+              {"english": "It's a cold and rainy afternoon.", "persian": "بعدازظهر سرد و بارانی است."},
+              {"english": "Tomorrow will be warm and sunny.", "persian": "فردا هوا گرم و آفتابی خواهد بود."},
+              {"english": "The sky is cloudy this morning.", "persian": "امروز صبح آسمان ابری است."}
+            ]
+          },
+          "Part 02 - Daily Actions": {
+            "items": [
+              {"english": "Get up", "persian": "از خواب بیدار شدن و برخاستن", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "routine"], "explanation": "wake up یعنی بیدار شدن و get up یعنی از رختخواب بلند شدن."},
+              {"english": "Take a shower", "persian": "دوش گرفتن", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "routine"], "explanation": "در انگلیسی آمریکایی با take و در بریتانیایی با have به‌کار می‌رود."},
+              {"english": "Go to bed", "persian": "به رختخواب رفتن", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "routine"], "explanation": "بدون حرف تعریف the استفاده می‌شود (go to bed، نه go to the bed)."},
+              {"english": "Watch TV", "persian": "تلویزیون تماشا کردن", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "free_time"], "explanation": "عبارت پرکاربرد اوقات فراغت بدون نیاز به the."},
+              {"english": "Listen to music", "persian": "به موسیقی گوش دادن", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "free_time"], "explanation": "فعل listen همیشه پیش از مفعول به حرف اضافه to نیاز دارد."},
+              {"english": "Go shopping", "persian": "به خرید رفتن", "type": "phrase", "level": "beginner", "tags": ["aef", "starter", "free_time"], "explanation": "ساختار go + فعل-ing برای فعالیت‌های تفریحی و خرید."}
+            ],
+            "examples": [
+              {"english": "I get up at six thirty every morning.", "persian": "من هر روز صبح ساعت شش و نیم از خواب بلند می‌شوم."},
+              {"english": "I take a shower before work.", "persian": "قبل از سر کار رفتن دوش می‌گیرم."},
+              {"english": "Try to go to bed before eleven.", "persian": "سعی کن قبل از ساعت یازده بخوابی."},
+              {"english": "They watch TV after dinner.", "persian": "آن‌ها بعد از شام تلویزیون تماشا می‌کنند."},
+              {"english": "I listen to music on the train.", "persian": "من در قطار به موسیقی گوش می‌دهم."},
+              {"english": "Let's go shopping on Saturday.", "persian": "بیا روز شنبه به خرید برویم."}
+            ]
+          }
+        }
+      },
+      "Lesson 04 • AEF 1: Hotel, Café & Jobs": {
+        "parts": {
+          "Part 01 - Hospitality & Jobs": {
+            "items": [
+              {"english": "Reservation", "persian": "رزرو قبلی (هتل یا رستوران)", "type": "word", "level": "beginner", "tags": ["aef", "book1", "hotel"], "explanation": "همراه با افعال make یا have به‌کار می‌رود: make a reservation."},
+              {"english": "Jet-lagged", "persian": "خسته از اختلاف ساعت پرواز", "type": "word", "level": "beginner", "tags": ["aef", "book1", "travel"], "explanation": "خستگی پس از سفرهای هوایی طولانی بین مناطق زمانی مختلف."},
+              {"english": "Accountant", "persian": "حسابدار", "type": "word", "level": "beginner", "tags": ["aef", "book1", "jobs"], "explanation": "قبل از شغل‌ها در انگلیسی حتماً از a یا an استفاده می‌کنیم."},
+              {"english": "Nurse", "persian": "پرستار", "type": "word", "level": "beginner", "tags": ["aef", "book1", "jobs"], "explanation": "شغل درمانی در بیمارستان یا کلینیک."},
+              {"english": "Engineer", "persian": "مهندس", "type": "word", "level": "beginner", "tags": ["aef", "book1", "jobs"], "explanation": "با حرف تعریف an می‌آید: an engineer."},
+              {"english": "Journalist", "persian": "روزنامه‌نگار", "type": "word", "level": "beginner", "tags": ["aef", "book1", "jobs"], "explanation": "فردی که برای نشریات یا رسانه‌ها گزارش و مقاله می‌نویسد."}
+            ],
+            "examples": [
+              {"english": "I have a reservation under the name Ali.", "persian": "من یک رزرو به نام علی دارم."},
+              {"english": "I felt jet-lagged after flying to London.", "persian": "بعد از پرواز به لندن به دلیل اختلاف ساعت احساس خستگی می‌کردم."},
+              {"english": "My sister works as an accountant.", "persian": "خواهرم به‌عنوان حسابدار کار می‌کند."},
+              {"english": "The nurse checked my blood pressure.", "persian": "پرستار فشار خون مرا چک کرد."},
+              {"english": "He is a software engineer.", "persian": "او مهندس نرم‌افزار است."},
+              {"english": "A journalist wrote an article about the city.", "persian": "یک روزنامه‌نگار مقاله‌ای درباره شهر نوشت."}
+            ]
+          },
+          "Part 02 - Practical Hotel & Café Phrases": {
+            "items": [
+              {"english": "Check in", "persian": "ثبت ورود و تحویل اتاق", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "hotel"], "explanation": "برای ورود به هتل یا تحویل بار در فرودگاه استفاده می‌شود."},
+              {"english": "Check out", "persian": "تسویه حساب و تحویل اتاق هنگام خروج", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "hotel"], "explanation": "مقابل check in هنگام ترک هتل است."},
+              {"english": "To go / Take away", "persian": "سفارش بیرون‌بر", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "cafe"], "explanation": "در آمریکا to go و در بریتانیا take away رایج است."},
+              {"english": "For here", "persian": "برای میل کردن در محل کافه", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "cafe"], "explanation": "در کافه‌ها در پاسخ به سوال For here or to go? استفاده می‌شود."},
+              {"english": "Is this seat free?", "persian": "آیا این صندلی خالی است؟", "type": "sentence", "level": "beginner", "tags": ["aef", "book1", "cafe"], "explanation": "سوال مودبانه برای نشستن روی صندلی خالی در کافه یا قطار."},
+              {"english": "In person", "persian": "به‌صورت حضوری", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "communication"], "explanation": "دیدار رودررو در مقابل تماس تلفنی یا آنلاین."}
+            ],
+            "examples": [
+              {"english": "What time can we check in at the hotel?", "persian": "ساعت چند می‌توانیم در هتل اتاق را تحویل بگیریم؟"},
+              {"english": "Checkout time is twelve noon.", "persian": "زمان تحویل دادن اتاق هنگام خروج ساعت ۱۲ ظهر است."},
+              {"english": "One medium latte to go, please.", "persian": "لطفاً یک لاته متوسط بیرون‌بر بدهید."},
+              {"english": "Is your tea for here or to go?", "persian": "چای‌تان را اینجا میل می‌کنید یا بیرون‌بر باشد؟"},
+              {"english": "Excuse me, is this seat free?", "persian": "ببخشید، آیا این صندلی خالی است؟"},
+              {"english": "It's nice to meet you in person.", "persian": "خوشحالم که حضوری با شما آشنا می‌شوم."}
+            ]
+          }
+        }
+      },
+      "Lesson 05 • AEF 1: Family & Giving Directions": {
+        "parts": {
+          "Part 01 - Extended Family": {
+            "items": [
+              {"english": "Nephew", "persian": "پسرخواهر یا پسربرادر", "type": "word", "level": "beginner", "tags": ["aef", "book1", "family"], "explanation": "حروف ph در این کلمه صدای «ف» می‌دهند (/ˈnef.juː/)."},
+              {"english": "Niece", "persian": "دخترخواهر یا دختربرادر", "type": "word", "level": "beginner", "tags": ["aef", "book1", "family"], "explanation": "معادل دختر خواهر یا برادر."},
+              {"english": "Cousin", "persian": "دختر/پسر عمو، عمه، دایی، خاله", "type": "word", "level": "beginner", "tags": ["aef", "book1", "family"], "explanation": "در انگلیسی برای همه فرزندان عمو، عمه، دایی و خاله (چه دختر و چه پسر) از همین یک واژه استفاده می‌شود."}
+            ],
+            "examples": [
+              {"english": "My nephew is five years old.", "persian": "پسرخواهرم (یا پسربرادرم) پنج ساله است."},
+              {"english": "We bought a gift for our niece.", "persian": "برای دخترخواهرمان هدیه‌ای خریدیم."},
+              {"english": "My cousin lives in Tehran.", "persian": "پسرعموی من در تهران زندگی می‌کند."}
+            ]
+          },
+          "Part 02 - Street Directions": {
+            "items": [
+              {"english": "Go straight", "persian": "مستقیم رفتن", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "directions"], "explanation": "عبارت اصلی برای راهنمایی مسیر مستقیم."},
+              {"english": "Turn left", "persian": "به چپ پیچیدن", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "directions"], "explanation": "تغییر مسیر به سمت چپ."},
+              {"english": "Turn right", "persian": "به راست پیچیدن", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "directions"], "explanation": "تغییر مسیر به سمت راست."},
+              {"english": "Across from", "persian": "روبه‌روی", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "directions"], "explanation": "در سمت مقابل خیابان قرار داشتن."},
+              {"english": "Next to", "persian": "کنار / مجاور", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "directions"], "explanation": "دقیقاً در همسایگی مکان دیگر."},
+              {"english": "At the corner", "persian": "سرِ نبش خیابان", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "directions"], "explanation": "در محل تقاطع دو خیابان یا پیاده‌رو."}
+            ],
+            "examples": [
+              {"english": "Go straight for two blocks.", "persian": "دو چهارراه مستقیم بروید."},
+              {"english": "Turn left at the traffic light.", "persian": "سر چراغ راهنمایی به چپ بپیچید."},
+              {"english": "Turn right next to the bank.", "persian": "کنار بانک به راست بپیچید."},
+              {"english": "The pharmacy is across from the station.", "persian": "داروخانه روبه‌روی ایستگاه است."},
+              {"english": "The bakery is next to the bookstore.", "persian": "نانوایی کنار کتاب‌فروشی است."},
+              {"english": "There is a coffee shop at the corner.", "persian": "سرِ نبش یک کافی‌شاپ هست."}
+            ]
+          }
+        }
+      },
+      "Lesson 06 • AEF 1: Shopping, Home & Travel": {
+        "parts": {
+          "Part 01 - Clothes Shopping & Home": {
+            "items": [
+              {"english": "Try on", "persian": "پرو کردن لباس", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "shopping"], "explanation": "وقتی اسم مفعول بین دو جزء قرار می‌گیرد: try this jacket on."},
+              {"english": "Fitting room", "persian": "اتاق پرو", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "shopping"], "explanation": "در فروشگاه پوشاک برای امتحان کردن اندازه لباس."},
+              {"english": "Size", "persian": "اندازه / سایز", "type": "word", "level": "beginner", "tags": ["aef", "book1", "shopping"], "explanation": "برای پرسیدن سایز: What size is this? / in size medium."},
+              {"english": "Sweater", "persian": "پلیور / ژاکت بافتنی", "type": "word", "level": "beginner", "tags": ["aef", "book1", "clothes"], "explanation": "لباس گرم بافتنی؛ در بریتانیایی jumper نیز می‌گویند."},
+              {"english": "I'll take it", "persian": "می‌برمش / می‌خرمش", "type": "sentence", "level": "beginner", "tags": ["aef", "book1", "shopping"], "explanation": "عبارت طبیعی برای اعلام تصمیم خرید در فروشگاه."},
+              {"english": "Neighborhood", "persian": "محله", "type": "word", "level": "beginner", "tags": ["aef", "book1", "home"], "explanation": "منطقه و محله محل سکونت."},
+              {"english": "Upstairs", "persian": "طبقه بالا", "type": "word", "level": "beginner", "tags": ["aef", "book1", "home"], "explanation": "هم به‌عنوان قید مکان و هم صفت به‌کار می‌رود."},
+              {"english": "Downstairs", "persian": "طبقه پایین", "type": "word", "level": "beginner", "tags": ["aef", "book1", "home"], "explanation": "طبقه همکف یا پایین‌تر در خانه دوبلکس یا ساختمان."},
+              {"english": "Furniture", "persian": "مبلمان و اثاثیه خانه", "type": "word", "level": "beginner", "tags": ["aef", "book1", "home"], "explanation": "اسم غیرقابل شمارش است و جمع بسته نمی‌شود (هیچ‌وقت furnitures نگوئید)."},
+              {"english": "Refrigerator", "persian": "یخچال", "type": "word", "level": "beginner", "tags": ["aef", "book1", "home"], "explanation": "در مکالمه روزمره به اختصار fridge هم گفته می‌شود."}
+            ],
+            "examples": [
+              {"english": "Can I try this jacket on?", "persian": "می‌توانم این ژاکت را پرو کنم؟"},
+              {"english": "The fitting rooms are on the left.", "persian": "اتاق‌های پرو سمت چپ هستند."},
+              {"english": "Do you have these jeans in size medium?", "persian": "این شلوار جین را در سایز مدیوم دارید؟"},
+              {"english": "This green sweater is very warm.", "persian": "این پلیور سبز خیلی گرم است."},
+              {"english": "It fits perfectly—I'll take it!", "persian": "کاملاً اندازه است — برش می‌دارم!"},
+              {"english": "This is a quiet and friendly neighborhood.", "persian": "اینجا محله‌ای آرام و صمیمی است."},
+              {"english": "The bedrooms are upstairs.", "persian": "اتاق‌خواب‌ها طبقه بالا هستند."},
+              {"english": "The kitchen is downstairs.", "persian": "آشپزخانه طبقه پایین است."},
+              {"english": "We need new furniture for the living room.", "persian": "برای اتاق نشیمن به مبلمان جدید نیاز داریم."},
+              {"english": "Put the milk in the refrigerator.", "persian": "شیر را داخل یخچال بگذار."}
+            ]
+          },
+          "Part 02 - Invitations, Dining & Trips": {
+            "items": [
+              {"english": "Come over", "persian": "سر زدن به منزل کسی", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "social"], "explanation": "عبارت غیررسمی و صمیمی برای دعوت کردن دوست به خانه."},
+              {"english": "Would you like to...?", "persian": "آیا مایل هستید...؟ (دعوت مؤدبانه)", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "social"], "explanation": "رایج‌ترین ساختار برای دعوت مودبانه در انگلیسی."},
+              {"english": "I'd love to", "persian": "با کمال میل", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "social"], "explanation": "پاسخ گرم و مودبانه برای پذیرش دعوت."},
+              {"english": "Allergic to", "persian": "حساسیت داشتن به", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "food"], "explanation": "همیشه با حرف اضافه to می‌آید: be allergic to nuts."},
+              {"english": "Sparkling water", "persian": "آب گازدار", "type": "phrase", "level": "beginner", "tags": ["aef", "book1", "food"], "explanation": "در مقابل آب بدون گاز که still water نامیده می‌شود."},
+              {"english": "Sightseeing", "persian": "گشت‌وگذار و بازدید دیدنی‌ها", "type": "word", "level": "beginner", "tags": ["aef", "book1", "travel"], "explanation": "همراه با فعل go می‌آید: go sightseeing."},
+              {"english": "Crowded", "persian": "شلوغ و پرجمعیت", "type": "word", "level": "beginner", "tags": ["aef", "book1", "travel"], "explanation": "صفتی برای توصیف مکان‌های پرازدحام."},
+              {"english": "Helpful", "persian": "مفید / یاری‌رسان", "type": "word", "level": "beginner", "tags": ["aef", "book1", "adjectives"], "explanation": "برای توصیف فرد یا راهنمای کمک‌کننده."},
+              {"english": "Memory", "persian": "خاطره / حافظه", "type": "word", "level": "beginner", "tags": ["aef", "book1", "life"], "explanation": "به هر دو معنی حافظه و خاطره به‌کار می‌رود."}
+            ],
+            "examples": [
+              {"english": "Would you like to come over for dinner?", "persian": "دوست دارید برای شام به خانه ما بیایید؟"},
+              {"english": "Would you like to join us on Friday?", "persian": "آیا مایل هستید روز جمعه به ما ملحق شوید؟"},
+              {"english": "Thanks for inviting me—I'd love to!", "persian": "ممنون از دعوتت — با کمال میل می‌آیم!"},
+              {"english": "Are you allergic to any food?", "persian": "آیا به غذای خاصی حساسیت دارید؟"},
+              {"english": "Could we have sparkling water with lemon?", "persian": "ممکن است آب گازدار با لیمو برایمان بیاورید؟"},
+              {"english": "We went sightseeing all afternoon.", "persian": "تمام بعدازظهر را به گشت‌وگذار و دیدن جاهای دیدنی رفتیم."},
+              {"english": "The museum was very crowded on Sunday.", "persian": "موزه روز یکشنبه بسیار شلوغ بود."},
+              {"english": "The hotel staff were super helpful.", "persian": "کارکنان هتل فوق‌العاده خوش‌برخورد و یاری‌رسان بودند."},
+              {"english": "That trip is a wonderful memory.", "persian": "آن سفر یک خاطره فوق‌العاده است."}
+            ]
+          }
+        }
+      }
+    }
+  }
+}
