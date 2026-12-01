@@ -9,14 +9,15 @@
 
 ---
 
-## دوره‌های موجود در مخزن (نسخه ۲)
+## دوره‌ها و مجموعه داستان‌های موجود در مخزن (نسخه ۳)
 
-| شناسه (`id`) | عنوان دوره | سطح | ساختار درس‌ها | تعداد موارد | قالب فایل |
+| شناسه (`id`) | عنوان مجموعه | سطح | ساختار | تعداد موارد | قالب فایل |
 | :--- | :--- | :--- | :--- | :---: | :--- |
 | `504_essential_words` | **۵۰۴ واژه کاملاً ضروری** | متوسط (`intermediate`) | ۴۲ درس مرتب‌شده (`Lesson 01` تا `Lesson 42`) | ۵۰۴ واژه | Pack JSON (تبدیل خودکار به ۴۲ درس) |
 | `aef_starter_1_vocab` | **American English File Starter & Book 1** | مبتدی (`beginner`) | ۶ درس موضوعی دو‌بخشی (`Part 01` + `Part 02`) | ۷۲ عبارت | Native Course JSON |
 | `aef_2_3_vocab` | **American English File Books 2 & 3** | متوسط (`intermediate`) | ۷ درس موضوعی دو‌بخشی (`Part 01` + `Part 02`) | ۷۲ عبارت | Native Course JSON |
 | `aef_4_5_vocab` | **American English File Books 4 & 5** | پیشرفته (`advanced`) | ۷ درس موضوعی دو‌بخشی (`Part 01` + `Part 02`) | ۷۲ عبارت | Native Course JSON |
+| `everyday_english_stories` | **داستان‌ها و مکالمات واقعی انگلیسی** | ترکیبی (مبتدی تا پیشرفته) | ۸ داستان دوزبانه با واژگان کلیدی و نکته فرهنگی | ۸ داستان | Story Pack JSON |
 
 ---
 
@@ -30,10 +31,11 @@ zabanyar-packs/
     ├── 504_essential_words.json
     ├── aef_starter_1_vocab.json
     ├── aef_2_3_vocab.json
-    └── aef_4_5_vocab.json
+    ├── aef_4_5_vocab.json
+    └── everyday_english_stories.json
 ```
 
-> نکته مهم: تمام پکیج‌ها پس از دریافت توسط کاربر، مستقیماً در پایگاه‌داده محلی **Room** به‌صورت **دوره و درس (`Course -> Lesson -> Part -> Items & Examples`)** ذخیره می‌شوند و با همگام‌سازی مجدد، پیشرفت یادگیری کاربر (`learned` و سابقه مرور) حفظ می‌گردد.
+> نکته مهم: تمام پکیج‌های درس و داستان پس از یک‌بار دریافت، مستقیماً در پایگاه‌داده محلی **Room** ذخیره می‌شوند و بدون نیاز به دانلود مجدد به‌صورت کاملاً آفلاین در دسترس می‌مانند؛ هنگام همگام‌سازی نسخه جدید نیز پیشرفت کاربر (`learned`، علاقه‌مندی‌ها و داستان‌های تکمیل‌شده) حفظ می‌شود.
 
 ---
 
@@ -137,16 +139,55 @@ zabanyar-packs/
 
 > فیلدهای `examplePersian`، `pronunciationUs`، `type`، `level`، `tags` و `note` در قالب ساده اختیاری هستند.
 
+#### ج) قالب مجموعه داستان‌های دوزبانه — **Story Pack JSON** *(برای بخش داستان‌ها)*
+
+با قرار دادن `"type": "stories"` (و `"category": "stories"`) در `catalog.json`، فایل بسته می‌تواند آرایه `stories` را در خود جای دهد و مستقیماً در بخش داستان‌های برنامه ذخیره شود:
+
+```json
+{
+  "packId": "everyday_english_stories",
+  "titleEnglish": "Everyday & Workplace English Stories",
+  "titlePersian": "مجموعه داستان‌ها و مکالمات واقعی انگلیسی",
+  "version": 1,
+  "stories": [
+    {
+      "id": "at_the_airport_check_in",
+      "titleEnglish": "Airport Check-In & Boarding Gate",
+      "titlePersian": "پذیرش در فرودگاه و گیت پرواز",
+      "settingPersian": "کانتر پذیرش فرودگاه • مکالمه مسافر و کارمند",
+      "level": "beginner",
+      "summaryPersian": "آموزش جملات ضروری فرودگاهی.",
+      "culturalTipPersian": "عبارت Window or aisle بسیار رایج است.",
+      "dialogue": [
+        {
+          "speaker": "Agent",
+          "english": "May I see your passport, please?",
+          "persian": "ممکن است گذرنامه‌تان را ببینم؟",
+          "note": "May I see... روش مودبانه درخواست است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "boarding pass",
+          "translation": "کارت پرواز",
+          "exampleUsage": "Keep your boarding pass ready."
+        }
+      ]
+    }
+  ]
+}
+```
+
 ---
 
-## انتشار تغییرات در GitHub
+## انتشار تغییرات در مخزن
 
 پس از ویرایش یا افزودن فایل‌های JSON:
 
 ```bash
 git add README.md catalog.json packs/
-git commit -m "Update ZabanYar lesson packs v2"
+git commit -m "Update ZabanYar lesson and story packs v3"
 git push origin main
 ```
 
-بلافاصله پس از Push روی شاخه `main`، کاربران می‌توانند با زدن دکمه **«بروزرسانی از GitHub»** در صفحه دریافت درس‌ها، نسخه جدید را مشاهده و به درس‌های خود اضافه کنند.
+بلافاصله پس از Push روی شاخه `main`، کاربران می‌توانند با زدن دکمه **«بروزرسانی فهرست آنلاین»** در صفحه دریافت محتوا، نسخه جدید را مشاهده و به برنامه خود اضافه کنند.
