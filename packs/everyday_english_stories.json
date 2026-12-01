@@ -1,0 +1,560 @@
+{
+  "packId": "everyday_english_stories",
+  "titleEnglish": "Everyday & Workplace English Stories",
+  "titlePersian": "مجموعه داستان‌ها و مکالمات واقعی انگلیسی (۸ داستان دوزبانه)",
+  "version": 1,
+  "stories": [
+    {
+      "id": "at_the_airport_check_in",
+      "titleEnglish": "Airport Check-In & Boarding Gate",
+      "titlePersian": "پذیرش در فرودگاه و گیت پرواز",
+      "settingPersian": "کانتر پذیرش فرودگاه بین‌المللی • مکالمه مسافر با کارمند ایرلاین",
+      "level": "beginner",
+      "summaryPersian": "آموزش جملات ضروری هنگام تحویل چمدان، انتخاب صندلی کنار پنجره و پرسیدن شماره گیت و زمان سوار شدن به هواپیما.",
+      "culturalTipPersian": "در فرودگاه‌های بین‌المللی، هنگام دریافت کارت پرواز معمولاً عبارات «Window or aisle?» (کنار پنجره یا راهرو؟) و «Boarding starts at...» بسیار پرتکرار هستند.",
+      "dialogue": [
+        {
+          "speaker": "Agent",
+          "english": "Good morning! May I see your passport and booking confirmation, please?",
+          "persian": "صبح بخیر! ممکن است گذرنامه و تاییدیه رزروتان را ببینم؟",
+          "note": "May I see... مودبانه‌ترین روش برای درخواست مدارک در فرودگاه و هتل است."
+        },
+        {
+          "speaker": "Traveler",
+          "english": "Sure, here you go. I also have one suitcase to check in.",
+          "persian": "بله، بفرمایید. یک چمدان هم برای تحویل به بار دارم.",
+          "note": "Check in علاوه بر پذیرش مسافر، برای تحویل چمدان به قسمت بار نیز به کار می‌رود."
+        },
+        {
+          "speaker": "Agent",
+          "english": "Please place it on the scale. Would you prefer a window or an aisle seat?",
+          "persian": "لطفاً آن را روی ترازو بگذارید. صندلی کنار پنجره ترجیح می‌دهید یا کنار راهرو؟",
+          "note": "تلفظ aisle به صورت /aɪl/ است و حرف s خوانده نمی‌شود."
+        },
+        {
+          "speaker": "Traveler",
+          "english": "A window seat, if one is still available. How long is the flight delayed?",
+          "persian": "اگر هنوز خالی مانده باشد، صندلی کنار پنجره. پرواز چقدر تاخیر دارد؟",
+          "note": "if one is still available عبارتی محترمانه برای بررسی موجود بودن گزینه دلخواه است."
+        },
+        {
+          "speaker": "Agent",
+          "english": "It's right on time today. Here is your boarding pass—Gate 14, boarding at 10:30.",
+          "persian": "امروز کاملاً سر وقت است. بفرمایید کارت پروازتان؛ گیت ۱۴، سوار شدن ساعت ۱۰:۳۰ آغاز می‌شود.",
+          "note": "On time یعنی دقیقاً مطابق زمان‌بندی؛ in time یعنی به موقع پیش از اتمام فرصت."
+        },
+        {
+          "speaker": "Traveler",
+          "english": "Thank you so much. Where is the nearest security checkpoint?",
+          "persian": "خیلی ممنونم. نزدیک‌ترین بخش بازرسی امنیتی کجاست؟",
+          "note": "Security checkpoint به گیت بازرسی مسافران و کیف‌های دستی گفته می‌شود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "boarding pass",
+          "translation": "کارت پرواز",
+          "exampleUsage": "Keep your boarding pass ready before reaching the gate."
+        },
+        {
+          "term": "aisle seat",
+          "translation": "صندلی کنار راهرو",
+          "exampleUsage": "I always choose an aisle seat on long flights."
+        },
+        {
+          "term": "on time",
+          "translation": "سر وقت، بدون تاخیر",
+          "exampleUsage": "Thankfully, the morning flight departed right on time."
+        },
+        {
+          "term": "security checkpoint",
+          "translation": "گیت بازرسی امنیتی",
+          "exampleUsage": "The line at the security checkpoint moved quickly."
+        }
+      ]
+    },
+    {
+      "id": "renting_an_apartment",
+      "titleEnglish": "Viewing a Furnished Apartment",
+      "titlePersian": "بازدید و بررسی یک آپارتمان مبله",
+      "settingPersian": "بازدید از واحد یک‌خوابه • گفتگو با مالک درباره ودیعه و قبض‌ها",
+      "level": "beginner",
+      "summaryPersian": "یادگیری نحوه پرسش درباره هزینه شارژ ساختمان، سیستم گرمایش، مبلغ ودیعه (deposit) و قوانین نگهداری حیوانات یا مدت قرارداد.",
+      "culturalTipPersian": "در قراردادهای اجاره انگلیسی، واژه Utilities به آب، برق و گاز اشاره دارد؛ همیشه پیش از امضا بپرسید «Are utilities included?».",
+      "dialogue": [
+        {
+          "speaker": "Landlord",
+          "english": "Welcome in! As you can see, the living room gets plenty of natural light.",
+          "persian": "خوش آمدید! همان‌طور که می‌بینید، اتاق نشیمن نور طبیعی بسیار خوبی دارد.",
+          "note": "Plenty of به معنی مقدار زیاد و کافی است."
+        },
+        {
+          "speaker": "Tenant",
+          "english": "It looks lovely. Are utilities like water and heating included in the rent?",
+          "persian": "خیلی قشنگ است. آیا هزینه‌های آب و گرمایش در مبلغ اجاره لحاظ شده‌اند؟",
+          "note": "Included in the rent برای پرسیدن درباره مشمول بودن قبوض استفاده می‌شود."
+        },
+        {
+          "speaker": "Landlord",
+          "english": "Water and trash collection are included, while electricity and internet are billed separately.",
+          "persian": "آب و جمع‌آوری زباله روی اجاره است، اما برق و اینترنت جداگانه محاسبه می‌شوند.",
+          "note": "Billed separately یعنی قبض آن به‌صورت مجزا صادر می‌شود."
+        },
+        {
+          "speaker": "Tenant",
+          "english": "Got it. How much is the security deposit, and what is the minimum lease term?",
+          "persian": "متوجه شدم. مبلغ ودیعه چقدر است و حداقل مدت قرارداد چقدر باید باشد؟",
+          "note": "Security deposit معادل پول پیش یا ودیعه خسارت در قرارداد اجاره است."
+        },
+        {
+          "speaker": "Landlord",
+          "english": "We ask for one month's rent as a deposit on a twelve-month lease.",
+          "persian": "معادل یک ماه اجاره به‌عنوان ودیعه و قرارداد حداقل دوازده‌ماهه در نظر می‌گیریم.",
+          "note": "One month's rent ساختار مالکیت استاندارد برای بیان مبلغ است."
+        },
+        {
+          "speaker": "Tenant",
+          "english": "That sounds reasonable. Could I fill out the rental application tonight?",
+          "persian": "منطقی به نظر می‌رسد. می‌توانم امشب فرم درخواست اجاره را پر کنم؟",
+          "note": "Fill out به معنی پر کردن فرم است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "utilities",
+          "translation": "هزینه‌های آب، برق و گاز",
+          "exampleUsage": "The rent is $900 per month plus utilities."
+        },
+        {
+          "term": "security deposit",
+          "translation": "ودیعه، پول پیش",
+          "exampleUsage": "You get your security deposit back when you move out."
+        },
+        {
+          "term": "lease term",
+          "translation": "مدت قرارداد اجاره",
+          "exampleUsage": "Most landlords prefer a twelve-month lease term."
+        },
+        {
+          "term": "reasonable",
+          "translation": "منصفانه، منطقی",
+          "exampleUsage": "The asking price for this neighborhood is quite reasonable."
+        }
+      ]
+    },
+    {
+      "id": "pharmacy_and_cold_remedy",
+      "titleEnglish": "At the Local Pharmacy",
+      "titlePersian": "در داروخانه و خرید دارو بدون نسخه",
+      "settingPersian": "داروخانه محله • توضیح علائم سرماخوردگی و پرسش درباره دوز مصرف",
+      "level": "beginner",
+      "summaryPersian": "اصطلاحات کاربردی برای بیان گلودرد، گرفتگی بینی، حساسیت دارویی و نحوه صحیح مصرف قرص یا شربت.",
+      "culturalTipPersian": "داروهای بدون نیاز به نسخه پزشک در انگلیسی «Over-the-counter (OTC)» نامیده می‌شوند.",
+      "dialogue": [
+        {
+          "speaker": "Pharmacist",
+          "english": "Hello! How can I help you today?",
+          "persian": "سلام! امروز چطور می‌توانم کمکتان کنم؟",
+          "note": "شروع استاندارد و صمیمی در فروشگاه‌ها و داروخانه‌ها."
+        },
+        {
+          "speaker": "Customer",
+          "english": "I've had a sore throat and a stuffy nose since yesterday evening.",
+          "persian": "از دیروز عصر گلودرد و گرفتگی بینی دارم.",
+          "note": "Stuffy nose به معنی گرفتگی بینی است؛ runny nose یعنی آبریزش بینی."
+        },
+        {
+          "speaker": "Pharmacist",
+          "english": "Do you have a fever, or any allergies to common medications?",
+          "persian": "تب هم دارید یا به داروهای معمول حساسیتی نشان می‌دهید؟",
+          "note": "Allergies to + نام ماده یا دارو کاربرد دقیق این واژه است."
+        },
+        {
+          "speaker": "Customer",
+          "english": "No fever and no allergies. Do you recommend something non-drowsy for daytime?",
+          "persian": "نه تب دارم و نه حساسیت. دارویی پیشنهاد می‌دهید که در طول روز خواب‌آور نباشد؟",
+          "note": "Non-drowsy یعنی بدون ایجاد خواب‌آلودگی."
+        },
+        {
+          "speaker": "Pharmacist",
+          "english": "Yes, these throat lozenges and nasal spray work well. Take one tablet every eight hours with food.",
+          "persian": "بله، این قرص‌های مکیدنی گلو و اسپری بینی خیلی خوب عمل می‌کنند. هر هشت ساعت یک قرص همراه غذا بخورید.",
+          "note": "Lozenges به قرص‌های مکیدنی گلو گفته می‌شود."
+        },
+        {
+          "speaker": "Customer",
+          "english": "Perfect, thank you for explaining the dosage clearly.",
+          "persian": "عالی است، ممنون بابت توضیح دقیق دوز مصرف.",
+          "note": "Dosage میزان و فاصله زمانی مصرف دارو را مشخص می‌کند."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "sore throat",
+          "translation": "گلودرد",
+          "exampleUsage": "Warm tea with honey can soothe a sore throat."
+        },
+        {
+          "term": "stuffy nose",
+          "translation": "گرفتگی بینی",
+          "exampleUsage": "A saline spray helps relieve a stuffy nose quickly."
+        },
+        {
+          "term": "non-drowsy",
+          "translation": "غیرخواب‌آور",
+          "exampleUsage": "I need a non-drowsy cold medicine before driving."
+        },
+        {
+          "term": "dosage",
+          "translation": "دوز و میزان مصرف دارو",
+          "exampleUsage": "Always read the dosage instructions on the label."
+        }
+      ]
+    },
+    {
+      "id": "tech_team_standup",
+      "titleEnglish": "Morning Team Standup",
+      "titlePersian": "جلسه روزانه تیم و هماهنگی ددلاین‌ها",
+      "settingPersian": "تماس تصویری صبحگاهی تیم نرم‌افزار • گزارش پیشرفت و بیان موانع کار",
+      "level": "intermediate",
+      "summaryPersian": "عبارات حرفه‌ای محیط کار بین‌المللی برای گزارش کارهای دیروز، برنامه امروز، درخواست کمک (blocker) و تخمین زمان تحویل.",
+      "culturalTipPersian": "در جلسات کوتاه روزانه (Standup)، گزارش باید مختصر، شفاف و متمرکز بر موانع احتمالی (blockers) باشد.",
+      "dialogue": [
+        {
+          "speaker": "Sara",
+          "english": "Morning everyone! Let's do a quick round—Mina, how is the checkout update coming along?",
+          "persian": "صبح همگی بخیر! بیایید سریع مرور کنیم؛ مینا، به‌روزرسانی صفحه پرداخت در چه مرحله‌ای است؟",
+          "note": "How is ... coming along? عبارتی طبیعی برای پرسیدن از پیشرفت یک کار است."
+        },
+        {
+          "speaker": "Mina",
+          "english": "I wrapped up the UI layout yesterday and ran the unit tests, which all passed.",
+          "persian": "دیروز چیدمان رابط کاربری را جمع‌بندی کردم و تست‌های واحد را زدم که همگی پاس شدند.",
+          "note": "Wrap up در مکالمات کاری به معنی تمام کردن و بستن یک وظیفه است."
+        },
+        {
+          "speaker": "Sara",
+          "english": "Great progress. Are you running into any blockers before today's release?",
+          "persian": "پیشرفت عالیه. آیا قبل از انتشار امروز به مانع یا مشکلی برخورده‌اید؟",
+          "note": "Blocker هر مانعی است که اجازه پیشروی کار را ندهد."
+        },
+        {
+          "speaker": "Mina",
+          "english": "Just one—I'm waiting for the backend team to clarify the error code format.",
+          "persian": "فقط یک مورد؛ منتظرم تیم بک‌اند قالب کدهای خطا را دقیق‌تر مشخص کند.",
+          "note": "Clarify یعنی شفاف‌سازی و روشن کردن ابهام."
+        },
+        {
+          "speaker": "Ali",
+          "english": "I can jump on a five-minute call right after this meeting and walk you through the schema.",
+          "persian": "من بلافاصله بعد از این جلسه می‌توانم یک تماس پنج‌دقیقه‌ای بگذارم و ساختار را با هم مرور کنیم.",
+          "note": "Walk someone through something یعنی مرحله‌به‌مرحله موضوعی را برای کسی توضیح دادن."
+        },
+        {
+          "speaker": "Sara",
+          "english": "Awesome teamwork. Let's aim to merge the pull request by 3 p.m.",
+          "persian": "کار تیمی فوق‌العاده. هدف‌گذاری کنیم تا ساعت ۳ بعدازظهر کد نهایی ادغام شود.",
+          "note": "Aim to ... برای تعیین هدف واقع‌بینانه در تیم بسیار کاربردی است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "wrap up",
+          "translation": "جمع‌بندی و تمام کردن کار",
+          "exampleUsage": "Let's wrap up this task before the lunch break."
+        },
+        {
+          "term": "blocker",
+          "translation": "مانع پیشرفت کار",
+          "exampleUsage": "Flag any blockers early so the team can step in."
+        },
+        {
+          "term": "walk through",
+          "translation": "مرور گام‌به‌گام",
+          "exampleUsage": "Can you walk me through the new onboarding flow?"
+        },
+        {
+          "term": "clarify",
+          "translation": "شفاف‌سازی کردن",
+          "exampleUsage": "Could you clarify the deadline for the design handoff?"
+        }
+      ]
+    },
+    {
+      "id": "returning_faulty_product",
+      "titleEnglish": "Returning a Damaged Item",
+      "titlePersian": "مرجوع کردن کالای آسیب‌دیده و درخواست بازپرداخت",
+      "settingPersian": "میز خدمات مشتریان فروشگاه • ارائه رسید و انتخاب بین تعویض یا عودت وجه",
+      "level": "intermediate",
+      "summaryPersian": "اصطلاحات دقیق برای توضیح عیب کالا، نشان دادن رسید خرید، و درخواست تعویض فوری یا بازگشت وجه به کارت.",
+      "culturalTipPersian": "در فروشگاه‌های انگلیسی‌زبان معمولاً دو عبارت «Full refund» (بازپرداخت کامل) و «Store credit» (اعتبار خرید از فروشگاه) به شما پیشنهاد می‌شود.",
+      "dialogue": [
+        {
+          "speaker": "Clerk",
+          "english": "Hi there! Are you making a return or an exchange today?",
+          "persian": "سلام! امروز برای مرجوع کردن کالا تشریف آورده‌اید یا تعویض؟",
+          "note": "Make a return برای مرجوع کردن و exchange برای تعویض کالا استفاده می‌شود."
+        },
+        {
+          "speaker": "Shopper",
+          "english": "I'd like to return this coffee maker. I opened the box last night and noticed a crack on the water tank.",
+          "persian": "می‌خواهم این قهوه‌ساز را مرجوع کنم. دیشب جعبه را باز کردم و دیدم مخزن آب ترک دارد.",
+          "note": "Crack به معنی ترک خوردگی و scratch به معنی خط و خش است."
+        },
+        {
+          "speaker": "Clerk",
+          "english": "I'm sorry about that inconvenience. Do you happen to have the original receipt or order number?",
+          "persian": "بابت این مشکل عذرخواهی می‌کنم. آیا رسید اصلی یا شماره سفارش را همراه دارید؟",
+          "note": "Do you happen to have...? لحن نرم‌تر و مودبانه‌تری برای پرسش ایجاد می‌کند."
+        },
+        {
+          "speaker": "Shopper",
+          "english": "Yes, I have the digital receipt right here on my phone.",
+          "persian": "بله، رسید دیجیتال را همین الان روی گوشی دارم.",
+          "note": "Digital receipt یا e-receipt هر دو برای فاکتور الکترونیکی رایج هستند."
+        },
+        {
+          "speaker": "Clerk",
+          "english": "Thank you. Would you prefer a brand-new replacement or a full refund back to your card?",
+          "persian": "ممنونم. ترجیح می‌دهید یک دستگاه نو جایگزین شود یا مبلغ کامل به کارتتان برگردد؟",
+          "note": "Replacement یعنی کالای جایگزین."
+        },
+        {
+          "speaker": "Shopper",
+          "english": "A refund back to my card would be best, please. How many business days does it take?",
+          "persian": "لطفاً بازگشت وجه به کارتم باشد. چند روز کاری طول می‌کشد؟",
+          "note": "Business days به روزهای کاری (به‌جز تعطیلات آخر هفته) اشاره دارد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "inconvenience",
+          "translation": "دردسر، مزاحمت، زحمت",
+          "exampleUsage": "We apologize for the inconvenience caused by the delay."
+        },
+        {
+          "term": "replacement",
+          "translation": "کالای جایگزین",
+          "exampleUsage": "They shipped a replacement headphones unit the next day."
+        },
+        {
+          "term": "full refund",
+          "translation": "بازپرداخت کامل وجه",
+          "exampleUsage": "Customers are eligible for a full refund within 14 days."
+        },
+        {
+          "term": "business days",
+          "translation": "روزهای کاری",
+          "exampleUsage": "Bank transfers typically clear within two to three business days."
+        }
+      ]
+    },
+    {
+      "id": "car_rental_insurance",
+      "titleEnglish": "Renting a Car on Holiday",
+      "titlePersian": "اجاره خودرو و بررسی پوشش بیمه",
+      "settingPersian": "باجه کرایه خودرو در ایستگاه قطار • گفتگو درباره بیمه، سوخت و مسافت نامحدود",
+      "level": "intermediate",
+      "summaryPersian": "اصطلاحات تخصصی کرایه خودرو شامل مسافت نامحدود، سیاست تحویل با باک پر، بیمه بدنه و بررسی خط‌وخش اولیه.",
+      "culturalTipPersian": "قبل از حرکت با خودروی اجاره‌ای، حتماً همراه کارمند یا با گوشی از خط‌وخش‌های موجود عکس بگیرید تا هنگام تحویل مشمول جریمه نشوید.",
+      "dialogue": [
+        {
+          "speaker": "Agent",
+          "english": "Welcome to CityDrive. I see you reserved a compact automatic for four days.",
+          "persian": "به سیتی‌درایو خوش آمدید. می‌بینم که یک خودروی جمع‌وجور اتوماتیک برای چهار روز رزرو کرده‌اید.",
+          "note": "Compact car به خودروهای شهری اندازه متوسط رو به کوچک گفته می‌شود."
+        },
+        {
+          "speaker": "Driver",
+          "english": "Yes, that's right. Does this rental include unlimited mileage?",
+          "persian": "بله، همین‌طور است. آیا این کرایه شامل مسافت نامحدود هم می‌شود؟",
+          "note": "Unlimited mileage یعنی محدودیت کیلومتر پیمایش وجود ندارد."
+        },
+        {
+          "speaker": "Agent",
+          "english": "It does! Also, our fuel policy is full-to-full, so please top up the tank before dropping it off.",
+          "persian": "بله دارد! همچنین قانون سوخت ما «پر تحویل بگیر، پر تحویل بده» است؛ پس لطفاً پیش از تحویل، باک را پر کنید.",
+          "note": "Top up به معنی پر کردن مجدد (باک، شارژ یا موجودی) و drop off به معنی تحویل دادن است."
+        },
+        {
+          "speaker": "Driver",
+          "english": "Understood. What does the basic collision waiver cover, and what is the deductible?",
+          "persian": "متوجه شدم. بیمه پایه تصادف دقیقاً چه مواردی را پوشش می‌دهد و فرانشیز آن چقدر است؟",
+          "note": "Deductible (یا excess در انگلیسی بریتانیایی) سهم پرداختی راننده در خسارت است."
+        },
+        {
+          "speaker": "Agent",
+          "english": "It covers bodywork damage with a $400 deductible, or you can upgrade to zero-deductible coverage.",
+          "persian": "آسیب بدنه را با فرانشیز ۴۰۰ دلاری پوشش می‌دهد، یا می‌توانید به بیمه بدون فرانشیز ارتقا دهید.",
+          "note": "Upgrade به معنی ارتقا دادن سطح خدمات است."
+        },
+        {
+          "speaker": "Driver",
+          "english": "Let's stick with the basic coverage, and could we walk around the car together to inspect existing scratches?",
+          "persian": "همین پوشش پایه خوب است؛ فقط ممکن است با هم دور خودرو بگردیم و خط‌وخش‌های قبلی را ثبت کنیم؟",
+          "note": "Stick with something یعنی همان انتخاب فعلی را نگه داشتن."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "unlimited mileage",
+          "translation": "مسافت پیموده‌شده نامحدود",
+          "exampleUsage": "Look for a rental deal with unlimited mileage for road trips."
+        },
+        {
+          "term": "top up",
+          "translation": "پر کردن مجدد",
+          "exampleUsage": "Remember to top up the tank near the return station."
+        },
+        {
+          "term": "deductible",
+          "translation": "فرانشیز بیمه (سهم پرداختی خسارت)",
+          "exampleUsage": "A lower deductible usually means a slightly higher daily rate."
+        },
+        {
+          "term": "drop off",
+          "translation": "تحویل دادن، پیاده کردن",
+          "exampleUsage": "You can drop off the keys in the express box after hours."
+        }
+      ]
+    },
+    {
+      "id": "negotiating_freelance_contract",
+      "titleEnglish": "Negotiating Project Scope & Rates",
+      "titlePersian": "مذاکره درباره محدوده پروژه و دستمزد",
+      "settingPersian": "جلسه آنلاین با کارفرمای بین‌المللی • تعیین دقیق تحویل‌دادنی‌ها و بازنگری‌ها",
+      "level": "advanced",
+      "summaryPersian": "ساختارهای مودبانه اما قاطع برای جلوگیری از افزایش بی‌رویه کار (scope creep)، تعیین تعداد اصلاحات مجاز و توافق بر سر نرخ عادلانه.",
+      "culturalTipPersian": "در مذاکرات حرفه‌ای به جای نه گفتن مستقیم، بهتر است از ساختار «I'd be happy to include that as an add-on» استفاده کنید تا تعامل حرفه‌ای حفظ شود.",
+      "dialogue": [
+        {
+          "speaker": "Client",
+          "english": "We loved your portfolio and would like to kick off the mobile redesign next Monday.",
+          "persian": "نمونه‌کارهای شما خیلی چشمگیر بود و می‌خواهیم دوشنبه آینده بازطراحی اپلیکیشن را کلید بزنیم.",
+          "note": "Kick off یعنی شروع رسمی یک پروژه یا رویداد."
+        },
+        {
+          "speaker": "Consultant",
+          "english": "I'm excited to collaborate! Before finalizing the agreement, I want to align on the exact deliverables.",
+          "persian": "از همکاری بسیار خوشحالم! پیش از نهایی کردن قرارداد، می‌خواهم درباره خروجی‌های دقیق هم‌نظر شویم.",
+          "note": "Align on و deliverables دو کلیدواژه اصلی در قراردادهای بین‌المللی هستند."
+        },
+        {
+          "speaker": "Client",
+          "english": "Sure—we need the core user flows, plus two rounds of revisions. Would our budget of $3,000 work?",
+          "persian": "حتماً؛ ما جریان‌های اصلی کاربر به‌همراه دو دور بازبینی را می‌خواهیم. آیا بودجه ۳۰۰۰ دلاری ما مناسب است؟",
+          "note": "Two rounds of revisions یعنی دو مرحله اعمال بازخورد و اصلاحات."
+        },
+        {
+          "speaker": "Consultant",
+          "english": "That covers the core screens and two revision rounds nicely. However, dark-mode variants would fall outside the initial scope.",
+          "persian": "این مبلغ صفحات اصلی و دو دور اصلاحات را به‌خوبی پوشش می‌دهد. اما طراحی نسخه حالت شب خارج از محدوده اولیه خواهد بود.",
+          "note": "Fall outside the scope بیانی حرفه‌ای برای مشخص کردن مرز تعهدات قرارداد است."
+        },
+        {
+          "speaker": "Client",
+          "english": "Fair point. If we decide to add dark mode mid-project, how do you handle out-of-scope requests?",
+          "persian": "نکته منطقی‌ای است. اگر وسط پروژه تصمیم گرفتیم حالت شب را هم اضافه کنیم، درخواست‌های خارج از قرارداد را چطور حساب می‌کنید؟",
+          "note": "Fair point نشان‌دهنده پذیرش منطقی استدلال طرف مقابل است."
+        },
+        {
+          "speaker": "Consultant",
+          "english": "I provide a brief change-order estimate upfront so there are never any billing surprises.",
+          "persian": "از قبل یک برآورد هزینه مختصر برای تغییر جدید ارائه می‌دهم تا هیچ غافلگیری مالی در صورتحساب پیش نیاید.",
+          "note": "Upfront یعنی از پیش و بدون پنهان‌کاری؛ billing surprises یعنی هزینه‌های پیش‌بینی‌نشده."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "deliverables",
+          "translation": "خروجی‌ها و موارد تحویلی قرارداد",
+          "exampleUsage": "List every milestone and its deliverables in the proposal."
+        },
+        {
+          "term": "out-of-scope",
+          "translation": "خارج از محدوده توافق اولیه",
+          "exampleUsage": "Clear contracts protect teams from out-of-scope additions."
+        },
+        {
+          "term": "upfront",
+          "translation": "از ابتدا، شفاف و پیشاپیش",
+          "exampleUsage": "Being upfront about timelines builds lasting client trust."
+        },
+        {
+          "term": "kick off",
+          "translation": "شروع رسمی پروژه",
+          "exampleUsage": "We will kick off the discovery sprint early next week."
+        }
+      ]
+    },
+    {
+      "id": "panel_discussion_ai_ethics",
+      "titleEnglish": "Panel on Remote Culture & Deep Work",
+      "titlePersian": "میزگرد تخصصی درباره فرهنگ دورکاری و تمرکز عمیق",
+      "settingPersian": "پنل گفتگوی کنفرانس • تحلیل مزایا و چالش‌های ارتباط غیرهمزمان در تیم‌ها",
+      "level": "advanced",
+      "summaryPersian": "واژگان و عبارات تحلیلی سطح پیشرفته برای بیان دیدگاه متوازن، ارجاع به شواهد و جمع‌بندی بحث‌های تخصصی.",
+      "culturalTipPersian": "در بیان نظر حرفه‌ای در جلسات تحلیلی، عبارت «To strike a balance between X and Y» نشان‌دهنده نگاه جامع و دور از تعصب است.",
+      "dialogue": [
+        {
+          "speaker": "Moderator",
+          "english": "Welcome back. Today we're examining whether hybrid teams actually foster higher productivity or simply shift burnout out of sight.",
+          "persian": "خوش برگشتید. امروز بررسی می‌کنیم که آیا تیم‌های ترکیبی واقعاً بهره‌وری بالاتری می‌سازند یا فقط فرسودگی شغلی را از دید پنهان می‌کنند.",
+          "note": "Foster به معنی پرورش دادن و تقویت کردن است؛ out of sight یعنی دور از چشم."
+        },
+        {
+          "speaker": "Panelist A",
+          "english": "In my experience, autonomy boosts output dramatically—provided companies replace endless status meetings with clear written documentation.",
+          "persian": "به تجربه من، استقلال کاری خروجی را به‌شدت بالا می‌برد؛ به شرط آنکه شرکت‌ها جلسات پیگیری بی‌پایان را با مستندات مکتوب شفاف جایگزین کنند.",
+          "note": "Provided (that) یک حرف ربط پیشرفته به معنی «به شرطی که» است."
+        },
+        {
+          "speaker": "Panelist B",
+          "english": "I largely agree, though junior hires often struggle to absorb tacit knowledge without spontaneous hallway conversations.",
+          "persian": "تا حد زیادی موافقم، هرچند نیروهای تازه‌کار اغلب بدون گفتگوهای خودجوش حضوری، در یادگیری دانش ضمنی به مشکل می‌خورند.",
+          "note": "Tacit knowledge دانشی است که به‌آسانی نوشته نمی‌شود و در تعامل مستقیم منتقل می‌گردد."
+        },
+        {
+          "speaker": "Panelist A",
+          "english": "That's a crucial caveat. Structured mentorship pairs and dedicated pairing blocks can bridge that gap intentionally.",
+          "persian": "این یک قید و نکته بسیار مهم است. برنامه‌های منتورینگ ساختاریافته و زمان‌های مشخص هم‌فکری می‌توانند این شکاف را آگاهانه پر کنند.",
+          "note": "Caveat یعنی شرط، هشدار یا تبصره مهم در یک تحلیل."
+        },
+        {
+          "speaker": "Moderator",
+          "english": "So the consensus seems to be striking a deliberate balance between asynchronous deep work and purposeful in-person connection.",
+          "persian": "پس به نظر می‌رسد اجماع روی ایجاد تعادلی آگاهانه میان کار عمیق غیرهمزمان و ارتباط هدفمند حضوری است.",
+          "note": "Consensus به معنی اجماع یا هم‌نظری جمعی و asynchronous یعنی غیرهمزمان."
+        },
+        {
+          "speaker": "Panelist B",
+          "english": "Precisely—when teams protect uninterrupted focus hours, meetings regain their real value.",
+          "persian": "دقیقاً؛ وقتی تیم‌ها از ساعات تمرکز بدون وقفه محافظت کنند، جلسات هم ارزش واقعی خودشان را بازمی‌یابند.",
+          "note": "Uninterrupted یعنی بدون وقفه و پیوسته."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "autonomy",
+          "translation": "استقلال و اختیار در کار",
+          "exampleUsage": "Creative professionals thrive when given meaningful autonomy."
+        },
+        {
+          "term": "caveat",
+          "translation": "قید، تبصره، نکته احتیاطی",
+          "exampleUsage": "The study is promising, with one important caveat."
+        },
+        {
+          "term": "asynchronous",
+          "translation": "غیرهمزمان (بدون نیاز به حضور هم‌زمان)",
+          "exampleUsage": "Asynchronous updates reduce unnecessary calendar clutter."
+        },
+        {
+          "term": "consensus",
+          "translation": "اجماع و توافق جمعی",
+          "exampleUsage": "After an hour of debate, the committee reached a consensus."
+        }
+      ]
+    }
+  ]
+}

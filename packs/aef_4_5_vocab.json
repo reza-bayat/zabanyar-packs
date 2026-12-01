@@ -1,0 +1,251 @@
+{
+  "github_aef_4_5_vocab": {
+    "title": "American English File • Books 4 & 5",
+    "days": {
+      "Lesson 01 • AEF 4: Work & Interviews": {
+        "parts": {
+          "Part 01 - Professional Traits": {
+            "items": [
+              {"english": "Unconventional", "persian": "غیرمتعارف و متفاوت", "type": "word", "level": "advanced", "tags": ["aef", "book4", "interviews"], "explanation": "رویکرد یا ایده‌ای که خارج از چارچوب‌های مرسوم است."},
+              {"english": "Think on your feet", "persian": "سریع و هوشمندانه در لحظه تصمیم گرفتن", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "idioms"], "explanation": "توانایی پاسخ‌گویی و حل مسئله بدون آمادگی قبلی."},
+              {"english": "Push back", "persian": "مقاومت یا مخالفت سازنده کردن", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "work"], "explanation": "در محیط کار برای رد یا اصلاح یک خواسته غیرمنطقی استفاده می‌شود."},
+              {"english": "Resilient", "persian": "تاب‌آور و انعطاف‌پذیر در برابر سختی", "type": "word", "level": "advanced", "tags": ["aef", "book4", "mindset"], "explanation": "توانایی بازیابی سریع پس از شکست یا بحران."},
+              {"english": "Conscientious", "persian": "وظیفه‌شناس و دقیق", "type": "word", "level": "advanced", "tags": ["aef", "book4", "personality"], "explanation": "فردی که کارش را با دقت و وجدان کاری بالا انجام می‌دهد."}
+            ],
+            "examples": [
+              {"english": "Google used unconventional questions in interviews.", "persian": "گوگل در مصاحبه‌ها از پرسش‌های غیرمتعارف استفاده می‌کرد."},
+              {"english": "Live presentations force you to think on your feet.", "persian": "ارائه‌های زنده شما را وادار می‌کنند در لحظه و سریع فکر کنید."},
+              {"english": "The engineers pushed back on the rushed deadline.", "persian": "مهندسان با مهلت تحویل شتاب‌زده مخالفت کردند."},
+              {"english": "Resilient teams recover quickly from setbacks.", "persian": "تیم‌های تاب‌آور پس از موانع به‌سرعت بازیابی می‌شوند."},
+              {"english": "She is a conscientious editor who checks every line.", "persian": "او ویراستار وظیفه‌شناسی است که تک‌تک سطرها را بررسی می‌کند."}
+            ]
+          }
+        }
+      },
+      "Lesson 02 • AEF 4: Health, Flights & Weather": {
+        "parts": {
+          "Part 01 - Health & Aviation": {
+            "items": [
+              {"english": "Symptom", "persian": "نشانه یا علامت بیماری", "type": "word", "level": "advanced", "tags": ["aef", "book4", "health"], "explanation": "نشانه جسمی یا روحی یک بیماری مانند تب یا سرفه."},
+              {"english": "Allergic reaction", "persian": "واکنش آلرژیک", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "health"], "explanation": "پاسخ سیستم ایمنی به دارو یا ماده غذایی حساسیت‌زا."},
+              {"english": "Faint", "persian": "ضعف کردن / از هوش رفتن", "type": "word", "level": "advanced", "tags": ["aef", "book4", "health"], "explanation": "در صفت همچنین به معنی کم‌نور یا ضعیف نیز هست."},
+              {"english": "Turbulence", "persian": "تلاطم هوا در پرواز", "type": "word", "level": "advanced", "tags": ["aef", "book4", "flights"], "explanation": "تکان‌های شدید هواپیما در اثر جریان‌های هوایی ناپایدار."},
+              {"english": "Runway", "persian": "باند فرودگاه", "type": "word", "level": "advanced", "tags": ["aef", "book4", "flights"], "explanation": "محل فرود و برخاستن هواپیما؛ با aisle داخل هواپیما اشتباه نشود."},
+              {"english": "Layover", "persian": "توقف میان‌راهی بین دو پرواز", "type": "word", "level": "advanced", "tags": ["aef", "book4", "flights"], "explanation": "فاصله انتظار در فرودگاه واسط بین دو پرواز متوالی."}
+            ],
+            "examples": [
+              {"english": "A dry cough is a common winter symptom.", "persian": "سرفه خشک یک علامت رایج در فصل زمستان است."},
+              {"english": "Tell the pharmacist about any allergic reaction.", "persian": "هرگونه واکنش آلرژیک را به داروساز اطلاع دهید."},
+              {"english": "He felt dizzy and thought he might faint.", "persian": "سرگیجه داشت و فکر کرد ممکن است از هوش برود."},
+              {"english": "Fasten your seatbelt during turbulence.", "persian": "هنگام تلاطم هوا کمربند ایمنی خود را ببندید."},
+              {"english": "The plane taxied down the runway.", "persian": "هواپیما روی باند فرودگاه به حرکت درآمد."},
+              {"english": "We had a four-hour layover in Vienna.", "persian": "ما در وین چهار ساعت توقف میان‌راهی داشتیم."}
+            ]
+          },
+          "Part 02 - Extreme Weather & Risk": {
+            "items": [
+              {"english": "Heatwave", "persian": "موج گرمای شدید", "type": "word", "level": "advanced", "tags": ["aef", "book4", "weather"], "explanation": "دوره‌ای طولانی با دمای غیرمعمول و بسیار بالا."},
+              {"english": "Blizzard", "persian": "کولاک و بوران شدید", "type": "word", "level": "advanced", "tags": ["aef", "book4", "weather"], "explanation": "طوفان برف همراه با باد شدید و دید کم."},
+              {"english": "Take risks", "persian": "ریسک پذیرفتن", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "decisions"], "explanation": "هم‌نشینی طبیعی با فعل take: take calculated risks."}
+            ],
+            "examples": [
+              {"english": "Southern cities faced a record heatwave.", "persian": "شهرهای جنوبی با موج گرمای بی‌سابقه‌ای روبه‌رو شدند."},
+              {"english": "Flights stopped because of the overnight blizzard.", "persian": "پروازها به دلیل کولاک شبانه متوقف شدند."},
+              {"english": "Entrepreneurs often take calculated risks.", "persian": "کارآفرینان اغلب ریسک‌های حساب‌شده می‌پذیرند."}
+            ]
+          }
+        }
+      },
+      "Lesson 03 • AEF 4: Emotions, Sleep & Reporting": {
+        "parts": {
+          "Part 01 - Focus & Sleep": {
+            "items": [
+              {"english": "Overwhelmed", "persian": "کلافه و زیر فشار زیاد قرار گرفته", "type": "word", "level": "advanced", "tags": ["aef", "book4", "feelings"], "explanation": "احساس غرق شدن در کار، مسئولیت یا احساسات شدید."},
+              {"english": "Astonished", "persian": "به‌شدت متعجب و شگفت‌زده", "type": "word", "level": "advanced", "tags": ["aef", "book4", "feelings"], "explanation": "صفت قوی‌تر معادل very surprised."},
+              {"english": "Get used to", "persian": "در حال عادت کردن به", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "grammar"], "explanation": "بعد از to اسم یا فعل ing-دار می‌آید (فرایند عادت کردن)."},
+              {"english": "Be used to", "persian": "عادت داشتن به", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "grammar"], "explanation": "نشان‌دهنده وضعیتی است که هم‌اکنون برایتان عادی شده است (+ فعل ing-دار)."},
+              {"english": "Insomnia", "persian": "بی‌خوابی مزمن", "type": "word", "level": "advanced", "tags": ["aef", "book4", "sleep"], "explanation": "اختلال در به خواب رفتن یا تداوم خواب."},
+              {"english": "Brain fog", "persian": "کاهش تمرکز و گیجی ذهنی", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "sleep"], "explanation": "حالت کندی ذهن و خستگی فکری بر اثر کم‌خوابی یا استرس."},
+              {"english": "Well-rested", "persian": "سرحال و کاملاً استراحت‌کرده", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "sleep"], "explanation": "صفت مرکب برای کسی که خواب کافی و باکیفیت داشته است."}
+            ],
+            "examples": [
+              {"english": "New hires sometimes feel overwhelmed at first.", "persian": "نیروهای تازه‌وارد گاهی در ابتدا زیر فشار کار احساس کلافگی می‌کنند."},
+              {"english": "We were astonished by how fast the team shipped.", "persian": "از سرعت بالای تیم در عرضه محصول شگفت‌زده شدیم."},
+              {"english": "It took weeks to get used to waking up at six.", "persian": "هفته‌ها طول کشید تا به بیدار شدن در ساعت شش عادت کنم."},
+              {"english": "She is used to presenting in English.", "persian": "او به ارائه دادن به زبان انگلیسی عادت دارد."},
+              {"english": "Late caffeine can trigger insomnia.", "persian": "مصرف کافئین در ساعات پایانی شب می‌تواند باعث بی‌خوابی شود."},
+              {"english": "A brisk walk clears afternoon brain fog.", "persian": "یک پیاده‌روی تند گیجی ذهنی بعدازظهر را برطرف می‌کند."},
+              {"english": "You look well-rested after your weekend off.", "persian": "بعد از تعطیلات آخر هفته کاملاً سرحال و استراحت‌کرده به نظر می‌رسی."}
+            ]
+          },
+          "Part 02 - Reporting Verbs": {
+            "items": [
+              {"english": "Blame", "persian": "سرزنش و مقصر دانستن", "type": "word", "level": "advanced", "tags": ["aef", "book4", "reporting"], "explanation": "ساختار: blame someone for something."},
+              {"english": "Deny", "persian": "انکار کردن", "type": "word", "level": "advanced", "tags": ["aef", "book4", "reporting"], "explanation": "اگر بعد از deny فعل بیاید، با ing می‌آید."},
+              {"english": "Warn", "persian": "هشدار دادن", "type": "word", "level": "advanced", "tags": ["aef", "book4", "reporting"], "explanation": "ساختار: warn someone of/about something یا not to do something."}
+            ],
+            "examples": [
+              {"english": "Focus on fixes rather than placing blame.", "persian": "به‌جای مقصر دانستن دیگران روی راه‌حل‌ها تمرکز کن."},
+              {"english": "He couldn't deny the evidence in the logs.", "persian": "او نتوانست شواهد موجود در گزارش‌ها را انکار کند."},
+              {"english": "Weather alerts warned drivers of icy roads.", "persian": "هشدارهای هواشناسی رانندگان را از جاده‌های یخ‌زده مطلع کردند."}
+            ]
+          }
+        }
+      },
+      "Lesson 04 • AEF 4: Cities, Media & Launch": {
+        "parts": {
+          "Part 01 - Urban Policy & Media": {
+            "items": [
+              {"english": "Admittedly", "persian": "باید اذعان کرد که", "type": "word", "level": "advanced", "tags": ["aef", "book4", "discourse"], "explanation": "قید جمله‌ای برای پذیرش یک نکته قبل از بیان استدلال اصلی."},
+              {"english": "Foot traffic", "persian": "تردد عابران پیاده / مشتریان حضوری", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "business"], "explanation": "تعداد افرادی که از مقابل یک فروشگاه یا خیابان عبور می‌کنند."},
+              {"english": "Viable alternative", "persian": "جایگزین عملی و قابل اجرا", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "collocations"], "explanation": "گزینه‌ای که در عمل واقع‌بینانه و شدنی باشد."},
+              {"english": "Phase out", "persian": "به‌تدریج کنار گذاشتن", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "business"], "explanation": "حذف مرحله‌به‌مرحله یک فناوری یا فرآیند قدیمی."},
+              {"english": "Biased", "persian": "جانبدارانه و غیرمنصفانه", "type": "word", "level": "advanced", "tags": ["aef", "book4", "media"], "explanation": "گزارش یا قضاوتی که یک‌سویه و بدون بی‌طرفی است."},
+              {"english": "Sensational", "persian": "جنجالی و اغراق‌آمیز", "type": "word", "level": "advanced", "tags": ["aef", "book4", "media"], "explanation": "در اخبار برای تیترهای پرهیاهو و هیجانی به‌کار می‌رود."},
+              {"english": "Word of mouth", "persian": "تبلیغ دهان‌به‌دهان", "type": "phrase", "level": "advanced", "tags": ["aef", "book4", "business"], "explanation": "معرفی محصول یا خدمت توسط مشتریان راضی به دیگران."},
+              {"english": "Launch", "persian": "عرضه و راه‌اندازی محصول", "type": "word", "level": "advanced", "tags": ["aef", "book4", "business"], "explanation": "هم اسم و هم فعل: launch a product."}
+            ],
+            "examples": [
+              {"english": "Admittedly, the initial prototype was too slow.", "persian": "باید اذعان کرد که نمونه اولیه بیش از حد کند بود."},
+              {"english": "Downtown bakeries depend on morning foot traffic.", "persian": "نانوایی‌های مرکز شهر به تردد صبحگاهی رهگذران وابسته‌اند."},
+              {"english": "Light rail offers a viable alternative to driving.", "persian": "قطار شهری جایگزینی عملی برای رانندگی ارائه می‌دهد."},
+              {"english": "The office phased out paper forms.", "persian": "اداره به‌تدریج فرم‌های کاغذی را کنار گذاشت."},
+              {"english": "Readers quickly spot biased reporting.", "persian": "خوانندگان به‌سرعت متوجه گزارش‌دهی جانبدارانه می‌شوند."},
+              {"english": "Ignore sensational headlines without sources.", "persian": "تیترهای جنجالی بدون منبع معتبر را نادیده بگیرید."},
+              {"english": "Great cafés grow mostly by word of mouth.", "persian": "کافه‌های عالی بیشتر از طریق معرفی دهان‌به‌دهان رشد می‌کنند."},
+              {"english": "They scheduled the product launch for Tuesday.", "persian": "آن‌ها عرضه محصول را برای روز سه‌شنبه زمان‌بندی کردند."}
+            ]
+          }
+        }
+      },
+      "Lesson 05 • AEF 5: Nuance & Thinking": {
+        "parts": {
+          "Part 01 - Subtlety & Communication": {
+            "items": [
+              {"english": "Read between the lines", "persian": "درک منظور پنهان پشت کلمات", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "فهمیدن معنای غیرمستقیم از لحن یا بافت جمله."},
+              {"english": "Understatement", "persian": "کم‌گویی / بیان خفیف‌تر از واقعیت", "type": "word", "level": "advanced", "tags": ["aef", "book5", "communication"], "explanation": "وقتی چیزی را بسیار ملایم‌تر از اندازه واقعی‌اش بیان می‌کنیم."},
+              {"english": "Candid feedback", "persian": "بازخورد صریح و صادقانه", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "work"], "explanation": "نقد شفاف و بدون تعارف اما سازنده."},
+              {"english": "Have reservations", "persian": "تردید و ملاحظه داشتن درباره چیزی", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "communication"], "explanation": "با حرف اضافه about می‌آید."},
+              {"english": "Nuance", "persian": "ظرافت و تفاوت ظریف معنایی", "type": "word", "level": "advanced", "tags": ["aef", "book5", "language"], "explanation": "اختلاف بسیار ظریف در معنی، لحن یا رنگ."},
+              {"english": "Vague", "persian": "مبهم و غیرشفاف", "type": "word", "level": "advanced", "tags": ["aef", "book5", "language"], "explanation": "توضیح کلی که جزئیات دقیق ندارد."},
+              {"english": "Ambiguous", "persian": "دوپهلو و چندمعنایی", "type": "word", "level": "advanced", "tags": ["aef", "book5", "language"], "explanation": "جمله‌ای که بیش از یک برداشت متفاوت از آن می‌شود."},
+              {"english": "In the long run", "persian": "در بلندمدت", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "نتیجه‌ای که در گذر زمان آشکار می‌شود."}
+            ],
+            "examples": [
+              {"english": "Reading between the lines, he wasn't convinced.", "persian": "با خواندن منظور پنهان حرف‌هایش، معلوم بود متقاعد نشده است."},
+              {"english": "Saying the exam was 'a bit hard' is an understatement.", "persian": "گفتن اینکه امتحان «کمی سخت» بود، کم‌گویی در برابر واقعیت است."},
+              {"english": "Managers value candid feedback from users.", "persian": "مدیران برای بازخورد صریح کاربران ارزش قائل‌اند."},
+              {"english": "We have reservations about signing so quickly.", "persian": "درباره امضا کردن به این زودی تردید و ملاحظاتی داریم."},
+              {"english": "Good translators preserve every subtle nuance.", "persian": "مترجمان خوب تمام ظرافت‌های دقیق معنایی را حفظ می‌کنند."},
+              {"english": "His answer was too vague to act on.", "persian": "پاسخ او آن‌قدر مبهم بود که نمی‌شد بر اساسش اقدام کرد."},
+              {"english": "Avoid ambiguous wording in contracts.", "persian": "از جمله‌بندی دوپهلو در قراردادها پرهیز کنید."},
+              {"english": "Daily practice pays off in the long run.", "persian": "تمرین روزانه در بلندمدت نتیجه می‌دهد."}
+            ]
+          },
+          "Part 02 - Cognitive Habits": {
+            "items": [
+              {"english": "Keep an open mind", "persian": "دید باز و بدون پیش‌داوری داشتن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "thinking"], "explanation": "آمادگی شنیدن ایده‌های جدید بدون تعصب."},
+              {"english": "Jump to conclusions", "persian": "عجولانه نتیجه‌گیری کردن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "قضاوت سریع پیش از بررسی مدارک کامل."},
+              {"english": "Procrastinate", "persian": "تعلل کردن و کار را عقب انداختن", "type": "word", "level": "advanced", "tags": ["aef", "book5", "habits"], "explanation": "عادت به تعویق انداختن کارهای مهم."},
+              {"english": "Multitasking", "persian": "چندکارگی همزمان", "type": "word", "level": "advanced", "tags": ["aef", "book5", "habits"], "explanation": "انجام همزمان چند کار که معمولاً تمرکز را کم می‌کند."}
+            ],
+            "examples": [
+              {"english": "Keep an open mind when hearing new ideas.", "persian": "هنگام شنیدن ایده‌های جدید دید بازی داشته باشید."},
+              {"english": "Let's review the data before jumping to conclusions.", "persian": "بیایید پیش از نتیجه‌گیری عجولانه داده‌ها را بررسی کنیم."},
+              {"english": "Breaking tasks down stops you from procrastinating.", "persian": "تقسیم کارها به بخش‌های کوچک مانع تعلل کردن شما می‌شود."},
+              {"english": "Multitasking often reduces deep concentration.", "persian": "چندکارگی همزمان اغلب تمرکز عمیق را کاهش می‌دهد."}
+            ]
+          }
+        }
+      },
+      "Lesson 06 • AEF 5: Decisions, Argument & Consequence": {
+        "parts": {
+          "Part 01 - Decisions & Turning Points": {
+            "items": [
+              {"english": "Turning point", "persian": "نقطه عطف", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "life"], "explanation": "رویداد یا تصمیمی که مسیر زندگی را به‌کلی تغییر می‌دهد."},
+              {"english": "Second-guess", "persian": "دچار تردید و شک پس از تصمیم شدن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "decisions"], "explanation": "بازبینی و تردید مداوم درباره تصمیمی که گرفته شده است."},
+              {"english": "Not for a second", "persian": "اصلاً و ابداً / حتی یک لحظه هم نه", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "تأکید قوی برای نفی کامل یک حس یا تردید."},
+              {"english": "Pan out", "persian": "نتیجه دادن / خوب پیش رفتن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "phrasal_verbs"], "explanation": "در پایان مشخص شدن موفقیت یک نقشه یا کار."},
+              {"english": "Detour", "persian": "مسیر انحرافی / تغییر مسیر موقت", "type": "word", "level": "advanced", "tags": ["aef", "book5", "life"], "explanation": "مسیر فرعی در رانندگی یا تغییر موقت در مسیر شغلی."},
+              {"english": "Autonomy", "persian": "استقلال عمل و خودگردانی", "type": "word", "level": "advanced", "tags": ["aef", "book5", "work"], "explanation": "آزادی عمل در تصمیم‌گیری بدون نظارت لحظه‌به‌لحظه."}
+            ],
+            "examples": [
+              {"english": "Moving cities was a turning point in her life.", "persian": "نقل‌مکان به شهری دیگر نقطه عطفی در زندگی او بود."},
+              {"english": "Trust your preparation and don't second-guess.", "persian": "به آمادگی خود اعتماد کن و مدام به تصمیمت شک نکن."},
+              {"english": "Did you regret quitting? Not for a second!", "persian": "آیا از کنار گذاشتنش پشیمان شدی؟ حتی یک لحظه هم نه!"},
+              {"english": "Let's see how the new strategy pans out.", "persian": "ببینیم استراتژی جدید چطور پیش می‌رود و چه نتیجه‌ای می‌دهد."},
+              {"english": "Every career detour teaches useful lessons.", "persian": "هر تغییر مسیر شغلی درس‌های مفیدی به همراه دارد."},
+              {"english": "Remote teams thrive on high trust and autonomy.", "persian": "تیم‌های دورکار بر پایه اعتماد بالا و استقلال عمل شکوفا می‌شوند."}
+            ]
+          },
+          "Part 02 - Persuasion & Consequences": {
+            "items": [
+              {"english": "Compelling", "persian": "متقاعدکننده و بسیار جذاب", "type": "word", "level": "advanced", "tags": ["aef", "book5", "persuasion"], "explanation": "دلیل یا داستانی که به‌شدت ذهن را درگیر و قانع می‌کند."},
+              {"english": "Plausible", "persian": "معقول و باورپذیر", "type": "word", "level": "advanced", "tags": ["aef", "book5", "logic"], "explanation": "توضیحی که منطقی و محتمل به نظر می‌رسد."},
+              {"english": "Inevitable", "persian": "اجتناب‌ناپذیر و حتمی", "type": "word", "level": "advanced", "tags": ["aef", "book5", "logic"], "explanation": "رخدادی که نمی‌توان جلوی وقوع آن را گرفت."},
+              {"english": "Repercussion", "persian": "پیامد و بازتاب غیرمستقیم", "type": "word", "level": "advanced", "tags": ["aef", "book5", "consequence"], "explanation": "اغلب به‌صورت جمع (repercussions) برای پیامدهای ناخواسته می‌آید."},
+              {"english": "Unforeseen", "persian": "پیش‌بینی‌نشده و غیرمنتظره", "type": "word", "level": "advanced", "tags": ["aef", "book5", "risk"], "explanation": "مشکل یا هزینه‌ای که از قبل قابل پیش‌بینی نبوده است."}
+            ],
+            "examples": [
+              {"english": "She made a compelling case for the redesign.", "persian": "او استدلال متقاعدکننده‌ای برای بازطراحی ارائه کرد."},
+              {"english": "That sounds like a plausible explanation.", "persian": "این توضیح منطقی و باورپذیر به نظر می‌رسد."},
+              {"english": "Minor bugs are inevitable during rapid changes.", "persian": "ایرادهای جزئی هنگام تغییرات سریع اجتناب‌ناپذیرند."},
+              {"english": "Consider the long-term repercussions first.", "persian": "ابتدا پیامدهای بلندمدت را در نظر بگیرید."},
+              {"english": "Keep reserve funds for unforeseen expenses.", "persian": "برای هزینه‌های پیش‌بینی‌نشده بودجه ذخیره نگه دارید."}
+            ]
+          }
+        }
+      },
+      "Lesson 07 • AEF 5: Critical Media, Analysis & Mastery": {
+        "parts": {
+          "Part 01 - Information Literacy": {
+            "items": [
+              {"english": "Take with a grain of salt", "persian": "با احتیاط و تردید پذیرفتن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "باور نکردن صددرصدی یک خبر یا ادعا پیش از راستی‌آزمایی."},
+              {"english": "As a rule of thumb", "persian": "به‌عنوان یک قاعده کلی و تجربی", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "معیار عملی ساده که معمولاً در اکثر موارد درست است."},
+              {"english": "Primary source", "persian": "منبع دست‌اول و اصلی", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "media"], "explanation": "سند یا شاهد اصلی یک رویداد نه نقل‌قول دوم."},
+              {"english": "Clickbait", "persian": "تیتر فریبنده برای گرفتن کلیک", "type": "word", "level": "advanced", "tags": ["aef", "book5", "media"], "explanation": "تیترهای اغراق‌شده آنلاین که فقط برای جذب بازدید نوشته می‌شوند."},
+              {"english": "Nothing of the sort", "persian": "اصلاً چنین چیزی نیست", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "emphasis"], "explanation": "عبارت قاطع برای رد کردن یک ادعا."},
+              {"english": "Go a long way toward", "persian": "کمک بزرگی کردن به", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "بعد از toward اسم یا فعل ing-دار می‌آید."}
+            ],
+            "examples": [
+              {"english": "Take viral social media claims with a grain of salt.", "persian": "ادعاهای وایرال شبکه‌های اجتماعی را با احتیاط و تردید بپذیرید."},
+              {"english": "As a rule of thumb, test edge cases early.", "persian": "به‌عنوان یک قاعده تجربی، موارد خاص را زودتر آزمایش کنید."},
+              {"english": "Verify quotes against the primary source.", "persian": "نقل‌قول‌ها را با منبع دست‌اول تطبیق دهید."},
+              {"english": "The article turned out to be pure clickbait.", "persian": "مقاله در نهایت یک تیتر فریبنده محض از آب درآمد."},
+              {"english": "The study proved nothing of the sort.", "persian": "این پژوهش اصلاً چنین چیزی را ثابت نکرد."},
+              {"english": "Clear notes go a long way toward smooth onboarding.", "persian": "یادداشت‌های شفاف کمک بزرگی به شروع روان همکاران جدید می‌کند."}
+            ]
+          },
+          "Part 02 - Analysis, Strategy & Expression": {
+            "items": [
+              {"english": "Discrepancy", "persian": "ناهمخوانی و مغایرت", "type": "word", "level": "advanced", "tags": ["aef", "book5", "analysis"], "explanation": "تفاوت غیرمنتظره بین دو عدد یا گزارش که باید هم‌خوان باشند."},
+              {"english": "Scrutinize", "persian": "به‌دقت موشکافی و بررسی کردن", "type": "word", "level": "advanced", "tags": ["aef", "book5", "analysis"], "explanation": "بررسی موشکافانه جزئیات بدون چشم‌پوشی."},
+              {"english": "Leverage", "persian": "اهرم قرار دادن / حداکثر استفاده را بردن", "type": "word", "level": "advanced", "tags": ["aef", "book5", "strategy"], "explanation": "بهره‌گیری هوشمندانه از منابع یا مزیت‌های موجود."},
+              {"english": "Trade-off", "persian": "موازنه و مصالحه بین دو گزینه", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "strategy"], "explanation": "از دست دادن یک مزیت در ازای به دست آوردن مزیتی دیگر."},
+              {"english": "Bottleneck", "persian": "گلوگاه و عامل کندی", "type": "word", "level": "advanced", "tags": ["aef", "book5", "strategy"], "explanation": "مرحله‌ای که باعث کندی یا توقف کل جریان کار می‌شود."},
+              {"english": "Spot on", "persian": "کاملاً دقیق و درست", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "عبارت محاوره‌ای اما پرکاربرد به معنی دقیقاً درست."},
+              {"english": "Walk away empty-handed", "persian": "دست‌خالی برگشتن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "idioms"], "explanation": "ترک کردن مذاکره یا رقابت بدون به دست آوردن نتیجه."},
+              {"english": "Rule out", "persian": "کنار گذاشتن / منتفی دانستن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "phrasal_verbs"], "explanation": "حذف کردن یک فرضیه یا گزینه از بررسی."},
+              {"english": "Bear in mind", "persian": "در نظر داشتن و فراموش نکردن", "type": "phrase", "level": "advanced", "tags": ["aef", "book5", "communication"], "explanation": "نکته‌ای مهم که هنگام تصمیم باید به یاد داشت."},
+              {"english": "Articulate", "persian": "به‌روشنی و شیوایی بیان کردن", "type": "word", "level": "advanced", "tags": ["aef", "book5", "speaking"], "explanation": "بیان روان، دقیق و قابل فهم ایده‌های پیچیده."},
+              {"english": "Coherent", "persian": "منسجم و منطقی", "type": "word", "level": "advanced", "tags": ["aef", "book5", "speaking"], "explanation": "سخنی که اجزای آن پیوستگی و نظم فکری دارند."}
+            ],
+            "examples": [
+              {"english": "Accountants flagged a discrepancy in the invoice.", "persian": "حسابداران مغایرتی را در فاکتور علامت‌گذاری کردند."},
+              {"english": "Inspectors scrutinized every safety certificate.", "persian": "بازرسان تک‌تک گواهی‌های ایمنی را موشکافانه بررسی کردند."},
+              {"english": "Leverage existing tools instead of reinventing them.", "persian": "به‌جای ساخت دوباره، از ابزارهای موجود بهره‌برداری کنید."},
+              {"english": "Speed versus battery life is a classic trade-off.", "persian": "سرعت در برابر عمر باتری یک موازنه کلاسیک است."},
+              {"english": "Manual reviews became a deployment bottleneck.", "persian": "بررسی‌های دستی به گلوگاه انتشار تبدیل شدند."},
+              {"english": "Your prediction about user demand was spot on.", "persian": "پیش‌بینی شما درباره تقاضای کاربران کاملاً دقیق بود."},
+              {"english": "Even if negotiations fail, you don't walk away empty-handed.", "persian": "حتی اگر مذاکرات به نتیجه نرسد، دست‌خالی برنمی‌گردید."},
+              {"english": "We shouldn't rule out a hybrid approach yet.", "persian": "هنوز نباید رویکرد ترکیبی را کنار بگذاریم."},
+              {"english": "Bear in mind that delivery takes three days.", "persian": "در نظر داشته باشید که ارسال سه روز زمان می‌برد."},
+              {"english": "She can articulate complex ideas simply.", "persian": "او می‌تواند ایده‌های پیچیده را بسیار ساده و شیوا بیان کند."},
+              {"english": "Present a coherent summary at the end.", "persian": "در پایان یک جمع‌بندی منسجم ارائه دهید."}
+            ]
+          }
+        }
+      }
+    }
+  }
+}

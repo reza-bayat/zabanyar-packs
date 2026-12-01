@@ -1,0 +1,257 @@
+{
+  "github_aef_2_3_vocab": {
+    "title": "American English File • Books 2 & 3",
+    "days": {
+      "Lesson 01 • AEF 2: Personality & Airport": {
+        "parts": {
+          "Part 01 - Character & Travel Terms": {
+            "items": [
+              {"english": "Extroverted", "persian": "برون‌گرا و اجتماعی", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "personality"], "explanation": "متضاد introverted (درون‌گرا) است."},
+              {"english": "Generous", "persian": "سخاوتمند و دست‌ودل‌باز", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "personality"], "explanation": "با ساختار generous of someone یا generous with money می‌آید."},
+              {"english": "Talkative", "persian": "پرحرف و خوش‌صحبت", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "personality"], "explanation": "توصیف فردی که زیاد صحبت می‌کند."},
+              {"english": "Hardworking", "persian": "سخت‌کوش و پرکار", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "personality"], "explanation": "صفتی مثبت برای دانش‌آموزان یا همکاران پرتلاش."},
+              {"english": "Baggage claim", "persian": "محل تحویل چمدان در فرودگاه", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "airport"], "explanation": "بخش پس از کنترل گذرنامه برای گرفتن چمدان‌ها."},
+              {"english": "Boarding pass", "persian": "کارت پرواز", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "airport"], "explanation": "برگه یا بلیت دیجیتال برای سوار شدن به هواپیما."},
+              {"english": "Delayed", "persian": "دارای تاخیر", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "airport"], "explanation": "در تابلو اعلانات فرودگاه یا قطار به‌جای late استفاده می‌شود."}
+            ],
+            "examples": [
+              {"english": "My brother is very extroverted and talks to everyone.", "persian": "برادرم بسیار برون‌گرا است و با همه صحبت می‌کند."},
+              {"english": "It was generous of you to pay for lunch.", "persian": "از لطف و سخاوت شما بود که هزینه ناهار را حساب کردید."},
+              {"english": "She is usually quiet, not talkative at all.", "persian": "او معمولاً ساکت است و اصلاً پرحرف نیست."},
+              {"english": "Hardworking students review a little each day.", "persian": "دانش‌آموزان سخت‌کوش هر روز مقدار کمی مرور می‌کنند."},
+              {"english": "Let's meet right by baggage claim.", "persian": "بیا دقیقاً کنار سالن تحویل بار هم را ببینیم."},
+              {"english": "Please show your passport and boarding pass.", "persian": "لطفاً گذرنامه و کارت پرواز خود را نشان دهید."},
+              {"english": "Our flight was delayed due to fog.", "persian": "پرواز ما به دلیل مه با تاخیر انجام شد."}
+            ]
+          }
+        }
+      },
+      "Lesson 02 • AEF 2: Restaurant & Shopping Issues": {
+        "parts": {
+          "Part 01 - Ordering & Polite Requests": {
+            "items": [
+              {"english": "Medium-rare", "persian": "نیم‌پز و آبدار (استیک)", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "restaurant"], "explanation": "میزان پخت استیک که وسط آن کمی صورتی و آبدار است."},
+              {"english": "Well-done", "persian": "کاملاً پخته", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "restaurant"], "explanation": "گوشت یا غذایی که کاملاً مغزپخت شده است."},
+              {"english": "Hate to be a bother", "persian": "نمی‌خواهم اسباب زحمت شوم", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "politeness"], "explanation": "پیش‌درآمد مودبانه هنگام درخواست تغییر یا اصلاح سفارش."},
+              {"english": "Right away", "persian": "بلافاصله / همین الان", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "service"], "explanation": "پاسخ سریع کارکنان به درخواست مشتری."}
+            ],
+            "examples": [
+              {"english": "I ordered my steak medium-rare.", "persian": "من استیکم را نیم‌پز سفارش دادم."},
+              {"english": "Make sure the chicken is well-done.", "persian": "مطمئن شوید مرغ کاملاً پخته باشد."},
+              {"english": "I hate to be a bother, could you warm this up?", "persian": "نمی‌خواهم اسباب زحمت شوم، می‌شود این را کمی گرم کنید؟"},
+              {"english": "I'll bring the correct order right away.", "persian": "همین الان سفارش درست را می‌آورم."}
+            ]
+          },
+          "Part 02 - Returns & Exchanges": {
+            "items": [
+              {"english": "Exchange", "persian": "تعویض کردن کالا", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "shopping"], "explanation": "با حرف اضافه for برای تعویض با سایز یا رنگ دیگر می‌آید."},
+              {"english": "Refund", "persian": "بازپرداخت وجه", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "shopping"], "explanation": "پس گرفتن پول کالای مرجوعی."},
+              {"english": "Sold out", "persian": "فروخته شده / ناموجود", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "shopping"], "explanation": "وقتی تمام موجودی کالا یا بلیت تمام شده است."},
+              {"english": "Store credit", "persian": "اعتبار خرید در همان فروشگاه", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "shopping"], "explanation": "مبلغی که به‌جای پول نقد برای خرید بعدی در فروشگاه ثبت می‌شود."}
+            ],
+            "examples": [
+              {"english": "Can I exchange these shoes for a bigger size?", "persian": "می‌توانم این کفش‌ها را با سایز بزرگ‌تر تعویض کنم؟"},
+              {"english": "They offered a full refund within two weeks.", "persian": "آن‌ها بازپرداخت کامل وجه را تا دو هفته ارائه دادند."},
+              {"english": "Size ten is completely sold out.", "persian": "سایز ده کاملاً تمام شده است."},
+              {"english": "You can get store credit instead of cash.", "persian": "به‌جای پول نقد می‌توانید اعتبار خرید از فروشگاه بگیرید."}
+            ]
+          }
+        }
+      },
+      "Lesson 03 • AEF 2: City Transit & Housework": {
+        "parts": {
+          "Part 01 - Subway & City Navigation": {
+            "items": [
+              {"english": "Express train", "persian": "قطار سریع‌السیر", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "transit"], "explanation": "قطار مترو یا بین‌شهری که فقط در ایستگاه‌های اصلی توقف می‌کند."},
+              {"english": "Skip a stop", "persian": "رد کردن یک ایستگاه بدون توقف", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "transit"], "explanation": "توقف نکردن قطار یا اتوبوس در یک ایستگاه."},
+              {"english": "Transfer to", "persian": "تعویض خط به", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "transit"], "explanation": "عوض کردن خط مترو یا اتوبوس در ایستگاه تقاطعی."},
+              {"english": "Downtown", "persian": "مرکز تجاری یا جنوب شهر", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "city"], "explanation": "بدون حرف اضافه to به‌کار می‌رود: go downtown."}
+            ],
+            "examples": [
+              {"english": "Take the express train to save twenty minutes.", "persian": "سوار قطار سریع‌السیر شو تا بیست دقیقه در زمان صرفه‌جویی کنی."},
+              {"english": "This train skips 14th Street.", "persian": "این قطار در ایستگاه خیابان چهاردهم توقف نمی‌کند."},
+              {"english": "Transfer to the C train at 34th Street.", "persian": "در ایستگاه خیابان سی‌وچهارم خط را به قطار C عوض کنید."},
+              {"english": "Let's take the subway downtown.", "persian": "بیا با مترو به مرکز شهر برویم."}
+            ]
+          },
+          "Part 02 - Daily Chores": {
+            "items": [
+              {"english": "Make the bed", "persian": "مرتب کردن تختخواب", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "chores"], "explanation": "برای مرتب کردن تخت از make (نه do) استفاده می‌کنیم."},
+              {"english": "Do the laundry", "persian": "لباس‌ها را شستن", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "chores"], "explanation": "شست‌وشوی لباس‌ها با فعل do به‌کار می‌رود."},
+              {"english": "Take out the trash", "persian": "زباله را بیرون بردن", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "chores"], "explanation": "در بریتانیایی rubbish جایگزین trash می‌شود."},
+              {"english": "Pick up", "persian": "برداشتن / سر راه سوار کردن", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "phrasal_verbs"], "explanation": "فعل عبارتی دوحالته: برداشتن وسیله یا رساندن/سوار کردن کسی با ماشین."}
+            ],
+            "examples": [
+              {"english": "I always make the bed before leaving home.", "persian": "من همیشه قبل از خروج از خانه تختم را مرتب می‌کنم."},
+              {"english": "I need to do the laundry tonight.", "persian": "امشب باید لباس‌ها را بشویم."},
+              {"english": "Don't forget to take out the trash.", "persian": "فراموش نکن زباله‌ها را بیرون ببری."},
+              {"english": "Can you pick me up from the station?", "persian": "می‌توانی سر راه مرا از ایستگاه سوار کنی؟"}
+            ]
+          }
+        }
+      },
+      "Lesson 04 • AEF 2: Mindset & Phrasal Verbs": {
+        "parts": {
+          "Part 01 - Attitudes & Emotions": {
+            "items": [
+              {"english": "Impatient", "persian": "کم‌طاقت و بی‌صبر", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "feelings"], "explanation": "با پیشوند منفی im- ساخته می‌شود (متضاد patient)."},
+              {"english": "Uncomfortable", "persian": "ناراحت / ناخوشایند", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "feelings"], "explanation": "برای لباس تنگ، صندلی سفت یا موقعیت معذب‌کننده."},
+              {"english": "Optimist", "persian": "آدم خوش‌بین", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "mindset"], "explanation": "کسی که همیشه جنبه مثبت و امیدوارکننده را می‌بیند."},
+              {"english": "Pessimist", "persian": "آدم بدبین", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "mindset"], "explanation": "متضاد optimist؛ کسی که بدترین نتیجه را انتظار دارد."},
+              {"english": "Promise", "persian": "قول دادن / قول", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "communication"], "explanation": "برای قول دادن در زمان حال معمولاً با will همراه می‌شود: I promise I'll..."},
+              {"english": "Coincidence", "persian": "تصادف و هم‌زمانی عجیب", "type": "word", "level": "intermediate", "tags": ["aef", "book2", "life"], "explanation": "رخ دادن هم‌زمان دو اتفاق بدون برنامه‌ریزی قبلی."}
+            ],
+            "examples": [
+              {"english": "Waiting in heavy traffic makes me impatient.", "persian": "انتظار در ترافیک سنگین مرا بی‌صبر می‌کند."},
+              {"english": "These new boots feel uncomfortable.", "persian": "این پوتین‌های جدید راحت نیستند."},
+              {"english": "An optimist looks for solutions in hard times.", "persian": "یک فرد خوش‌بین در روزهای سخت دنبال راه‌حل می‌گردد."},
+              {"english": "Don't be a pessimist—give it a try!", "persian": "بدبین نباش — یک بار امتحانش کن!"},
+              {"english": "I promise I'll call you when I arrive.", "persian": "قول می‌دهم وقتی رسیدم به تو زنگ بزنم."},
+              {"english": "Meeting on the same flight was a coincidence.", "persian": "هم‌سفر شدنمان در یک پرواز کاملاً تصادفی بود."}
+            ]
+          },
+          "Part 02 - Key Phrasal Verbs": {
+            "items": [
+              {"english": "Get along with", "persian": "سازگار بودن و خوب تا کردن با", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "phrasal_verbs"], "explanation": "داشتن رابطه دوستانه و صمیمی با همکاران یا خانواده."},
+              {"english": "Give up", "persian": "تسلیم شدن / ترک کردن عادت", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "phrasal_verbs"], "explanation": "فعل بعد از give up به‌صورت ing-دار می‌آید (give up smoking)."},
+              {"english": "Look up", "persian": "جستجو کردن در فرهنگ لغت", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "phrasal_verbs"], "explanation": "پیدا کردن معنی کلمه یا اطلاعات در کتاب یا اینترنت."},
+              {"english": "Put off", "persian": "به تعویق انداختن", "type": "phrase", "level": "intermediate", "tags": ["aef", "book2", "phrasal_verbs"], "explanation": "هم‌معنی postpone است و بعد از آن فعل با ing می‌آید."}
+            ],
+            "examples": [
+              {"english": "Do you get along with your coworkers?", "persian": "آیا با همکارانت رابطه خوبی داری و کنار می‌آیی؟"},
+              {"english": "Never give up when learning a language.", "persian": "در یادگیری زبان هیچ‌وقت تسلیم نشوید."},
+              {"english": "Look up unfamiliar words in context first.", "persian": "ابتدا کلمات ناآشنا را در متن بررسی و جستجو کنید."},
+              {"english": "Don't put off studying until tomorrow.", "persian": "مطالعه را به فردا موکول نکنید."}
+            ]
+          }
+        }
+      },
+      "Lesson 05 • AEF 3: Personality & Money": {
+        "parts": {
+          "Part 01 - Deeper Personality Traits": {
+            "items": [
+              {"english": "Spicy", "persian": "تند و پرادویه", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "food"], "explanation": "غذایی که فلفل یا ادویه زیاد دارد."},
+              {"english": "Affectionate", "persian": "مهربان و پرمحبت", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "personality"], "explanation": "فردی که احساسات مهربانانه خود را ابراز می‌کند."},
+              {"english": "Competitive", "persian": "رقابت‌جو", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "personality"], "explanation": "تمایل شدید به برنده شدن در کار یا بازی."},
+              {"english": "Stubborn", "persian": "لجباز و سرسخت", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "personality"], "explanation": "کسی که به‌سختی نظر یا تصمیمش را عوض می‌کند."},
+              {"english": "Reliable", "persian": "قابل اعتماد و اتکا", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "personality"], "explanation": "برای آدم‌های خوش‌قول و وسایل حمل‌ونقل منظم استفاده می‌شود."},
+              {"english": "Sensitive", "persian": "حساس و زودرنج", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "personality"], "explanation": "مواظب باشید با sensible (عاقل و منطقی) اشتباه نشود."}
+            ],
+            "examples": [
+              {"english": "Do you enjoy spicy Mexican food?", "persian": "آیا از غذاهای تند مکزیکی خوشت می‌آید؟"},
+              {"english": "She is very affectionate toward her family.", "persian": "او نسبت به خانواده‌اش بسیار مهربان و پرمحبت است."},
+              {"english": "He's too competitive even during board games.", "persian": "او حتی در بازی‌های رومیزی هم بیش از حد رقابت‌جو است."},
+              {"english": "Once he decides, he's quite stubborn.", "persian": "وقتی تصمیمی بگیرد، حسابی سرسخت و لجباز می‌شود."},
+              {"english": "Public transit is reliable in this district.", "persian": "حمل‌ونقل عمومی در این منطقه قابل اتکا است."},
+              {"english": "Be tactful—she is sensitive about feedback.", "persian": "با نزاکت رفتار کن؛ او روی بازخوردها حساس است."}
+            ]
+          },
+          "Part 02 - Personal Finance": {
+            "items": [
+              {"english": "Mortgage", "persian": "وام مسکن", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "money"], "explanation": "حرف t در این کلمه تلفظ نمی‌شود (/ˈmɔːrɡɪdʒ/)."},
+              {"english": "Afford", "persian": "توانایی مالی خرید چیزی را داشتن", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "money"], "explanation": "معمولاً با can/can't/could می‌آید."},
+              {"english": "Owe", "persian": "بدهکار بودن", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "money"], "explanation": "هم‌تلفظ با حرف O است (/oʊ/)."},
+              {"english": "Live on", "persian": "گذران زندگی کردن با درآمدی خاص", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "money"], "explanation": "تامین هزینه‌های زندگی با یک مبلغ مشخص."}
+            ],
+            "examples": [
+              {"english": "They applied for a twenty-year mortgage.", "persian": "آن‌ها برای یک وام مسکن بیست‌ساله درخواست دادند."},
+              {"english": "We can't afford a larger apartment yet.", "persian": "هنوز توان مالی خرید یا اجاره آپارتمان بزرگ‌تر را نداریم."},
+              {"english": "How much do I owe you for the coffee?", "persian": "بابت قهوه چقدر به شما بدهکارم؟"},
+              {"english": "It's hard to live on a small stipend.", "persian": "زندگی کردن با یک مقرری کم دشوار است."}
+            ]
+          }
+        }
+      },
+      "Lesson 06 • AEF 3: Traffic, Manners & Sports": {
+        "parts": {
+          "Part 01 - Transportation & Rules": {
+            "items": [
+              {"english": "Rush hour", "persian": "ساعت اوج شلوغی ترافیک", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "traffic"], "explanation": "ساعت رفت‌وآمد صبح و عصر که خیابان‌ها شلوغ است."},
+              {"english": "Traffic jam", "persian": "ترافیک سنگین و راه‌بندان", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "traffic"], "explanation": "معمولاً با عبارت stuck in می‌آید."},
+              {"english": "Speed limit", "persian": "حداکثر سرعت مجاز", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "traffic"], "explanation": "سقف سرعت قانونی در جاده یا خیابان."},
+              {"english": "Pedestrian zone", "persian": "منطقه مخصوص عابران پیاده", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "traffic"], "explanation": "بخش سنگفرش‌شده بدون ورود خودرو."},
+              {"english": "Overhead bin", "persian": "محفظه بار بالای صندلی هواپیما", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "travel"], "explanation": "محل قرار دادن چمدان دستی داخل کابین هواپیما."}
+            ],
+            "examples": [
+              {"english": "Avoid the highway during morning rush hour.", "persian": "در ساعت اوج ترافیک صبح از بزرگراه دوری کنید."},
+              {"english": "We were stuck in a traffic jam for an hour.", "persian": "یک ساعت در ترافیک سنگین گیر افتادیم."},
+              {"english": "The speed limit near schools is twenty-five.", "persian": "محدودیت سرعت نزدیک مدارس بیست‌وپنج است."},
+              {"english": "Cars cannot enter the pedestrian zone.", "persian": "خودروها اجازه ورود به پیاده‌راه را ندارند."},
+              {"english": "Place your suitcase in the overhead bin.", "persian": "چمدان دستی خود را در محفظه بالای صندلی قرار دهید."}
+            ]
+          },
+          "Part 02 - Social Etiquette & Sports": {
+            "items": [
+              {"english": "Would you mind...?", "persian": "اشکالی ندارد اگر...؟", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "manners"], "explanation": "فعل بعد از Would you mind همیشه با ing می‌آید."},
+              {"english": "Be supposed to", "persian": "قرار بودن / طبق قانون موظف بودن", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "obligation"], "explanation": "برای بیان وظیفه، قانون یا قرار قبلی."},
+              {"english": "Frustrating", "persian": "کلافه‌کننده و ناامیدکننده", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "feelings"], "explanation": "صفت با -ing برای توصیف موقعیت یا شیء."},
+              {"english": "Embarrassed", "persian": "خجالت‌زده / معذب", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "feelings"], "explanation": "صفت با -ed برای توصیف احساس شخص."},
+              {"english": "Referee", "persian": "داور مسابقه ورزشی", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "sports"], "explanation": "داور در فوتبال، بسکتبال و رشته‌های میدانی."},
+              {"english": "Spectator", "persian": "تماشاگر مسابقه", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "sports"], "explanation": "تماشاگر حاضر در ورزشگاه یا رویداد زنده."},
+              {"english": "Catch up", "persian": "مرور خبرها پس از مدتی دوری", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "relationships"], "explanation": "دیدار با دوستان قدیمی برای شنیدن خبرهای تازه."},
+              {"english": "Turn out to be", "persian": "در پایان معلوم شدن", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "stories"], "explanation": "آشکار شدن نتیجه یا حقیقت یک ماجرا در پایان."},
+              {"english": "Close friend", "persian": "دوست صمیمی", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "relationships"], "explanation": "هم‌نشینی طبیعی به معنی دوست بسیار نزدیک."}
+            ],
+            "examples": [
+              {"english": "Would you mind lowering your voice?", "persian": "اشکالی ندارد صدایتان را کمی پایین بیاورید؟"},
+              {"english": "You're supposed to check in twenty minutes early.", "persian": "قرار است بیست دقیقه زودتر پذیرش شوید."},
+              {"english": "Slow internet during meetings is frustrating.", "persian": "اینترنت کند هنگام جلسات واقعاً کلافه‌کننده است."},
+              {"english": "I felt embarrassed when I forgot his name.", "persian": "وقتی اسمش را فراموش کردم خجالت کشیدم."},
+              {"english": "The referee blew the whistle twice.", "persian": "داور دو بار سوت زد."},
+              {"english": "Thousands of spectators cheered in the stadium.", "persian": "هزاران تماشاگر در ورزشگاه تشویق کردند."},
+              {"english": "Let's meet for tea and catch up.", "persian": "بیا برای چای هم را ببینیم و از حال هم باخبر شویم."},
+              {"english": "The rumor turned out to be false.", "persian": "در نهایت معلوم شد آن شایعه دروغ بوده است."},
+              {"english": "We've been close friends since college.", "persian": "ما از دوران دانشگاه دوستان صمیمی بوده‌ایم."}
+            ]
+          }
+        }
+      },
+      "Lesson 07 • AEF 3: Cinema, Housing & Career": {
+        "parts": {
+          "Part 01 - Movies & Renting a Home": {
+            "items": [
+              {"english": "Cast", "persian": "فهرست بازیگران فیلم", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "cinema"], "explanation": "مجموعه همه بازیگران یک فیلم یا تئاتر."},
+              {"english": "Plot", "persian": "خط داستانی فیلم یا کتاب", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "cinema"], "explanation": "روند اتفاقات اصلی داستان."},
+              {"english": "Soundtrack", "persian": "موسیقی متن فیلم", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "cinema"], "explanation": "مجموعه آهنگ‌ها و موسیقی‌های یک فیلم."},
+              {"english": "Renovated", "persian": "بازسازی و نوسازی شده", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "housing"], "explanation": "ساختمان یا اتاقی که اخیراً تعمیر و نوسازی شده است."},
+              {"english": "Security deposit", "persian": "ودیعه / پول پیش اجاره", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "housing"], "explanation": "مبلغ ضمانتی که ابتدای اجاره خانه پرداخت می‌شود."},
+              {"english": "Utilities", "persian": "هزینه قبوض آب، برق، گاز و گرمایش", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "housing"], "explanation": "خدمات زیربنایی منزل که معمولاً به‌صورت جمع استفاده می‌شود."},
+              {"english": "Lease", "persian": "قرارداد رسمی اجاره", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "housing"], "explanation": "همراه با فعل sign به‌کار می‌رود: sign a lease."}
+            ],
+            "examples": [
+              {"english": "The film has an impressive cast.", "persian": "این فیلم گروه بازیگران چشمگیری دارد."},
+              {"english": "The plot was unpredictable until the end.", "persian": "خط داستانی تا پایان غیرقابل‌پیش‌بینی بود."},
+              {"english": "I still listen to that movie's soundtrack.", "persian": "هنوز به موسیقی متن آن فیلم گوش می‌دهم."},
+              {"english": "The kitchen was recently renovated.", "persian": "آشپزخانه به‌تازگی بازسازی شده است."},
+              {"english": "The security deposit equals one month's rent.", "persian": "مبلغ ودیعه برابر با اجاره یک ماه است."},
+              {"english": "Are utilities included in the rent?", "persian": "آیا هزینه قبوض آب و برق روی اجاره حساب شده است؟"},
+              {"english": "We signed a twelve-month lease.", "persian": "ما یک اجاره‌نامه دوازده‌ماهه امضا کردیم."}
+            ]
+          },
+          "Part 02 - Work, Consumers & Mystery": {
+            "items": [
+              {"english": "Resign", "persian": "استعفا دادن از شغل", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "work"], "explanation": "کناره‌گیری داوطلبانه از شغل؛ حرف g خوانده نمی‌شود (/rɪˈzaɪn/)."},
+              {"english": "Promote", "persian": "ارتقای شغلی دادن", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "work"], "explanation": "در حالت مجهول: be promoted to..."},
+              {"english": "Self-employed", "persian": "خویش‌فرما / دارای شغل آزاد", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "work"], "explanation": "کسی که برای خودش کار می‌کند نه برای کارفرما."},
+              {"english": "Complain", "persian": "شکایت و گلایه کردن", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "communication"], "explanation": "با حرف اضافه about می‌آید: complain about something."},
+              {"english": "Bargain", "persian": "چانه زدن / خرید به‌صرفه", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "shopping"], "explanation": "کالایی که با قیمت بسیار خوب و ارزان‌تر از ارزش واقعی خریده شود."},
+              {"english": "Lucky break", "persian": "شانس و فرصت خوب غیرمنتظره", "type": "phrase", "level": "intermediate", "tags": ["aef", "book3", "luck"], "explanation": "فرصتی ناگهانی که مسیر موفقیت را هموار می‌کند."},
+              {"english": "Unplug", "persian": "از برق کشیدن / فاصله گرفتن از موبایل", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "tech"], "explanation": "کشیدن دوشاخه از پریز یا استراحت کردن از وسایل دیجیتال."},
+              {"english": "Alibi", "persian": "مدرک بی‌گناهی (حضور در جای دیگر)", "type": "word", "level": "intermediate", "tags": ["aef", "book3", "mystery"], "explanation": "مدرکی که ثابت می‌کند متهم هنگام وقوع جرم جای دیگری بوده است."}
+            ],
+            "examples": [
+              {"english": "He decided to resign and start a business.", "persian": "او تصمیم گرفت استعفا دهد و کسب‌وکاری راه‌اندازی کند."},
+              {"english": "She was promoted to team lead.", "persian": "او به سمت سرپرست تیم ارتقا یافت."},
+              {"english": "Many graphic designers are self-employed.", "persian": "بسیاری از طراحان گرافیک به‌صورت مستقل کار می‌کنند."},
+              {"english": "Customers rarely complain about fast service.", "persian": "مشتریان به‌ندرت از خدمات سریع شکایت می‌کنند."},
+              {"english": "Half price for leather shoes is a real bargain.", "persian": "نصف قیمت برای کفش چرم یک خرید واقعاً به‌صرفه است."},
+              {"english": "Getting that internship was a lucky break.", "persian": "گرفتن آن دوره کارآموزی یک شانس بزرگ بود."},
+              {"english": "Unplug the charger when the battery is full.", "persian": "وقتی باتری پر شد شارژر را از برق بکشید."},
+              {"english": "The suspect had a solid alibi.", "persian": "مظنون مدرک محکمی داشت که در جای دیگری بوده است."}
+            ]
+          }
+        }
+      }
+    }
+  }
+}

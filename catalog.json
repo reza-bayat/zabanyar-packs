@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "packs": [
     {
       "id": "504_essential_words",
@@ -55,6 +55,21 @@
       "deckName": "AEF 4 & 5",
       "deckDescription": "دوره ۷ درسی واژگان پیشرفته American English File (جلد ۴ و ۵)",
       "file": "packs/aef_4_5_vocab.json",
+      "isBuiltInReady": false
+    },
+    {
+      "id": "everyday_english_stories",
+      "titleEnglish": "Everyday & Workplace English Stories",
+      "titlePersian": "مجموعه داستان‌ها و مکالمات واقعی انگلیسی (۸ داستان دوزبانه)",
+      "descriptionPersian": "۸ داستان مکالمه‌محور در سطوح مبتدی، متوسط و پیشرفته (فرودگاه، اجاره خانه، داروخانه، جلسه کاری، خدمات مشتریان و مذاکره) با ترجمه روان، نکات آموزشی و واژگان کلیدی.",
+      "category": "stories",
+      "type": "stories",
+      "level": "intermediate",
+      "wordCount": 8,
+      "version": 1,
+      "deckName": "داستان‌های مکالمه انگلیسی",
+      "deckDescription": "مجموعه ۸ داستان و مکالمه دوزبانه برای ذخیره آفلاین در بخش داستان‌ها",
+      "file": "packs/everyday_english_stories.json",
       "isBuiltInReady": false
     }
   ]
