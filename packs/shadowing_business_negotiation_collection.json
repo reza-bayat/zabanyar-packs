@@ -1,0 +1,3061 @@
+{
+  "packId": "shadowing_business_negotiation_collection",
+  "titleEnglish": "Shadowing Pack: Business, Negotiation & Networking",
+  "titlePersian": "سایه‌خوانی کسب‌وکار، مذاکره، شبکه‌سازی و خدمات مشتریان (۳۲ درس)",
+  "deckName": "سایه‌خوانی کسب‌وکار و مذاکره",
+  "deckDescription": "۳۲ درس حرفه‌ای شامل جلسات کاری، انگلیسی تجاری، اصول مذاکره، مذاکره حقوق، شبکه‌سازی و خدمات مشتریان با ترجمه فارسی، آوانگاری IPA و کلمات کلیدی.",
+  "version": 1,
+  "cards": [],
+  "stories": [],
+  "shadowingLessons": [
+    {
+      "id": "repo_business_meetings_team_meeting",
+      "title": "Weekly team meeting",
+      "titlePersian": "جلسه هماهنگی هفتگی تیم",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "مرور اولویت‌های هفته، بررسی موانع کاری و تعیین مسئول هر اقدام در جلسه تیمی.",
+      "culturalTipPersian": "در جلسات هفتگی کوتاه، آوردن سه نکته کلیدی (انجام‌شده، بعدی، مانع) وقت همه را ذخیره می‌کند.",
+      "lines": [
+        {
+          "speaker": "Manager",
+          "english": "Good morning, everyone! Let's kick off our weekly team check-in.",
+          "persian": "صبح بخیر همگی! بیایید جلسه هفتگی تیم را شروع کنیم.",
+          "ipa": "/kɪk ɒf ˈtʃɛk ɪn/",
+          "tip": "«kick off» اصطلاح رایج و پرانرژی برای شروع جلسه است.",
+          "keyWords": [
+            "kick off",
+            "check-in"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "We have three items on the agenda: launch progress, support tickets, and staffing.",
+          "persian": "سه مورد در دستور جلسه داریم: پیشرفت لانچ، تیکت‌های پشتیبانی و نیروی انسانی.",
+          "ipa": "/əˈdʒɛndə ˈstæfɪŋ/",
+          "tip": "بیان تعداد موارد در ابتدا ذهن تیم را منظم می‌کند.",
+          "keyWords": [
+            "agenda"
+          ]
+        },
+        {
+          "speaker": "Nora",
+          "english": "On launch progress, all checkout designs are finalized and handed to engineering.",
+          "persian": "در مورد پیشرفت لانچ، تمام طراحی‌های پرداخت نهایی و به مهندسی تحویل داده شده.",
+          "ipa": "/ˈfaɪnəˌlaɪzd/",
+          "tip": "«handed to» یعنی تحویل رسمی به تیم بعدی.",
+          "keyWords": [
+            "finalized"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Great—my team is running final QA checks and we're ninety percent done.",
+          "persian": "عالی؛ تیم من الان تست‌های نهایی کیفیت را اجرا می‌کند و نود درصد کار تمام است.",
+          "ipa": "/ˈnaɪnti pərˈsɛnt/",
+          "tip": "اعلام درصد پیشرفت تصویر دقیقی به مدیر می‌دهد.",
+          "keyWords": [
+            "final QA checks"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Awesome! Are there any blockers that could put Friday's deadline at risk?",
+          "persian": "عالی! آیا مانعی هست که ددلاین جمعه را به خطر بیندازد؟",
+          "ipa": "/ˈblɑːkərz ət rɪsk/",
+          "tip": "«put at risk» یعنی در معرض تأخیر یا آسیب قرار دادن.",
+          "keyWords": [
+            "blockers",
+            "at risk"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Just one—we're waiting on legal to approve the updated privacy banner.",
+          "persian": "فقط یکی؛ منتظریم بخش حقوقی بنر به‌روزشده حریم خصوصی را تأیید کند.",
+          "ipa": "/ˈliːɡəl əˈpruːv/",
+          "tip": "اعلام وابستگی به تیم دیگر باعث پیگیری سریع‌تر می‌شود.",
+          "keyWords": [
+            "approve",
+            "privacy banner"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "I'll follow up with Legal right after this call to keep things moving.",
+          "persian": "درست بعد از این جلسه با بخش حقوقی پیگیری می‌کنم تا کار معطل نماند.",
+          "ipa": "/ˈfɑːloʊ ʌp/",
+          "tip": "رهبری خوب یعنی برداشتن موانع پیش روی تیم.",
+          "keyWords": [
+            "follow up"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Thanks for the crisp updates, team—I'll post the action notes in Slack.",
+          "persian": "ممنون از گزارش‌های کوتاه و دقیق؛ یادداشت اقدامات را در اسلک می‌گذارم.",
+          "ipa": "/krɪsp ˈʌpdeɪts/",
+          "tip": "جمع‌بندی مکتوب همه را هم‌راستا نگه می‌دارد.",
+          "keyWords": [
+            "crisp updates",
+            "action notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_disagreeing_politely",
+      "title": "Disagreeing politely in meetings",
+      "titlePersian": "مخالفت محترمانه و حرفه‌ای در جلسات",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "بیان دیدگاه متفاوت بدون ایجاد تنش، با تکیه بر داده و احترام به نظر همکاران.",
+      "culturalTipPersian": "در فرهنگ کاری انگلیسی‌زبان، اول نقطه مشترک را تأیید کنید («I see your point, and...») و بعد زاویه خودتان را مطرح نمایید.",
+      "lines": [
+        {
+          "speaker": "Claire",
+          "english": "I think we should launch the full redesign to all users on Monday.",
+          "persian": "فکر می‌کنم باید بازطراحی کامل را دوشنبه برای همه کاربران منتشر کنیم.",
+          "ipa": "/rɪˈdiːzaɪn/",
+          "tip": "شروع شفاف بحث در جلسه تصمیم‌گیری.",
+          "keyWords": [
+            "full redesign"
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "english": "I completely see the appeal of moving fast, though I have one concern.",
+          "persian": "کاملاً جذابیت سریع پیش رفتن را می‌فهمم، اما یک نگرانی دارم.",
+          "ipa": "/əˈpiːl kənˈsɜːn/",
+          "tip": "الگوی طلایی مخالفت مؤدبانه: تأیید ← اما یک نگرانی.",
+          "keyWords": [
+            "appeal",
+            "concern"
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "english": "Please share it—I'd much rather catch risks now.",
+          "persian": "لطفاً بگو؛ خیلی ترجیح می‌دهم الان ریسک‌ها را پیدا کنیم.",
+          "ipa": "/kætʃ rɪsks/",
+          "tip": "باز بودن در برابر مخالفت نشانه امنیت روانی تیم است.",
+          "keyWords": [
+            "catch risks"
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "english": "Last quarter's rollout caused confusion when long-term customers had zero notice.",
+          "persian": "عرضه فصل قبل وقتی مشتریان قدیمی هیچ اطلاعی نداشتند باعث سردرگمی شد.",
+          "ipa": "/ˈrəʊlaʊt kənˈfjuːʒən/",
+          "tip": "ارجاع به سابقه واقعی نظر شما را مستند و غیرشخصی می‌کند.",
+          "keyWords": [
+            "rollout",
+            "confusion"
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "english": "That's a fair point. What approach would feel safer to you?",
+          "persian": "نکته منصفانه‌ای است. چه رویکردی به نظرت امن‌تر می‌آید؟",
+          "ipa": "/fɛə pɔɪnt/",
+          "tip": "«That's a fair point» یکی از بهترین عبارات گوش دادن فعال است.",
+          "keyWords": [
+            "fair point"
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "english": "Perhaps a soft launch to ten percent first, plus an in-app preview banner.",
+          "persian": "شاید یک انتشار آزمایشی برای ده درصد اول، به اضافه یک بنر پیش‌نمایش درون اپ.",
+          "ipa": "/sɒft lɔːntʃ/",
+          "tip": "«soft launch» یعنی عرضه محدود برای آزمایش قبل از انتشار عمومی.",
+          "keyWords": [
+            "soft launch",
+            "preview banner"
+          ]
+        },
+        {
+          "speaker": "Claire",
+          "english": "I like that compromise—it balances speed with customer trust.",
+          "persian": "این سازش را دوست دارم؛ بین سرعت و اعتماد مشتری تعادل می‌سازد.",
+          "ipa": "/ˈkɒmprəmaɪz/",
+          "tip": "«compromise» یعنی رسیدن به راه میانه قابل قبول.",
+          "keyWords": [
+            "compromise"
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "english": "Brilliant! Let's monitor feedback for forty-eight hours before expanding.",
+          "persian": "عالی! بیایید چهل‌وهشت ساعت بازخورد را رصد کنیم و بعد گسترش بدهیم.",
+          "ipa": "/ˈmɒnɪtə/",
+          "tip": "پایان با معیار مشخص تصمیم را اجرایی می‌کند.",
+          "keyWords": [
+            "monitor feedback"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_project_status_update",
+      "title": "Giving a project status update",
+      "titlePersian": "ارائه گزارش وضعیت پروژه",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "گزارش ساختاریافته پیشرفت پروژه (چراغ سبز/زرد/قرمز)، ریسک‌ها و برنامه هفته آینده.",
+      "culturalTipPersian": "در جلسات مدیریتی اول **وضعیت کلی** را در یک جمله بگویید و بعد سراغ جزئیات بروید.",
+      "lines": [
+        {
+          "speaker": "Lead",
+          "english": "Overall, the mobile app refresh is green and moving ahead smoothly.",
+          "persian": "در کل، بازطراحی اپلیکیشن موبایل در وضعیت سبز است و روان پیش می‌رود.",
+          "ipa": "/ˈoʊvərɔːl/",
+          "tip": "شروع با وضعیت کلی (green/amber/red) وقت مدیران را حفظ می‌کند.",
+          "keyWords": [
+            "Overall",
+            "smoothly"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "Two out of three major milestones are completed on budget.",
+          "persian": "دو تا از سه نقطه عطف اصلی مطابق بودجه تکمیل شده‌اند.",
+          "ipa": "/ˈmaɪlstoʊnz/",
+          "tip": "«milestone» یعنی مرحله یا دستاورد کلیدی پروژه.",
+          "keyWords": [
+            "milestones",
+            "on budget"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "User testing scored well above target, with faster checkout times.",
+          "persian": "تست کاربران خیلی بالاتر از هدف نمره گرفت با زمان پرداخت سریع‌تر.",
+          "ipa": "/əˈbʌv ˈtɑːrɡət/",
+          "tip": "نتیجه ملموس ارزش تلاش تیم را نشان می‌دهد.",
+          "keyWords": [
+            "above target"
+          ]
+        },
+        {
+          "speaker": "VP",
+          "english": "Fantastic progress. Any amber risks I should keep on my radar?",
+          "persian": "پیشرفت فوق‌العاده. ریسک زردی هست که حواسم بهش باشد؟",
+          "ipa": "/ˈæmbər ˈreɪdɑːr/",
+          "tip": "«keep on my radar» یعنی در ذهن و تحت نظر نگه داشتن.",
+          "keyWords": [
+            "radar"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "One minor risk: our translation vendor asked for two extra days on Arabic copy.",
+          "persian": "یک ریسک کوچک: تأمین‌کننده ترجمه دو روز اضافه برای متن عربی خواسته است.",
+          "ipa": "/ˈvɛndər/",
+          "tip": "بیان زودهنگام ریسک‌های کوچک باعث اعتماد می‌شود.",
+          "keyWords": [
+            "minor risk",
+            "vendor"
+          ]
+        },
+        {
+          "speaker": "VP",
+          "english": "Does that affect the English and Spanish launch date?",
+          "persian": "آیا این روی تاریخ انتشار انگلیسی و اسپانیایی اثر می‌گذارد؟",
+          "ipa": "/əˈfɛkt/",
+          "tip": "توجه به اثر دومینویی تأخیر.",
+          "keyWords": [
+            "affect"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "Not at all—those languages ship Friday, and Arabic follows Tuesday.",
+          "persian": "اصلاً نه؛ آن زبان‌ها جمعه منتشر می‌شوند و عربی سه‌شنبه دنبالش می‌آید.",
+          "ipa": "/ˈfɑːloʊz/",
+          "tip": "ارائه برنامه مرحله‌ای مانع از تأخیر کل پروژه می‌شود.",
+          "keyWords": [
+            "ship Friday"
+          ]
+        },
+        {
+          "speaker": "VP",
+          "english": "Clean plan! Keep me updated once the final translations land.",
+          "persian": "برنامه تمیزی است! به محض رسیدن ترجمه‌های نهایی بهم خبر بده.",
+          "ipa": "/ˈʌpdeɪtəd/",
+          "tip": "تأیید روشن مدیر پایان عالی گزارش است.",
+          "keyWords": [
+            "Keep me updated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_negotiating_deadlines",
+      "title": "Negotiating realistic deadlines",
+      "titlePersian": "مذاکره حرفه‌ای بر سر ددلاین‌های واقعی",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "مدیریت درخواست‌های فوری با ارائه گزینه‌های هوشمندانه: کاهش دامنه، افزودن نیرو یا تغییر تاریخ.",
+      "culturalTipPersian": "به جای نه گفتن خشک، از مثلث «Scope – Time – Quality» استفاده کنید تا طرف مقابل خودش اولویت را انتخاب کند.",
+      "lines": [
+        {
+          "speaker": "Executive",
+          "english": "Could your team deliver the analytics dashboard by next Wednesday?",
+          "persian": "آیا تیم شما می‌تواند داشبورد تحلیلی را تا چهارشنبه بعدی تحویل دهد؟",
+          "ipa": "/ˌænəˈlɪtɪks/",
+          "tip": "تکیه «analytics» روی هجای سوم «lɪ» است.",
+          "keyWords": [
+            "analytics dashboard"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "I'd love to hit Wednesday, though building every chart cleanly takes ten days.",
+          "persian": "خیلی دوست دارم به چهارشنبه برسیم، اما ساخت تمیز تمام نمودارها ده روز زمان می‌برد.",
+          "ipa": "/hɪt ˈwɛnzdeɪ/",
+          "tip": "شروع مثبت همراه با واقعیت فنی لحن دفاعی نمی‌سازد.",
+          "keyWords": [
+            "cleanly"
+          ]
+        },
+        {
+          "speaker": "Executive",
+          "english": "Wednesday is our board meeting, so we really need numbers to share.",
+          "persian": "چهارشنبه جلسه هیئت‌مدیره است و واقعاً به عدد برای ارائه نیاز داریم.",
+          "ipa": "/bɔːrd ˈmiːtɪŋ/",
+          "tip": "درک دلیل فوریت بهترین راه پیدا کردن راه‌حل است.",
+          "keyWords": [
+            "board meeting"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "That helps clarify it! I can offer two realistic options.",
+          "persian": "این خیلی شفافش کرد! می‌توانم دو گزینه واقع‌بینانه پیشنهاد بدهم.",
+          "ipa": "/ˌriːəˈlɪstɪk ˈɑːpʃənz/",
+          "tip": "دادن دو گزینه کنترل تصمیم را با احترام به مدیر می‌دهد.",
+          "keyWords": [
+            "two realistic options"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Option one: deliver the top three revenue charts on Wednesday, and the rest Friday.",
+          "persian": "گزینه اول: سه نمودار اصلی درآمد را چهارشنبه تحویل بدهیم و بقیه را جمعه.",
+          "ipa": "/ˈrɛvəˌnuː/",
+          "tip": "«revenue» یعنی درآمد کل فروش.",
+          "keyWords": [
+            "revenue charts"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Option two: keep the full scope and ship everything the following Monday.",
+          "persian": "گزینه دوم: کل دامنه را حفظ کنیم و همه‌چیز را دوشنبه هفته بعد منتشر کنیم.",
+          "ipa": "/fʊl skoʊp/",
+          "tip": "توازن شفاف میان سرعت و کامل بودن کار.",
+          "keyWords": [
+            "full scope"
+          ]
+        },
+        {
+          "speaker": "Executive",
+          "english": "Option one is smart—the board mostly cares about revenue trends anyway.",
+          "persian": "گزینه اول هوشمندانه است؛ هیئت‌مدیره هم بیشتر به روند درآمد توجه دارد.",
+          "ipa": "/trɛndz/",
+          "tip": "«trends» روند تغییر داده‌ها در طول زمان است.",
+          "keyWords": [
+            "revenue trends"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Awesome—I'll lock in Wednesday noon for the core charts and confirm by email.",
+          "persian": "عالی؛ چهارشنبه ظهر را برای نمودارهای اصلی قطعی می‌کنم و ایمیل تأیید می‌فرستم.",
+          "ipa": "/lɑːk ɪn/",
+          "tip": "ثبت مکتوب انتظار هر دو طرف را دقیق می‌کند.",
+          "keyWords": [
+            "lock in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_business_pronunciation_linking_and_stress",
+      "title": "Drill: Business linking & sentence stress",
+      "titlePersian": "تمرین تلفظ: پیوند و تکیه جمله در جلسات کاری",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Pronunciation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "تمرین تکیه هوشمند روی کلمات کلیدی (numbers, contrasts, actions) و اتصال سریع افعال اداری.",
+      "culturalTipPersian": "در انگلیسی تجاری، وقتی می‌خواهید چیزی را اصلاح کنید («NOT ten, TWELVE») فقط روی کلمه اصلاحی تکیه قوی بگذارید.",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "Let's check in on the timeline before we wrap up.",
+          "persian": "بیایید قبل از جمع‌بندی زمان‌بندی را بررسی کنیم.",
+          "ipa": "/tʃɛk ɪn ɒn/",
+          "tip": "«check in on» بدون وقفه یکپارچه خوانده می‌شود.",
+          "keyWords": [
+            "check in on",
+            "wrap up"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "The goal isn't speed—it's ACCURATE delivery.",
+          "persian": "هدف سرعت نیست؛ تحویل دقیق است.",
+          "ipa": "/ˈækjərət dɪˈlɪvəri/",
+          "tip": "تکیه قوی روی «ACCURATE» تضاد را فوراً برجسته می‌کند.",
+          "keyWords": [
+            "ACCURATE"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Put it on my calendar as a tentative hold.",
+          "persian": "آن را به‌عنوان یک زمان موقت در تقویمم بگذار.",
+          "ipa": "/ˈtɛntətɪv həʊld/",
+          "tip": "«tentative» یعنی موقتی و هنوز نهایی‌نشده.",
+          "keyWords": [
+            "tentative hold"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "We agreed on a budget of fifty, NOT fifteen.",
+          "persian": "روی بودجه پنجاه توافق کردیم، نه پانزده.",
+          "ipa": "/ˈfɪfti nɒt ˌfɪfˈtiːn/",
+          "tip": "در «FIF-ty» تکیه اول و در «fif-TEEN» تکیه دوم است.",
+          "keyWords": [
+            "fifty",
+            "fifteen"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Loop me in as soon as the client replies.",
+          "persian": "به محض اینکه مشتری پاسخ داد من را هم در جریان بگذار.",
+          "ipa": "/luːp miː ɪn/",
+          "tip": "«as soon as» بسیار کوتاه و متصل ادا می‌شود.",
+          "keyWords": [
+            "Loop me in"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Let's cut out the fluff and get straight to the point.",
+          "persian": "بیایید حاشیه‌ها را حذف کنیم و مستقیم برویم سر اصل مطلب.",
+          "ipa": "/streɪt tə ðə pɔɪnt/",
+          "tip": "«fluff» یعنی توضیحات اضافه و غیرضروری.",
+          "keyWords": [
+            "fluff",
+            "straight to the point"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Run those numbers by finance at the end of the day.",
+          "persian": "پایان روز آن اعداد را با بخش مالی چک کن.",
+          "ipa": "/rʌn ðəʊz ˈnʌmbəz/",
+          "tip": "«run something by someone» یعنی نظر گرفتن کوتاه از همکار.",
+          "keyWords": [
+            "Run those numbers"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Clear stress turns a complex message into an effortless decision.",
+          "persian": "تکیه شفاف، یک پیام پیچیده را به تصمیمی ساده تبدیل می‌کند.",
+          "ipa": "/ˈkɒmplɛks ˈɛfətləs/",
+          "tip": "کیفیت بیان بسیار مهم‌تر از سرعت گفتار است.",
+          "keyWords": [
+            "effortless decision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_running_effective_agendas",
+      "title": "Running effective meeting agendas",
+      "titlePersian": "اداره منظم دستور جلسه و جلوگیری از حاشیه",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "تکنیک‌های زمان‌بندی هر بخش، جمع‌بندی میان‌جلسه و بستن بحث‌های طولانی با ادب.",
+      "culturalTipPersian": "عبارت «In the interest of time» بهترین و مؤدبانه‌ترین جمله برای متوقف کردن بحث طولانی و رفتن به مورد بعدی است.",
+      "lines": [
+        {
+          "speaker": "Chair",
+          "english": "Thanks for joining! We have forty minutes and three key decisions today.",
+          "persian": "ممنون از حضورتان! امروز چهل دقیقه وقت و سه تصمیم کلیدی داریم.",
+          "ipa": "/kɪː dɪˈsɪʒənz/",
+          "tip": "یادآوری زمان در شروع جلسه همه را متمرکز می‌کند.",
+          "keyWords": [
+            "key decisions"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "First, let's spend ten minutes reviewing customer survey results.",
+          "persian": "ابتدا ده دقیقه را صرف مرور نتایج نظرسنجی مشتریان می‌کنیم.",
+          "ipa": "/ˈsɜːveɪ rɪˈzʌlts/",
+          "tip": "تخصیص زمان مشخص به هر بخش مانع کش آمدن جلسه می‌شود.",
+          "keyWords": [
+            "survey results"
+          ]
+        },
+        {
+          "speaker": "Participant",
+          "english": "Also, should we talk about next year's office retreat right now?",
+          "persian": "راستی، الان درباره اردوی سالانه سال آینده شرکت هم حرف بزنیم؟",
+          "ipa": "/rɪˈtriːt/",
+          "tip": "در جلسات معمولاً موضوعات حاشیه‌ای ناگهان مطرح می‌شوند.",
+          "keyWords": [
+            "office retreat"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Great topic! In the interest of time, let's park that for Friday's planning call.",
+          "persian": "موضوع عالی است! برای مدیریت زمان، آن را برای جلسه برنامه‌ریزی جمعه بگذاریم.",
+          "ipa": "/ˈɪntrəst əv taɪm/",
+          "tip": "حفظ احترام ضمن نگه داشتن تمرکز جلسه.",
+          "keyWords": [
+            "In the interest of time"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "We're halfway through—quick recap: we agreed on price tier two.",
+          "persian": "نصف جلسه گذشته؛ جمع‌بندی کوتاه: روی سطح قیمت دو توافق کردیم.",
+          "ipa": "/ˈriːkæp/",
+          "tip": "«recap» مرور سریع تصمیمات گرفته‌شده است.",
+          "keyWords": [
+            "recap"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Now let's give our final fifteen minutes to launch communications.",
+          "persian": "حالا پانزده دقیقه آخر را به اطلاع‌رسانی لانچ اختصاص می‌دهیم.",
+          "ipa": "/kəˌmjuːnɪˈkeɪʃənz/",
+          "tip": "هدایت شفاف به بخش بعدی.",
+          "keyWords": [
+            "final fifteen minutes"
+          ]
+        },
+        {
+          "speaker": "Participant",
+          "english": "That time split really kept us sharp today.",
+          "persian": "این تقسیم‌بندی زمان واقعاً امروز ما را متمرکز نگه داشت.",
+          "ipa": "/taɪm splɪt/",
+          "tip": "قدردانی از ریتم خوب جلسه انگیزه تیم را بالا می‌برد.",
+          "keyWords": [
+            "time split"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Awesome—let's finish two minutes early with clear next steps!",
+          "persian": "عالی؛ دو دقیقه زودتر با قدم‌های بعدی مشخص تمام می‌کنیم!",
+          "ipa": "/ˈfɪnɪʃ ˈɜːli/",
+          "tip": "زودتر تمام کردن جلسه همیشه بهترین هدیه به همکاران است.",
+          "keyWords": [
+            "clear next steps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_handling_difficult_participants",
+      "title": "Handling difficult meeting moments",
+      "titlePersian": "مدیریت آرام شرکت‌کنندگان پرتنش در جلسه",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "بازگرداندن گفت‌وگو به مسیر اصلی وقتی کسی وسط حرف می‌پرد یا بحث شخصی می‌شود.",
+      "culturalTipPersian": "آرام‌تر و آهسته‌تر صحبت کردن شما به صورت ناخودآگاه تنش صوتی کل اتاق را پایین می‌آورد.",
+      "lines": [
+        {
+          "speaker": "Facilitator",
+          "english": "Hold on one second—I'd love to let Priya finish her thought first.",
+          "persian": "یک لحظه صبر کن؛ دوست دارم اول پریا حرفش را کامل کند.",
+          "ipa": "/ˈfɪnɪʃ hɜːr θɔːt/",
+          "tip": "مداخله آرام و بی‌طرفانه حق صحبت را به همه برمی‌گرداند.",
+          "keyWords": [
+            "finish her thought"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Sorry, I just felt strongly about the budget cut.",
+          "persian": "ببخشید، فقط درباره کاهش بودجه حساسیت داشتم.",
+          "ipa": "/ˈstrɔːŋli/",
+          "tip": "درک هیجان پشت حرف فضا را آرام می‌کند.",
+          "keyWords": [
+            "budget cut"
+          ]
+        },
+        {
+          "speaker": "Facilitator",
+          "english": "I totally respect your passion, and we definitely want your input.",
+          "persian": "کاملاً به دغدغه‌ات احترام می‌گذارم و حتماً نظرت را می‌خواهیم.",
+          "ipa": "/ˈɪnpʊt/",
+          "tip": "اعتبارسنجی نیت مثبت مقاومت را می‌شکند.",
+          "keyWords": [
+            "respect",
+            "input"
+          ]
+        },
+        {
+          "speaker": "Facilitator",
+          "english": "Let's focus on the data and possible solutions rather than blame.",
+          "persian": "بیایید به جای مقصر پیدا کردن روی داده‌ها و راه‌حل‌های ممکن تمرکز کنیم.",
+          "ipa": "/ˈræðər ðæn bleɪm/",
+          "tip": "تغییر جهت از «چه کسی اشتباه کرد» به «چطور حل کنیم».",
+          "keyWords": [
+            "solutions",
+            "blame"
+          ]
+        },
+        {
+          "speaker": "Participant",
+          "english": "Fair enough. My main worry is losing two weeks of quality review.",
+          "persian": "منصفانه است. نگرانی اصلی من از دست دادن دو هفته بررسی کیفیت است.",
+          "ipa": "/ˈwɜːri/",
+          "tip": "وقتی فضا امن شود افراد نگرانی واقعی را بیان می‌کنند.",
+          "keyWords": [
+            "quality review"
+          ]
+        },
+        {
+          "speaker": "Facilitator",
+          "english": "Thank you for naming that clearly—now we can actually solve for it.",
+          "persian": "ممنون که واضح بیانش کردی؛ حالا واقعاً می‌توانیم برایش راه‌حل بسازیم.",
+          "ipa": "/ˈneɪmɪŋ ðæt/",
+          "tip": "روشن شدن ریشه نگرانی نیم مسیر توافق است.",
+          "keyWords": [
+            "solve for it"
+          ]
+        },
+        {
+          "speaker": "Facilitator",
+          "english": "Would pairing up offline after this call help align the details?",
+          "persian": "آیا هماهنگی دوتایی بعد از این جلسه برای بستن جزئیات کمک می‌کند؟",
+          "ipa": "/ˌɔːfˈlaɪn/",
+          "tip": "«take it offline» یعنی ادامه بحث دو نفره خارج از جلسه عمومی.",
+          "keyWords": [
+            "offline",
+            "align"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Yes, that works well—thanks for keeping us on track.",
+          "persian": "بله، عالی است؛ ممنون که ما را در مسیر نگه داشتی.",
+          "ipa": "/ɑːn træk/",
+          "tip": "تسهیلگری آرام همیشه مورد احترام تیم است.",
+          "keyWords": [
+            "on track"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_closing_and_follow_up_actions",
+      "title": "Closing a meeting with clear actions",
+      "titlePersian": "جمع‌بندی جلسه و تعیین مسئول پیگیری",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "مرور تصمیم‌ها، تخصیص مسئول و تاریخ دقیق تحویل برای هر اقدام پایانی.",
+      "culturalTipPersian": "یک جمع‌بندی حرفه‌ای همیشه سه W را روشن می‌کند: What (چه کاری)، Who (چه کسی)، When (تا کی).",
+      "lines": [
+        {
+          "speaker": "Lead",
+          "english": "We're down to the last five minutes, so let's lock in our action items.",
+          "persian": "پنج دقیقه آخر هستیم، پس بیایید کارهای بعدی را نهایی کنیم.",
+          "ipa": "/lɑːk ɪn/",
+          "tip": "پایان دقیق تضمین می‌کند حرف‌ها روی کاغذ نمانند.",
+          "keyWords": [
+            "action items"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "First, Dana will send the revised pricing sheet to Sales by tomorrow noon.",
+          "persian": "اول، دانا برگه قیمت اصلاح‌شده را تا فردا ظهر به فروش می‌فرستد.",
+          "ipa": "/rɪˈvaɪzd ˈpraɪsɪŋ/",
+          "tip": "بیان نام + کار + مهلت در یک جمله ساده.",
+          "keyWords": [
+            "pricing sheet"
+          ]
+        },
+        {
+          "speaker": "Dana",
+          "english": "Confirmed—I'll copy everyone on that email.",
+          "persian": "تأیید است؛ همه را در آن ایمیل سی‌سی می‌کنم.",
+          "ipa": "/kənˈfɜːrmd/",
+          "tip": "«copy everyone» یعنی قرار دادن افراد در رونوشت ایمیل.",
+          "keyWords": [
+            "Confirmed",
+            "copy everyone"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "Second, Alex owns scheduling user interviews for next Tuesday.",
+          "persian": "دوم، الکس مسئول تنظیم مصاحبه‌های کاربری برای سه‌شنبه آینده است.",
+          "ipa": "/oʊnz/",
+          "tip": "فعل «own» یعنی مسئولیت کامل پیگیری یک کار.",
+          "keyWords": [
+            "owns"
+          ]
+        },
+        {
+          "speaker": "Alex",
+          "english": "Got it—I'll invite five customers right after lunch.",
+          "persian": "متوجه‌ام؛ درست بعد از ناهار پنج مشتری را دعوت می‌کنم.",
+          "ipa": "/ˈkʌstəmərz/",
+          "tip": "اعلام فوری اقدام اعتماد می‌سازد.",
+          "keyWords": [
+            "five customers"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "Did I miss any open question or hidden risk before we close?",
+          "persian": "آیا سؤال باز یا ریسک پنهانی قبل از بستن جلسه جا ماند؟",
+          "ipa": "/ˈoʊpən ˈkwɛstʃən/",
+          "tip": "فرصت پایانی برای جلوگیری از ابهام بعد از جلسه.",
+          "keyWords": [
+            "open question"
+          ]
+        },
+        {
+          "speaker": "Dana",
+          "english": "Nothing on my end—super clear meeting today.",
+          "persian": "از سمت من چیزی نیست؛ جلسه امروز فوق‌العاده شفاف بود.",
+          "ipa": "/ˈnʌθɪŋ ɑːn maɪ ɛnd/",
+          "tip": "«on my end» یعنی از طرف من.",
+          "keyWords": [
+            "on my end"
+          ]
+        },
+        {
+          "speaker": "Lead",
+          "english": "Perfect! I'll email this recap within the hour—have a great rest of your day.",
+          "persian": "عالی! ظرف یک ساعت این خلاصه را ایمیل می‌کنم؛ ادامه روز خوبی داشته باشید.",
+          "ipa": "/ˈriːkæp/",
+          "tip": "ارسال سریع صورت‌جلسه علامت حرفه‌ای بودن است.",
+          "keyWords": [
+            "recap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_meeting_a_client",
+      "title": "First meeting with a new client",
+      "titlePersian": "اولین جلسه حرفه‌ای با یک مشتری جدید",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Business Meetings",
+      "descriptionPersian": "شروع گرم، پرسیدن هدف‌های تجاری مشتری و توافق روی گام همکاری بعدی.",
+      "culturalTipPersian": "در جلسه اول با مشتری، اجازه بدهید **مشتری ۷۰٪ زمان** را درباره نیاز و چالش‌های خودش صحبت کند.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "english": "Welcome! Thank you for making the trip across town to see us.",
+          "persian": "خوش آمدید! ممنون که مسیر را آمدید تا ما را ببینید.",
+          "ipa": "/əˈkrɒs taʊn/",
+          "tip": "قدردانی از وقت مشتری اولین تأثیر حرفه‌ای است.",
+          "keyWords": [
+            "making the trip"
+          ]
+        },
+        {
+          "speaker": "Client",
+          "english": "Lovely to meet you in person after all our emails!",
+          "persian": "خیلی خوشحالم که بعد از همه ایمیل‌ها حضوری می‌بینمتان!",
+          "ipa": "/ɪn ˈpɜːsən/",
+          "tip": "تبدیل ارتباط ایمیلی به دیدار حضوری اعتماد می‌سازد.",
+          "keyWords": [
+            "in person"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Before we dive into our slides, we'd love to hear your top priorities this year.",
+          "persian": "قبل از اینکه برویم سراغ اسلایدها، دوست داریم اولویت‌های اصلی امسالتان را بشنویم.",
+          "ipa": "/tɒp praɪˈɒrətiz/",
+          "tip": "گوش دادن قبل از ارائه نشانه مشورتی بودن شما است.",
+          "keyWords": [
+            "top priorities"
+          ]
+        },
+        {
+          "speaker": "Client",
+          "english": "Honestly, cutting response time for our international buyers is priority one.",
+          "persian": "راستش کاهش زمان پاسخ به خریداران بین‌المللی اولویت شماره یک ما است.",
+          "ipa": "/rɪˈspɒns taɪm/",
+          "tip": "شناخت نیاز اصلی کلید پیشنهاد دقیق است.",
+          "keyWords": [
+            "response time"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "That's super helpful context. How are your teams tracking inquiries today?",
+          "persian": "خیلی زمینه مفیدی است. الان تیم‌هایتان چطور درخواست‌ها را پیگیری می‌کنند؟",
+          "ipa": "/ˈkɒntɛkst ˈɪŋkwəriz/",
+          "tip": "«inquiries» یعنی پرسش‌ها و درخواست‌های مشتریان.",
+          "keyWords": [
+            "context",
+            "inquiries"
+          ]
+        },
+        {
+          "speaker": "Client",
+          "english": "Mostly shared spreadsheets, which gets messy once volume spikes.",
+          "persian": "بیشتر با فایل‌های اکسل مشترک، که وقتی حجم بالا می‌رود به‌هم می‌ریزد.",
+          "ipa": "/ˈspredʃiːts spaɪks/",
+          "tip": "«spike» یعنی جهش ناگهانی حجم کار.",
+          "keyWords": [
+            "spreadsheets",
+            "spikes"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "We've solved that exact headache for similar teams—let me tailor a quick example.",
+          "persian": "دقیقاً همین دردسر را برای تیم‌های مشابه حل کرده‌ایم؛ بذارید یک مثال متناسب نشان بدهم.",
+          "ipa": "/ˈteɪlə/",
+          "tip": "«tailor» یعنی شخصی‌سازی کردن ارائه برای نیاز مشتری.",
+          "keyWords": [
+            "tailor"
+          ]
+        },
+        {
+          "speaker": "Client",
+          "english": "Sounds brilliant—shall we pencil in a follow-up call next Thursday?",
+          "persian": "عالی به نظر می‌رسد؛ یک تماس پیگیری برای پنجشنبه آینده یادداشت کنیم؟",
+          "ipa": "/ˈpɛnsəl ɪn/",
+          "tip": "پیشنهاد قدم بعدی از خود مشتری بهترین نشانه موفقیت جلسه است.",
+          "keyWords": [
+            "pencil in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_meeting_phrases",
+      "title": "Essential business meeting phrases",
+      "titlePersian": "عبارات ضروری برای درخشیدن در جلسات کاری",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Business Meetings",
+      "descriptionPersian": "مجموعه‌ای از جملات کوتاه و حرفه‌ای برای نظر دادن، سؤال پرسیدن و جمع‌بندی.",
+      "culturalTipPersian": "با یادگیری این هشت قالب آماده در هر جلسه بین‌المللی با اعتمادبه‌نفس کامل مشارکت می‌کنید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "To build on Maya's point, I think testing early saves time.",
+          "persian": "برای تکمیل نکته مایا، فکر می‌کنم تست زودتر زمان ذخیره می‌کند.",
+          "ipa": "/bɪld ɑːn/",
+          "tip": "«build on» روش بسیار محترمانه‌ای برای افزودن ایده است.",
+          "keyWords": [
+            "build on"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Could you elaborate on that last number?",
+          "persian": "ممکن است درباره آن عدد آخر کمی بیشتر توضیح دهید؟",
+          "ipa": "/ɪˈlæbəˌreɪt/",
+          "tip": "«elaborate» یعنی باز کردن و شرح بیشتر یک نکته.",
+          "keyWords": [
+            "elaborate"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's take a step back and look at the user experience.",
+          "persian": "بیایید یک قدم عقب برویم و به تجربه کاربر نگاه کنیم.",
+          "ipa": "/stɛp bæk/",
+          "tip": "وقتی بحث ریز و گیر می‌شود تصویر کلان را برمی‌گرداند.",
+          "keyWords": [
+            "step back"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "If I understand correctly, we're keeping the May launch date.",
+          "persian": "اگر درست متوجه شده باشم، تاریخ انتشار می را حفظ می‌کنیم.",
+          "ipa": "/kəˈrɛktli/",
+          "tip": "بازگویی کوتاه برای جلوگیری از سوءتفاهم.",
+          "keyWords": [
+            "understand correctly"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Can we revisit that question after we see the data?",
+          "persian": "می‌توانیم بعد از دیدن داده‌ها دوباره به آن سؤال برگردیم؟",
+          "ipa": "/riːˈvɪzɪt/",
+          "tip": "بهترین جمله برای به تعویق انداختن مؤدبانه.",
+          "keyWords": [
+            "revisit"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'm happy to take the lead on drafting the proposal.",
+          "persian": "خوشحال می‌شوم مسئولیت نوشتن پیش‌نویس پیشنهاد را بر عهده بگیرم.",
+          "ipa": "/teɪk ðə liːd/",
+          "tip": "داوطلب شدن اعتماد مدیران را جلب می‌کند.",
+          "keyWords": [
+            "take the lead"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That wraps up our agenda for today.",
+          "persian": "این دستور جلسه امروز ما را جمع‌بندی می‌کند.",
+          "ipa": "/ræps ʌp/",
+          "tip": "پایان حرفه‌ای جلسه.",
+          "keyWords": [
+            "wraps up"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Thanks for a focused, productive discussion, everyone!",
+          "persian": "ممنون همگی بابت گفت‌وگوی متمرکز و پربازده!",
+          "ipa": "/prəˈdʌktɪv/",
+          "tip": "پایان مثبت و پرانرژی.",
+          "keyWords": [
+            "productive discussion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_meetings_business_idioms",
+      "title": "High-value business idioms",
+      "titlePersian": "اصطلاحات پرکاربرد دنیای کسب‌وکار",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Business Meetings",
+      "descriptionPersian": "فهم و استفاده طبیعی از اصطلاحات واقعی مثل «move the needle»، «low-hanging fruit» و «win-win».",
+      "culturalTipPersian": "در مکالمات کاری مدرن این اصطلاحات را بسیار می‌شنوید — دانستن معنایشان حتی برای درک جلسات کافی است!",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Let's grab the low-hanging fruit first to build momentum.",
+          "persian": "بیایید اول سراغ کارهای آسان و پربازده برویم تا شتاب بگیریم.",
+          "ipa": "/ˈləʊ ˈhæŋɪŋ fruːt/",
+          "tip": "یعنی فرصت‌های سریع و کم‌زحمت.",
+          "keyWords": [
+            "low-hanging fruit"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We only want projects that genuinely move the needle.",
+          "persian": "فقط پروژه‌هایی را می‌خواهیم که واقعاً نتیجه را تکان بدهند.",
+          "ipa": "/muːv ðə ˈniːdəl/",
+          "tip": "یعنی ایجاد تغییر ملموس و قابل اندازه‌گیری.",
+          "keyWords": [
+            "move the needle"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's aim for a win-win outcome for both sides.",
+          "persian": "بیایید یک نتیجه برد-برد برای هر دو طرف هدف بگیریم.",
+          "ipa": "/wɪn wɪn/",
+          "tip": "توافقی که هر دو طرف از آن سود می‌برند.",
+          "keyWords": [
+            "win-win"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Keep me in the loop if anything shifts this week.",
+          "persian": "اگر این هفته تغییری پیش آمد من را در جریان بگذار.",
+          "ipa": "/ɪn ðə luːp/",
+          "tip": "یعنی مطلع و به‌روز نگه داشتن.",
+          "keyWords": [
+            "in the loop"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That budget cut really put us back to square one.",
+          "persian": "آن کاهش بودجه واقعاً ما را برگرداند سر خانه اول.",
+          "ipa": "/skwɛə wʌn/",
+          "tip": "یعنی شروع دوباره از صفر.",
+          "keyWords": [
+            "square one"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Don't cut corners on security just to save a day.",
+          "persian": "فقط برای صرفه‌جویی یک روز روی امنیت کم‌فروشی و میان‌بر نکنید.",
+          "ipa": "/kʌt ˈkɔːnəz/",
+          "tip": "«cut corners» یعنی کار را بی‌کیفیت و سرسری انجام دادن.",
+          "keyWords": [
+            "cut corners"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "She brought fresh perspective to a tough problem.",
+          "persian": "او زاویه دید تازه‌ای برای یک مشکل سخت آورد.",
+          "ipa": "/pəˈspɛktɪv/",
+          "tip": "«fresh perspective» یعنی نگاه نو.",
+          "keyWords": [
+            "fresh perspective"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's call it a day and finish the deck fresh tomorrow.",
+          "persian": "بیایید امروز تمامش کنیم و فردا با ذهن تازه اسلایدها را کامل کنیم.",
+          "ipa": "/kɔːl ɪt ə deɪ/",
+          "tip": "«call it a day» یعنی پایان دادن به کار امروز.",
+          "keyWords": [
+            "call it a day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_english_be_giving_a_presentation",
+      "title": "Giving a clear business presentation",
+      "titlePersian": "ارائه حرفه‌ای و متقاعدکننده در کسب‌وکار",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business English",
+      "descriptionPersian": "قلاب شروع، گذار روان میان اسلایدها، تأکید بر اعداد و دعوت به پرسش‌وپاسخ.",
+      "culturalTipPersian": "همیشه از عبارت‌های راهنما (signposting) مثل «Let's turn to...» و «What this means is...» استفاده کنید تا مخاطب گم نشود.",
+      "lines": [
+        {
+          "speaker": "Presenter",
+          "english": "Good morning everyone, and thanks for carving out twenty minutes today.",
+          "persian": "صبح بخیر همگی، ممنون که امروز بیست دقیقه وقت گذاشتید.",
+          "ipa": "/ˈkɑːrvɪŋ aʊt/",
+          "tip": "«carve out time» یعنی باز کردن وقت در برنامه شلوغ.",
+          "keyWords": [
+            "carving out"
+          ]
+        },
+        {
+          "speaker": "Presenter",
+          "english": "I'll cover three quick areas: where we stand, what's changing, and our next move.",
+          "persian": "سه بخش کوتاه را پوشش می‌دهم: وضعیت فعلی، تغییرات و قدم بعدی.",
+          "ipa": "/ˈkʌvər/",
+          "tip": "اعلام نقشه ارائه از ابتدا اعتماد مخاطب را جلب می‌کند.",
+          "keyWords": [
+            "three quick areas"
+          ]
+        },
+        {
+          "speaker": "Presenter",
+          "english": "Let's start with a number that surprised even our own team.",
+          "persian": "بیایید با عددی شروع کنیم که حتی تیم خودمان را شگفت‌زده کرد.",
+          "ipa": "/sərˈpraɪzd/",
+          "tip": "شروع با آمار جالب بهترین قلاب ارائه است.",
+          "keyWords": [
+            "surprised"
+          ]
+        },
+        {
+          "speaker": "Presenter",
+          "english": "Mobile orders climbed thirty-four percent in just six months.",
+          "persian": "سفارش‌های موبایلی فقط در شش ماه سی‌وچهار درصد رشد کرد.",
+          "ipa": "/klaɪmd/",
+          "tip": "استفاده از فعل تصویری «climbed» از went up قوی‌تر است.",
+          "keyWords": [
+            "climbed"
+          ]
+        },
+        {
+          "speaker": "Presenter",
+          "english": "Turning to our next slide, you'll see why page speed mattered so much.",
+          "persian": "در اسلاید بعدی می‌بینید چرا سرعت صفحه این‌قدر تعیین‌کننده بود.",
+          "ipa": "/ˈtɜːrnɪŋ tə/",
+          "tip": "گذار روان بین اسلایدها ارائه را حرفه‌ای می‌کند.",
+          "keyWords": [
+            "Turning to"
+          ]
+        },
+        {
+          "speaker": "Presenter",
+          "english": "In plain terms, every extra second lost us nearly seven percent of buyers.",
+          "persian": "به زبان ساده، هر ثانیه اضافی نزدیک به هفت درصد خریداران را از ما گرفت.",
+          "ipa": "/pleɪn tɜːrmz/",
+          "tip": "«In plain terms» داده فنی را برای همه قابل فهم می‌کند.",
+          "keyWords": [
+            "In plain terms"
+          ]
+        },
+        {
+          "speaker": "Presenter",
+          "english": "Our proposal is straightforward: invest in speed before adding new ads.",
+          "persian": "پیشنهاد ما ساده است: قبل از تبلیغات جدید، روی سرعت سرمایه‌گذاری کنید.",
+          "ipa": "/ˌstreɪtˈfɔːrwərd/",
+          "tip": "«straightforward» یعنی مستقیم، ساده و شفاف.",
+          "keyWords": [
+            "straightforward"
+          ]
+        },
+        {
+          "speaker": "Presenter",
+          "english": "With that, I'd love to open the floor to any questions!",
+          "persian": "با این جمع‌بندی، با کمال میل منتظر پرسش‌های شما هستم!",
+          "ipa": "/ˈoʊpən ðə flɔːr/",
+          "tip": "«open the floor» عبارت کلاسیک شروع پرسش‌وپاسخ.",
+          "keyWords": [
+            "open the floor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_english_be_daily_standup",
+      "title": "Running a sharp daily stand-up",
+      "titlePersian": "اجرای سریع جلسه روزانه استندآپ",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business English",
+      "descriptionPersian": "فرمت استاندارد ۶۰ ثانیه‌ای: دیروز چه کردم، امروز چه می‌کنم و آیا مانعی هست یا نه.",
+      "culturalTipPersian": "راز استندآپ عالی کوتاه بودن آن است — جزئیات عمیق را به گفت‌وگوی بعد از جلسه موکول کنید.",
+      "lines": [
+        {
+          "speaker": "Scrum Lead",
+          "english": "Morning folks! Who wants to kick off today's stand-up?",
+          "persian": "صبح بخیر بچه‌ها! چه کسی می‌خواهد استندآپ امروز را شروع کند؟",
+          "ipa": "/ˈstænd ʌp/",
+          "tip": "لحن پرانرژی شروع روز را سریع و مثبت می‌کند.",
+          "keyWords": [
+            "kick off"
+          ]
+        },
+        {
+          "speaker": "Dev A",
+          "english": "I'll go! Yesterday I closed two login bugs and updated the test suite.",
+          "persian": "من شروع می‌کنم! دیروز دو باگ لاگین را بستم و تست‌ها را آپدیت کردم.",
+          "ipa": "/kloʊzd/",
+          "tip": "«closed» یعنی حل و بسته شدن کامل تسک.",
+          "keyWords": [
+            "closed",
+            "bugs"
+          ]
+        },
+        {
+          "speaker": "Dev A",
+          "english": "Today I'm pairing with Maya on the payment screen, with zero blockers.",
+          "persian": "امروز روی صفحه پرداخت با مایا جفتی کار می‌کنم و مانعی ندارم.",
+          "ipa": "/ˈpɛrɪŋ/",
+          "tip": "«zero blockers» پایان کوتاه و واضح.",
+          "keyWords": [
+            "zero blockers"
+          ]
+        },
+        {
+          "speaker": "Dev B",
+          "english": "Thanks! Yesterday I drafted the API docs and reviewed Alex's PR.",
+          "persian": "ممنون! دیروز مستندات API را نوشتم و PR الکس را بررسی کردم.",
+          "ipa": "/ˈdræftɪd/",
+          "tip": "افعال کوتاه گذشته برای گزارش سریع.",
+          "keyWords": [
+            "drafted",
+            "reviewed"
+          ]
+        },
+        {
+          "speaker": "Dev B",
+          "english": "Today I'm building the search filter, though I'm blocked on sample data.",
+          "persian": "امروز فیلتر جست‌وجو را می‌سازم، البته منتظر داده نمونه هستم.",
+          "ipa": "/blɑːkt ɑːn/",
+          "tip": "«blocked on» دقیقاً می‌گوید چه چیزی کار را نگه داشته.",
+          "keyWords": [
+            "blocked on"
+          ]
+        },
+        {
+          "speaker": "Scrum Lead",
+          "english": "I'll grab those sample records from Analytics right after this call.",
+          "persian": "درست بعد از این تماس آن داده‌های نمونه را از تیم تحلیل می‌گیرم.",
+          "ipa": "/ˈsæmpəl ˈrɛkɔːrdz/",
+          "tip": "رفع فوری مانع در همان لحظه.",
+          "keyWords": [
+            "sample records"
+          ]
+        },
+        {
+          "speaker": "Dev B",
+          "english": "Appreciate it! That'll unblock me by ten.",
+          "persian": "ممنون! تا ساعت ده مسیرم باز می‌شود.",
+          "ipa": "/ʌnˈblɑːk/",
+          "tip": "«unblock» یعنی برطرف کردن مانع فنی.",
+          "keyWords": [
+            "unblock"
+          ]
+        },
+        {
+          "speaker": "Scrum Lead",
+          "english": "Sweet—seven minutes flat! Go have a great morning, everyone.",
+          "persian": "عالی؛ دقیقاً هفت دقیقه! همگی صبح فوق‌العاده‌ای داشته باشید.",
+          "ipa": "/ˈsɛvən ˈmɪnɪts flæt/",
+          "tip": "«flat» اینجا یعنی دقیقاً و بدون یک دقیقه اضافه.",
+          "keyWords": [
+            "flat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_english_be_sales_discovery_call",
+      "title": "Business: Sales discovery call",
+      "titlePersian": "کسب‌وکار: تماس کشف نیاز مشتری (Discovery Call)",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Business English",
+      "descriptionPersian": "پرسش سؤالات باز برای شناخت دقیق مشکل، بودجه، زمان تصمیم و ذی‌نفعان مشتری.",
+      "culturalTipPersian": "در تماس Discovery کمتر بفروشید و بیشتر کشف کنید — سؤال‌های «How» و «What» بهترین پاسخ‌ها را می‌آورند.",
+      "lines": [
+        {
+          "speaker": "Rep",
+          "english": "Thanks for hopping on today! I'd love to learn what sparked your interest in chatting.",
+          "persian": "ممنون که امروز وصل شدید! دوست دارم بدانم چه چیزی باعث شد این گفت‌وگو را شروع کنیم.",
+          "ipa": "/spɑːkt/",
+          "tip": "«spark interest» شروع دوستانه و غیرفروش‌زده است.",
+          "keyWords": [
+            "sparked your interest"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "Our support queue doubled this year, and manual replies can't keep up.",
+          "persian": "صف پشتیبانی ما امسال دو برابر شده و پاسخ‌های دستی دیگر نمی‌رسند.",
+          "ipa": "/kjuː kiːp ʌp/",
+          "tip": "«queue» صف انتظار درخواست‌ها است.",
+          "keyWords": [
+            "queue",
+            "keep up"
+          ]
+        },
+        {
+          "speaker": "Rep",
+          "english": "That sounds exhausting for your team. What happens when replies run late?",
+          "persian": "حتماً برای تیمتان خیلی خسته‌کننده است. وقتی پاسخ‌ها دیر می‌شود چه اتفاقی می‌افتد؟",
+          "ipa": "/ɪɡˈzɔːstɪŋ/",
+          "tip": "سؤال درباره هزینه مشکل اهمیت آن را روشن می‌کند.",
+          "keyWords": [
+            "run late"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "Customers get frustrated and sometimes cancel before we even answer.",
+          "persian": "مشتریان کلافه می‌شوند و گاهی قبل از پاسخ ما اشتراکشان را لغو می‌کنند.",
+          "ipa": "/ˈfrʌstreɪtɪd/",
+          "tip": "مشتری خودش فوریت نیاز را بیان کرد.",
+          "keyWords": [
+            "frustrated",
+            "cancel"
+          ]
+        },
+        {
+          "speaker": "Rep",
+          "english": "When are you hoping to have a smoother system running?",
+          "persian": "امیدوارید چه زمانی یک سیستم روان‌تر راه‌اندازی شده باشد؟",
+          "ipa": "/ˈsmuːðə ˈsɪstəm/",
+          "tip": "شناخت زمان‌بندی هدف مشتری.",
+          "keyWords": [
+            "running"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "Ideally before our busy holiday season kicks off in November.",
+          "persian": "ایده‌آل این است که قبل از شروع فصل شلوغ تعطیلات در نوامبر باشد.",
+          "ipa": "/aɪˈdɪəli/",
+          "tip": "داشتن ددلاین واقعی به برنامه‌ریزی دمو کمک می‌کند.",
+          "keyWords": [
+            "Ideally",
+            "holiday season"
+          ]
+        },
+        {
+          "speaker": "Rep",
+          "english": "Who else on your team should weigh in before you decide?",
+          "persian": "چه افراد دیگری در تیمتان باید قبل از تصمیم‌گیری نظر بدهند؟",
+          "ipa": "/weɪ ɪn/",
+          "tip": "«weigh in» یعنی اظهارنظر و مشارکت در تصمیم.",
+          "keyWords": [
+            "weigh in"
+          ]
+        },
+        {
+          "speaker": "Rep",
+          "english": "Great—let's book a tailored thirty-minute demo with your Ops lead next Tuesday.",
+          "persian": "عالی؛ بیایید سه‌شنبه آینده یک دموی شخصی‌سازی‌شده با مدیر عملیاتتان تنظیم کنیم.",
+          "ipa": "/ˈteɪləd/",
+          "tip": "پایان حرفه‌ای با اقدام روشن.",
+          "keyWords": [
+            "tailored"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_english_be_business_email_aloud",
+      "title": "Reading a professional email aloud",
+      "titlePersian": "تمرین آهنگ و ساختار یک ایمیل حرفه‌ای",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Business English",
+      "descriptionPersian": "آشنایی با لحن، ساختار و جملات آماده یک ایمیل کاری تمیز، مؤدبانه و اثرگذار.",
+      "culturalTipPersian": "قانون طلایی ایمیل کاری: خط موضوع (Subject) شفاف، هدف در جمله اول، و درخواست مشخص با مهلت در پایان.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Subject: Updated schedule for Thursday's design review.",
+          "persian": "موضوع: زمان‌بندی به‌روزشده برای بررسی طراحی پنجشنبه.",
+          "ipa": "/ˈsʌbdʒɪkt/",
+          "tip": "خط موضوع دقیق احتمال باز شدن سریع ایمیل را بالا می‌برد.",
+          "keyWords": [
+            "Updated schedule"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Hi Hannah, I hope your week is off to a great start.",
+          "persian": "سلام هانا، امیدوارم هفته‌ات عالی شروع شده باشد.",
+          "ipa": "/ɒf tə ə ɡreɪt stɑːt/",
+          "tip": "شروع گرم، کوتاه و بدون زیاده‌گویی.",
+          "keyWords": [
+            "great start"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'm writing to share the revised timeline for Thursday's design session.",
+          "persian": "می‌نویسم تا زمان‌بندی اصلاح‌شده جلسه طراحی پنجشنبه را به اشتراک بگذارم.",
+          "ipa": "/rɪˈvaɪzd ˈtaɪmlaɪn/",
+          "tip": "هدف ایمیل باید همیشه در جمله اول مشخص باشد.",
+          "keyWords": [
+            "revised timeline"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Due to a client conflict, we've shifted the start time from ten to eleven a.m.",
+          "persian": "به دلیل تداخل با جلسه مشتری، ساعت شروع را از ده به یازده صبح جابه‌جا کردیم.",
+          "ipa": "/ˈkɒnflɪkt ˈʃɪftɪd/",
+          "tip": "توضیح کوتاه دلیل و زمان جدید.",
+          "keyWords": [
+            "conflict",
+            "shifted"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I've attached the latest prototype notes so everyone can skim them beforehand.",
+          "persian": "یادداشت‌های آخرین نمونه اولیه را پیوست کرده‌ام تا همه قبلش مرور سریع کنند.",
+          "ipa": "/ˈprəʊtətaɪp skɪm/",
+          "tip": "«skim» یعنی مرور سریع برای گرفتن ایده اصلی.",
+          "keyWords": [
+            "prototype",
+            "skim"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Could you please confirm your availability by Wednesday at three p.m.?",
+          "persian": "ممکن است تا چهارشنبه ساعت سه در دسترس بودنتان را تأیید کنید؟",
+          "ipa": "/əˌveɪləˈbɪlɪti/",
+          "tip": "درخواست روشن با تاریخ و ساعت دقیق.",
+          "keyWords": [
+            "availability"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Please let me know if any extra detail would help before we meet.",
+          "persian": "اگر جزئیات بیشتری قبل از دیدار کمک می‌کند لطفاً بهم اطلاع دهید.",
+          "ipa": "/ˈɛkstrə ˈdiːteɪl/",
+          "tip": "لحن همکاری‌محور و محترمانه.",
+          "keyWords": [
+            "extra detail"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Best regards, Reza Bayat, Senior Product Coordinator.",
+          "persian": "با احترام، رضا بیات، هماهنگ‌کننده ارشد محصول.",
+          "ipa": "/bɛst rɪˈɡɑːdz/",
+          "tip": "امضای حرفه‌ای کوتاه و واضح.",
+          "keyWords": [
+            "Best regards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_business_english_be_networking_pitch",
+      "title": "Delivering a 30-second networking pitch",
+      "titlePersian": "ارائه معرفی کوتاه ۳۰ ثانیه‌ای (Elevator Pitch)",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Business English",
+      "descriptionPersian": "معرفی گیرا و طبیعی کار خودتان در کنفرانس و رویدادها بدون لحن خشک تبلیغاتی.",
+      "culturalTipPersian": "یک Elevator Pitch عالی به سه سؤال پاسخ می‌دهد: چه کار می‌کنید، به چه کسی کمک می‌کنید، و چرا جالب است.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Hi! I'm Nadia—I help small online shops turn casual visitors into loyal buyers.",
+          "persian": "سلام! من نادیا هستم؛ به فروشگاه‌های کوچک کمک می‌کنم بازدیدکننده‌ها را به خریدار وفادار تبدیل کنند.",
+          "ipa": "/ˈkæʒuəl ˈlɔɪəl/",
+          "tip": "توضیح «چه فایده‌ای می‌سازید» جذاب‌تر از صرفاً عنوان شغلی است.",
+          "keyWords": [
+            "loyal buyers"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Most founders waste hours wrestling with confusing email tools.",
+          "persian": "بیشتر بنیان‌گذاران ساعت‌ها با ابزارهای ایمیلی پیچیده درگیر می‌شوند.",
+          "ipa": "/ˈrɛsəlɪŋ/",
+          "tip": "در «wrestling» حرف «w» و «t» خوانده نمی‌شوند.",
+          "keyWords": [
+            "wrestling"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "So our small studio designs simple templates anyone can launch in one afternoon.",
+          "persian": "پس استودیوی کوچک ما قالب‌های ساده‌ای طراحی می‌کند که در یک بعدازظهر راه‌اندازی شوند.",
+          "ipa": "/ˈtɛmpləts/",
+          "tip": "سادگی و نتیجه ملموس حرف اول را می‌زند.",
+          "keyWords": [
+            "templates"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Last month alone, our clients averaged twenty percent more repeat orders.",
+          "persian": "فقط ماه گذشته، مشتریان ما به‌طور میانگین بیست درصد سفارش تکراری بیشتر گرفتند.",
+          "ipa": "/riˈpiːt ˈɔːrdərz/",
+          "tip": "یک مثال کوتاه اعتبار می‌سازد.",
+          "keyWords": [
+            "repeat orders"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'm actually here today to meet local café and bakery owners.",
+          "persian": "راستش امروز اینجا هستم تا با صاحبان کافه‌ها و نانوایی‌های محلی آشنا شوم.",
+          "ipa": "/ˈoʊnərz/",
+          "tip": "گفتن هدف حضور کمک می‌کند بقیه افراد مناسب را معرفی کنند.",
+          "keyWords": [
+            "bakery owners"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "What brought you to the conference this year?",
+          "persian": "چه چیزی شما را امسال به این کنفرانس آورد؟",
+          "ipa": "/ˈkɑːnfərəns/",
+          "tip": "سؤال باز صحبت را دوطرفه و طبیعی می‌کند.",
+          "keyWords": [
+            "brought you"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Oh, that sounds super interesting—I'd love to hear more over coffee.",
+          "persian": "اوه، فوق‌العاده جالب به نظر می‌رسد؛ دوست دارم موقع قهوه بیشتر بشنوم.",
+          "ipa": "/ˈoʊvər ˈkɔːfi/",
+          "tip": "ایجاد حس صمیمیت به جای فروش فوری.",
+          "keyWords": [
+            "super interesting"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Here's my LinkedIn QR code—let's definitely stay connected!",
+          "persian": "این کد لینکدین من است؛ حتماً در ارتباط باشیم!",
+          "ipa": "/kəˈnɛktəd/",
+          "tip": "ساده‌ترین راه ادامه ارتباط بعد از رویداد.",
+          "keyWords": [
+            "stay connected"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_negotiation_opening_the_negotiation",
+      "title": "Opening a business negotiation",
+      "titlePersian": "شروع حرفه‌ای و آرام یک مذاکره تجاری",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Negotiation",
+      "descriptionPersian": "تنظیم فضای همکاری، مرور اهداف مشترک و بیان اولویت‌ها در ابتدای مذاکره.",
+      "culturalTipPersian": "در دقایق اول مذاکره روی «اهداف مشترک» توافق کنید — این کار فضا را از مقابله به همکاری تغییر می‌دهد.",
+      "lines": [
+        {
+          "speaker": "Side A",
+          "english": "Thank you both for making time—we're genuinely excited to explore a partnership.",
+          "persian": "ممنون از وقتی که گذاشتید؛ واقعاً مشتاق بررسی یک همکاری مشترک هستیم.",
+          "ipa": "/ˈpɑːtnəʃɪp/",
+          "tip": "شروع گرم لحن سازنده می‌سازد.",
+          "keyWords": [
+            "partnership"
+          ]
+        },
+        {
+          "speaker": "Side B",
+          "english": "Likewise! We've admired your growth and see strong potential here.",
+          "persian": "همین‌طور! رشد شما را تحسین کرده‌ایم و پتانسیل خوبی اینجا می‌بینیم.",
+          "ipa": "/ˈlaɪkwaɪz pəˈtɛnʃəl/",
+          "tip": "«Likewise» پاسخ کوتاه و بسیار شیک است.",
+          "keyWords": [
+            "Likewise",
+            "potential"
+          ]
+        },
+        {
+          "speaker": "Side A",
+          "english": "Before we jump into numbers, shall we align on what matters most to each side?",
+          "persian": "قبل از رفتن سراغ اعداد، روی چیزی که برای هر طرف مهم‌تر است همسو شویم؟",
+          "ipa": "/əˈlaɪn/",
+          "tip": "شروع با اولویت‌ها جلوی قفل شدن روی قیمت را می‌گیرد.",
+          "keyWords": [
+            "align"
+          ]
+        },
+        {
+          "speaker": "Side B",
+          "english": "Good idea. For us, reliable monthly volume and clear service levels come first.",
+          "persian": "ایده خوبی است. برای ما حجم ماهانه مطمئن و سطح خدمات شفاف اولویت اول است.",
+          "ipa": "/ˈvɒljuːm/",
+          "tip": "شفافیت درباره اولویت کمک به توافق بهتر می‌کند.",
+          "keyWords": [
+            "service levels"
+          ]
+        },
+        {
+          "speaker": "Side A",
+          "english": "And on our side, predictable pricing and fast onboarding matter most.",
+          "persian": "و از سمت ما، قیمت‌گذاری قابل پیش‌بینی و راه‌اندازی سریع مهم‌تر است.",
+          "ipa": "/prɪˈdɪktəbəl/",
+          "tip": "«predictable» یعنی بدون غافلگیری و قابل برنامه‌ریزی.",
+          "keyWords": [
+            "predictable pricing"
+          ]
+        },
+        {
+          "speaker": "Side B",
+          "english": "There's plenty of overlap between those goals—that's a great start.",
+          "persian": "هم‌پوشانی زیادی بین این اهداف وجود دارد؛ شروع فوق‌العاده‌ای است.",
+          "ipa": "/ˈəʊvəlæp/",
+          "tip": "«overlap» یعنی اشتراک و هم‌پوشانی.",
+          "keyWords": [
+            "overlap"
+          ]
+        },
+        {
+          "speaker": "Side A",
+          "english": "Let's walk through scope first, then move smoothly into terms and price.",
+          "persian": "اول دامنه کار را مرور کنیم، بعد روان برویم سراغ شرایط و قیمت.",
+          "ipa": "/smuːðli/",
+          "tip": "مذاکره گام‌به‌گام بسیار مؤثرتر از پریدن به عدد است.",
+          "keyWords": [
+            "scope",
+            "terms"
+          ]
+        },
+        {
+          "speaker": "Side B",
+          "english": "Sounds completely fair—feel free to kick things off!",
+          "persian": "کاملاً منصفانه است؛ بفرمایید شروع کنید!",
+          "ipa": "/kɪk θɪŋz ɒf/",
+          "tip": "آغاز پرانرژی و محترمانه مذاکره.",
+          "keyWords": [
+            "kick things off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_negotiation_finding_common_ground",
+      "title": "Finding common ground",
+      "titlePersian": "یافتن نقاط مشترک و راه میانه در مذاکره",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Negotiation",
+      "descriptionPersian": "عبور هوشمندانه از بن‌بست قیمت یا مدت قرارداد با پیشنهاد امتیازهای متقابل.",
+      "culturalTipPersian": "قانون طلایی معامله: از الگوی «If you can..., we can...» استفاده کنید تا هر امتیازی دوطرفه باشد.",
+      "lines": [
+        {
+          "speaker": "Buyer",
+          "english": "We're still about ten percent apart on the annual license fee.",
+          "persian": "روی هزینه مجوز سالانه هنوز حدود ده درصد فاصله داریم.",
+          "ipa": "/ˈlaɪsəns fiː/",
+          "tip": "بیان آرام فاصله قیمتی بدون لحن تند.",
+          "keyWords": [
+            "ten percent apart"
+          ]
+        },
+        {
+          "speaker": "Seller",
+          "english": "I hear you—and I'd really like to find a path that works for both budgets.",
+          "persian": "حرفتان را می‌شنوم و واقعاً دوست دارم راهی پیدا کنیم که به هر دو بودجه بخورد.",
+          "ipa": "/ˈbʌdʒəts/",
+          "tip": "تأکید بر هدف مشترک: توافق قابل قبول.",
+          "keyWords": [
+            "both budgets"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "What's driving our limit is cash flow during the first two quarters.",
+          "persian": "محدودیت ما جریان نقدی در دو فصل اول سال است.",
+          "ipa": "/kæʃ floʊ/",
+          "tip": "بیان «دلیل» پشت عدد به جای پافشاری کور.",
+          "keyWords": [
+            "cash flow"
+          ]
+        },
+        {
+          "speaker": "Seller",
+          "english": "Ah, knowing that opens options! What if we split billing quarterly instead?",
+          "persian": "آه، دانستن این گزینه‌ها را باز می‌کند! اگر به جایش پرداخت را فصلی کنیم چطور؟",
+          "ipa": "/ˈkwɔːrtərli/",
+          "tip": "حل مشکل واقعی گاهی آسان‌تر از پایین آوردن قیمت است.",
+          "keyWords": [
+            "split billing"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "Quarterly billing definitely helps. And if we commit for two years, could you trim five percent?",
+          "persian": "پرداخت فصلی حتماً کمک می‌کند. و اگر قرارداد دوساله ببندیم، می‌توانید پنج درصد کم کنید؟",
+          "ipa": "/kəˈmɪt/",
+          "tip": "مبادله تعهد بلندمدت در برابر تخفیف.",
+          "keyWords": [
+            "commit",
+            "trim"
+          ]
+        },
+        {
+          "speaker": "Seller",
+          "english": "If you sign a two-year term, we can happily offer six percent off.",
+          "persian": "اگر قرارداد دوساله امضا کنید، با کمال میل شش درصد تخفیف می‌دهیم.",
+          "ipa": "/ˈhæpəli/",
+          "tip": "اعطای امتیاز متقابل رضایت عالی می‌سازد.",
+          "keyWords": [
+            "two-year term"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "That bridges the gap completely—thank you for staying flexible!",
+          "persian": "این شکاف را کاملاً پر کرد؛ ممنون از انعطافتان!",
+          "ipa": "/ˈflɛksəbəl/",
+          "tip": "«bridges the gap» یعنی رفع فاصله و اختلاف.",
+          "keyWords": [
+            "bridges the gap",
+            "flexible"
+          ]
+        },
+        {
+          "speaker": "Seller",
+          "english": "Wonderful! I'll draft the updated summary right after our call.",
+          "persian": "عالی! درست بعد از تماس پیش‌نویس خلاصه به‌روزشده را می‌نویسم.",
+          "ipa": "/ˈʌpdeɪtɪd ˈsʌməri/",
+          "tip": "ثبت فوری توافق مهم‌ترین مرحله پایانی است.",
+          "keyWords": [
+            "updated summary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_negotiation_negotiation_phrases",
+      "title": "Key negotiation phrases",
+      "titlePersian": "عبارات کلیدی برای مذاکرات موفق",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Negotiation",
+      "descriptionPersian": "جملات آماده و مؤدبانه برای پیشنهاد متقابل، خریدن زمان، تأیید شرط و بستن توافق.",
+      "culturalTipPersian": "همیشه بعد از بیان عدد یا پیشنهاد اصلی یک مکث کوتاه کنید — سکوت حرفه‌ای به طرف مقابل فرصت فکر کردن می‌دهد.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Could we explore a more flexible payment schedule?",
+          "persian": "ممکن است یک برنامه پرداخت منعطف‌تر را بررسی کنیم؟",
+          "ipa": "/ˈflɛksəbəl/",
+          "tip": "شروع نرم بدون ایجاد مقاومت.",
+          "keyWords": [
+            "flexible payment"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That's a bit higher than we had budgeted for.",
+          "persian": "این کمی بالاتر از مبلغی است که در بودجه در نظر داشتیم.",
+          "ipa": "/ˈbʌdʒətɪd/",
+          "tip": "روش بسیار مؤدبانه‌تر از «That's too expensive!».",
+          "keyWords": [
+            "budgeted for"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We could meet you halfway on the delivery timeline.",
+          "persian": "می‌توانیم در زمان‌بندی تحویل در نیمه راه به هم برسیم.",
+          "ipa": "/ˈhæfweɪ/",
+          "tip": "«meet halfway» یعنی توافق میانه.",
+          "keyWords": [
+            "meet you halfway"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Assuming we approve this today, can you lock in the rate?",
+          "persian": "با فرض اینکه امروز تأیید کنیم، می‌توانید همین نرخ را ثابت کنید؟",
+          "ipa": "/əˈsuːmɪŋ/",
+          "tip": "«assuming» شرط هوشمندانه برای بستن توافق است.",
+          "keyWords": [
+            "Assuming",
+            "lock in"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'll need to run that past my manager before committing.",
+          "persian": "قبل از تعهد دادن باید این را با مدیرم چک کنم.",
+          "ipa": "/rʌn ðæt pæst/",
+          "tip": "خریدن زمان حرفه‌ای بدون رد کردن پیشنهاد.",
+          "keyWords": [
+            "run that past"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's put everything we've agreed on in writing.",
+          "persian": "بیایید هر چه توافق کردیم را مکتوب کنیم.",
+          "ipa": "/ɪn ˈraɪtɪŋ/",
+          "tip": "ضمانت شفافیت و پیشگیری از سوءتفاهم.",
+          "keyWords": [
+            "in writing"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We're very close—just one small detail left to iron out.",
+          "persian": "خیلی نزدیکیم؛ فقط یک جزئیات کوچک مانده که برطرف کنیم.",
+          "ipa": "/ˈaɪərn aʊt/",
+          "tip": "«iron out» یعنی صاف و حل کردن جزئیات کوچک.",
+          "keyWords": [
+            "iron out"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Looks like we have a deal—pleasure working with you!",
+          "persian": "به نظر می‌رسد توافق کردیم؛ از همکاری با شما خوشحالیم!",
+          "ipa": "/ˈplɛʒər/",
+          "tip": "پایان گرم و حرفه‌ای مذاکره.",
+          "keyWords": [
+            "have a deal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_negotiation_salary_negotiation_tips",
+      "title": "Smart salary negotiation tips",
+      "titlePersian": "اصول طلایی مذاکره حقوق و مزایا",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Negotiation",
+      "descriptionPersian": "آماده‌سازی با داده بازار، در نظر گرفتن کل بسته جبران خدمات و لحن قدردانانه.",
+      "culturalTipPersian": "همیشه در مذاکره حقوق علاوه بر عدد پایه (base salary)، مزایایی مثل پاداش، دورکاری، آموزش و مرخصی را هم بررسی کنید.",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "Never accept or counter a job offer in the first ten seconds.",
+          "persian": "هرگز یک پیشنهاد شغلی را در ده ثانیه اول قبول یا رد نکنید.",
+          "ipa": "/ˈkaʊntə/",
+          "tip": "«counter» یعنی دادن پیشنهاد متقابل.",
+          "keyWords": [
+            "counter"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Start with genuine enthusiasm: tell them how excited you are about the team.",
+          "persian": "با اشتیاق واقعی شروع کنید: بگویید چقدر بابت تیم هیجان‌زده‌اید.",
+          "ipa": "/ɪnˈθjuːziæzəm/",
+          "tip": "مذاکره زمانی خوب جواب می‌دهد که طرف مقابل بداند کار را می‌خواهید.",
+          "keyWords": [
+            "enthusiasm"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Then ask for twenty-four hours to review the full written package.",
+          "persian": "بعدش بیست‌وچهار ساعت زمان بخواهید تا کل بسته کتبی را بررسی کنید.",
+          "ipa": "/ˈpækɪdʒ/",
+          "tip": "«full package» شامل حقوق، بیمه، سهام و مرخصی است.",
+          "keyWords": [
+            "written package"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Anchor your request in objective market research and recent achievements.",
+          "persian": "درخواستتان را بر پایه تحقیق واقعی بازار و دستاوردهای اخیر بگذارید.",
+          "ipa": "/ˈæŋkə əˈtʃiːvmənts/",
+          "tip": "دلیل مستند همیشه مؤثرتر از نیاز شخصی است.",
+          "keyWords": [
+            "market research"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Always remember to evaluate total compensation, not just base salary.",
+          "persian": "همیشه کل جبران خدمات را بسنجید، نه فقط حقوق پایه.",
+          "ipa": "/ˌkɒmpənˈseɪʃən/",
+          "tip": "«compensation» مجموع تمام دریافتی‌های نقدی و غیرنقدی است.",
+          "keyWords": [
+            "total compensation"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "If base pay is firm, negotiate extra leave, a signing bonus, or training budget.",
+          "persian": "اگر حقوق پایه ثابت است، روی مرخصی اضافه، پاداش امضا یا بودجه آموزش مذاکره کنید.",
+          "ipa": "/ˈsaɪnɪŋ ˈbəʊnəs/",
+          "tip": "داشتن گزینه‌های غیرنقدی احتمال موفقیت را بالا می‌برد.",
+          "keyWords": [
+            "signing bonus"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Keep your tone collaborative—you're solving a puzzle with your future manager.",
+          "persian": "لحنتان را همکاری‌محور نگه دارید؛ شما با مدیر آینده‌تان دارید معمایی را حل می‌کنید.",
+          "ipa": "/kəˈlæbərətɪv/",
+          "tip": "حفظ رابطه خوب بسیار مهم‌تر از چند درصد اضافه است.",
+          "keyWords": [
+            "collaborative"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Practice saying your target number aloud calmly until it feels completely natural.",
+          "persian": "گفتن عدد هدفتان را با آرامش بلند تمرین کنید تا کاملاً طبیعی شود.",
+          "ipa": "/əˈlaʊd ˈkɑːmli/",
+          "tip": "تمرین قبلی اضطراب لحظه گفت‌وگو را از بین می‌برد.",
+          "keyWords": [
+            "target number"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_negotiation_negotiation_idioms",
+      "title": "Useful negotiation idioms",
+      "titlePersian": "اصطلاحات کلیدی در مذاکره و معامله",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Negotiation",
+      "descriptionPersian": "درک اصطلاحات واقعی مذاکره مثل «ballpark figure»، «deal-breaker» و «sweeten the deal».",
+      "culturalTipPersian": "آگاهی از این اصطلاحات به شما کمک می‌کند ظرافت‌های پنهان حرف طرف مقابل را دقیق بفهمید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Could you give us a ballpark figure before drafting the quote?",
+          "persian": "می‌توانید قبل از نوشتن پیش‌فاکتور یک عدد تقریبی بدهید؟",
+          "ipa": "/ˈbɔːlpɑːrk ˈfɪɡjər/",
+          "tip": "«ballpark figure» یعنی برآورد حدودی و تقریبی.",
+          "keyWords": [
+            "ballpark figure"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Skipping independent testing would be a deal-breaker for us.",
+          "persian": "حذف تست مستقل برای ما خط قرمز و مانع توافق است.",
+          "ipa": "/ˈdiːl ˌbreɪkər/",
+          "tip": "«deal-breaker» شرطی است که بدون آن توافق انجام نمی‌شود.",
+          "keyWords": [
+            "deal-breaker"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "To sweeten the deal, we'll include free onboarding support.",
+          "persian": "برای جذاب‌تر کردن معامله، پشتیبانی راه‌اندازی رایگان را اضافه می‌کنیم.",
+          "ipa": "/ˈswiːtən/",
+          "tip": "«sweeten the deal» یعنی افزودن مزیت اضافه برای جلب موافقت.",
+          "keyWords": [
+            "sweeten the deal"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The ball is in your court now—let us know what you decide.",
+          "persian": "الان توپ در زمین شماست؛ تصمیم‌تان را به ما اطلاع بدهید.",
+          "ipa": "/ɪn jʊr kɔːrt/",
+          "tip": "یعنی الان نوبت اقدام یا پاسخ طرف مقابل است.",
+          "keyWords": [
+            "ball is in your court"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Both sides had to give and take to finalize the contract.",
+          "persian": "هر دو طرف مجبور شدند کمی امتیاز بدهند و بگیرند تا قرارداد نهایی شود.",
+          "ipa": "/ɡɪv ənd teɪk/",
+          "tip": "ذات هر مذاکره موفق مصالحه متقابل است.",
+          "keyWords": [
+            "give and take"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's read the fine print carefully before signing.",
+          "persian": "بیایید قبل از امضا بندهای ریز قرارداد را با دقت بخوانیم.",
+          "ipa": "/faɪn prɪnt/",
+          "tip": "«fine print» یعنی جزئیات و شرایط مهم نوشته شده با فونت کوچک.",
+          "keyWords": [
+            "fine print"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I think we can put all our cards on the table openly.",
+          "persian": "فکر می‌کنم می‌توانیم همه‌چیز را شفاف و رو میز بگذاریم.",
+          "ipa": "/kɑːrdz ɑːn ðə ˈteɪbəl/",
+          "tip": "یعنی بیان صادقانه تمام شرایط و محدودیت‌ها.",
+          "keyWords": [
+            "cards on the table"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It's a fair compromise—we're ready to shake on it!",
+          "persian": "یک سازش منصفانه است؛ آماده‌ایم رویش دست بدهیم!",
+          "ipa": "/ʃeɪk ɑːn ɪt/",
+          "tip": "«shake on it» یعنی تأیید نهایی توافق با دست دادن.",
+          "keyWords": [
+            "shake on it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_networking_introducing_yourself_at_an_event",
+      "title": "Introducing yourself at an event",
+      "titlePersian": "معرفی گرم و طبیعی خود در رویدادها",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Networking",
+      "descriptionPersian": "شروع ساده گفت‌وگو کنار میز قهوه در کنفرانس بدون احساس معذب بودن.",
+      "culturalTipPersian": "در رویدادها سؤال‌های سبک درباره خودِ رویداد («What session did you enjoy most?») همیشه عالی جواب می‌دهند.",
+      "lines": [
+        {
+          "speaker": "Maya",
+          "english": "Hi! Mind if I stand by this coffee table? That keynote was brilliant!",
+          "persian": "سلام! اشکالی نداره کنار این میز قهوه بایستم؟ آن سخنرانی اصلی عالی بود!",
+          "ipa": "/ˈkiːnoʊt ˈbrɪljənt/",
+          "tip": "اشاره به تجربه مشترک آسان‌ترین راه شروع گفت‌وگو است.",
+          "keyWords": [
+            "keynote"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Not at all! I'm Sam—I loved the live demo near the end.",
+          "persian": "اصلاً نه! من سم هستم؛ از دموی زنده نزدیک پایان خیلی خوشم آمد.",
+          "ipa": "/laɪv ˈdɛmoʊ/",
+          "tip": "گفته کوتاه و مثبت همراه با اسم.",
+          "keyWords": [
+            "live demo"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Nice to meet you, Sam! I'm Maya. What kind of work do you do?",
+          "persian": "از آشنایی‌ات خوشحالم سم! من مایا هستم. چه کاری انجام می‌دهی؟",
+          "ipa": "/wɑːt kaɪnd əv wɜːrk/",
+          "tip": "«What kind of work...» دوستانه‌تر از سؤال خشک شغلی است.",
+          "keyWords": [
+            "kind of work"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "I work in UX research for a healthcare app. How about you?",
+          "persian": "در حوزه تحقیق تجربه کاربری برای یک اپ سلامت کار می‌کنم. تو چطور؟",
+          "ipa": "/rɪˈsɜːrtʃ/",
+          "tip": "همیشه در پایان با «How about you?» نوبت را برگردانید.",
+          "keyWords": [
+            "research",
+            "How about you"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "I manage partnerships for a small learning startup in Boston.",
+          "persian": "مدیریت همکاری‌های یک استارتاپ آموزشی کوچک در بوستون با من است.",
+          "ipa": "/ˈpɑːrtnərʃɪps/",
+          "tip": "مختصر و قابل فهم بدون اصطلاحات پیچیده.",
+          "keyWords": [
+            "partnerships"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Oh cool! Have you been to this summit before?",
+          "persian": "اوه جالبه! قبلاً هم در این همایش شرکت کرده بودی؟",
+          "ipa": "/ˈsʌmɪt/",
+          "tip": "«summit» گردهمایی بزرگ تخصصی است.",
+          "keyWords": [
+            "summit"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "First time actually, and I'm really glad I came!",
+          "persian": "راستش اولین باره و خیلی خوشحالم که اومدم!",
+          "ipa": "/fɜːrst taɪm/",
+          "tip": "اشتیاق واقعی گفت‌وگو را گرم‌تر می‌کند.",
+          "keyWords": [
+            "First time"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Same here! Let's connect on LinkedIn before the next talk starts.",
+          "persian": "من هم همین‌طور! قبل از شروع سخنرانی بعدی روی لینکدین وصل بشیم.",
+          "ipa": "/kəˈnɛkt/",
+          "tip": "دعوت ساده برای اتصال آنلاین.",
+          "keyWords": [
+            "connect on LinkedIn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_networking_keeping_in_touch",
+      "title": "Keeping in touch after networking",
+      "titlePersian": "حفظ ارتباط حرفه‌ای بعد از رویداد",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Networking",
+      "descriptionPersian": "ارسال پیام پیگیری ارزشمند در عرض ۴۸ ساعت پس از آشنایی با یک فرد حرفه‌ای.",
+      "culturalTipPersian": "همیشه در پیام پیگیری یک نکته خاص از گفت‌وگوی خودتان بیاورید تا طرف مقابل فوراً یادش بیاید که شما کی هستید!",
+      "lines": [
+        {
+          "speaker": "Sender",
+          "english": "Hi Liam, it was lovely chatting with you after Tuesday's design panel!",
+          "persian": "سلام لیام، خیلی خوش گذشت که بعد از پنل طراحی سه‌شنبه با هم صحبت کردیم!",
+          "ipa": "/ˈtʃætɪŋ ˈpænəl/",
+          "tip": "ذکر مکان و زمان آشنایی حافظه مخاطب را سریع فعال می‌کند.",
+          "keyWords": [
+            "design panel"
+          ]
+        },
+        {
+          "speaker": "Sender",
+          "english": "I kept thinking about your tip on simplifying onboarding checklists.",
+          "persian": "مدام به نکته تو درباره ساده کردن چک‌لیست‌های ورود کاربر فکر می‌کردم.",
+          "ipa": "/ˈsɪmplɪfaɪɪŋ/",
+          "tip": "اشاره واقعی به حرف او ثابت می‌کند دقیق گوش داده‌اید.",
+          "keyWords": [
+            "onboarding checklists"
+          ]
+        },
+        {
+          "speaker": "Sender",
+          "english": "As promised, here's the short article we mentioned about user testing.",
+          "persian": "همان‌طور که قول داده بودم، این مقاله کوتاهی است که درباره تست کاربر گفتیم.",
+          "ipa": "/ˈprɒmɪst/",
+          "tip": "ارائه یک چیز مفید (مقاله، معرفی، لینک) ارتباط را واقعی می‌کند.",
+          "keyWords": [
+            "As promised",
+            "article"
+          ]
+        },
+        {
+          "speaker": "Sender",
+          "english": "No need to reply in a rush—just wanted to share it while it was fresh.",
+          "persian": "اصلاً عجله‌ای برای پاسخ نیست؛ فقط خواستم تا تازه بود بفرستم.",
+          "ipa": "/ɪn ə rʌʃ/",
+          "tip": "حذف فشار از مخاطب همیشه پسندیده است.",
+          "keyWords": [
+            "no need to reply"
+          ]
+        },
+        {
+          "speaker": "Sender",
+          "english": "If you're ever in London next quarter, coffee is on me!",
+          "persian": "اگر فصل آینده گذرت به لندن افتاد، قهوه مهمان من باش!",
+          "ipa": "/ɒn miː/",
+          "tip": "دعوت نرم و بی‌تکلف برای آینده.",
+          "keyWords": [
+            "coffee is on me"
+          ]
+        },
+        {
+          "speaker": "Sender",
+          "english": "I'd also love to hear how your team's autumn launch goes.",
+          "persian": "همچنین دوست دارم بشنوم لانچ پاییزی تیمتان چطور پیش می‌رود.",
+          "ipa": "/lɔːntʃ/",
+          "tip": "نشان دادن علاقه واقعی به مسیر حرفه‌ای طرف مقابل.",
+          "keyWords": [
+            "autumn launch"
+          ]
+        },
+        {
+          "speaker": "Sender",
+          "english": "Thanks again for the warm conversation and fresh ideas.",
+          "persian": "دوباره ممنون از گفت‌وگوی گرم و ایده‌های تازه.",
+          "ipa": "/wɔːm/",
+          "tip": "قدردانی ساده پایان بسیار خوبی می‌سازد.",
+          "keyWords": [
+            "fresh ideas"
+          ]
+        },
+        {
+          "speaker": "Sender",
+          "english": "All the best for a great week ahead!",
+          "persian": "برایت هفته‌ای عالی آرزو می‌کنم!",
+          "ipa": "/ɔːl ðə bɛst/",
+          "tip": "خداحافظی گرم و حرفه‌ای بریتانیایی.",
+          "keyWords": [
+            "All the best"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_networking_networking_phrases",
+      "title": "Natural networking phrases",
+      "titlePersian": "عبارات طبیعی برای شبکه‌سازی و ارتباط‌سازی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Networking",
+      "descriptionPersian": "جملات آماده برای شروع گفتگو، معرفی همکار، گرفتن کارت و خروج محترمانه.",
+      "culturalTipPersian": "خروج مؤدبانه از یک گفت‌وگو به اندازه شروعش مهم است — «It was great chatting, I'll let you mingle!»",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "What's been the highlight of the conference for you so far?",
+          "persian": "تا اینجای کنفرانس جذاب‌ترین بخشش برای شما چه بوده؟",
+          "ipa": "/ˈhaɪlaɪt/",
+          "tip": "سؤال باز مثبت که گفت‌وگو را آسان می‌کند.",
+          "keyWords": [
+            "highlight"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "How did you originally get into this field?",
+          "persian": "چطور اصلاً وارد این حوزه شدید؟",
+          "ipa": "/ɡɛt ˈɪntuː/",
+          "tip": "آدم‌ها عاشق تعریف کردن داستان ورود خودشان هستند.",
+          "keyWords": [
+            "get into"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That reminds me—you should definitely meet my colleague Sam!",
+          "persian": "این یادم انداخت؛ حتماً باید با همکارم سم آشنا بشی!",
+          "ipa": "/ˈkɑːliːɡ/",
+          "tip": "معرفی دو نفر به هم بهترین هدیه شبکه‌سازی است.",
+          "keyWords": [
+            "colleague"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'd love to pick your brain sometime about that topic.",
+          "persian": "دوست دارم یک بار درباره آن موضوع از تجربه‌ات استفاده کنم.",
+          "ipa": "/pɪk jʊr breɪn/",
+          "tip": "«pick your brain» یعنی گرفتن مشورت دوستانه از متخصص.",
+          "keyWords": [
+            "pick your brain"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Are you on LinkedIn? Let's swap profiles.",
+          "persian": "لینکدین داری؟ بیا پروفایل‌هامون را ردوبدل کنیم.",
+          "ipa": "/swɑːp ˈproʊfaɪlz/",
+          "tip": "جایگزین مدرن کارت ویزیت کاغذی.",
+          "keyWords": [
+            "swap profiles"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'll send a quick note tomorrow so you have my details.",
+          "persian": "فردا یک پیام کوتاه می‌فرستم تا مشخصاتم را داشته باشی.",
+          "ipa": "/ˈdiːteɪlz/",
+          "tip": "تضمین ادامه ارتباط.",
+          "keyWords": [
+            "quick note"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It's been lovely talking—I should grab a seat before it starts.",
+          "persian": "از گفت‌وگو خیلی لذت بردم؛ قبل از شروع باید یک جا پیدا کنم.",
+          "ipa": "/ɡræb ə siːt/",
+          "tip": "خروج نرم، گرم و محترمانه.",
+          "keyWords": [
+            "grab a seat"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Enjoy the rest of the event, and hope our paths cross again!",
+          "persian": "از بقیه رویداد لذت ببر و امیدوارم دوباره مسیرمون به هم بخوره!",
+          "ipa": "/pæθs krɔːs/",
+          "tip": "جمله پایانی بسیار زیبا و صمیمی.",
+          "keyWords": [
+            "paths cross"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_networking_working_a_room",
+      "title": "Feeling confident while networking",
+      "titlePersian": "حفظ اعتمادبه‌نفس در رویدادهای شلوغ",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Networking",
+      "descriptionPersian": "استراتژی‌های واقعی برای افراد درون‌گرا جهت ارتباط‌سازی باکیفیت در همایش‌ها.",
+      "culturalTipPersian": "در شبکه‌سازی کیفیت بسیار مهم‌تر از کمیت است — دو گفت‌وگوی عمیق بهتر از جمع کردن سی کارت ویزیت است.",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "Walking into a noisy networking room can feel daunting for almost everyone.",
+          "persian": "وارد شدن به یک سالن شلوغ شبکه‌سازی تقریباً برای همه دلهره‌آور است.",
+          "ipa": "/ˈdɔːntɪŋ/",
+          "tip": "«daunting» یعنی کمی ترسناک و پراسترس در شروع.",
+          "keyWords": [
+            "daunting"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Don't pressure yourself to meet twenty people—aim for two real conversations.",
+          "persian": "به خودت فشار نیار بیست نفر را ببینی؛ دو گفت‌وگوی واقعی را هدف بگیر.",
+          "ipa": "/ˈprɛʃə/",
+          "tip": "هدف کوچک استرس را فوراً نصف می‌کند.",
+          "keyWords": [
+            "two real conversations"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Arrive ten minutes early when the room is calmer and groups haven't formed.",
+          "persian": "ده دقیقه زودتر برس وقتی سالن آرام‌تر است و گروه‌ها هنوز بسته نشده‌اند.",
+          "ipa": "/ˈkɑːmə/",
+          "tip": "زمان‌بندی هوشمندانه شروع را بی‌دردسر می‌کند.",
+          "keyWords": [
+            "ten minutes early"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Look for someone else standing solo near the refreshments—they'll appreciate a smile.",
+          "persian": "دنبال کسی بگرد که تنها کنار میز پذیرایی ایستاده؛ از یک لبخند استقبال می‌کند.",
+          "ipa": "/rɪˈfrɛʃmənts/",
+          "tip": "«refreshments» یعنی نوشیدنی و خوراکی‌های سبک رویداد.",
+          "keyWords": [
+            "standing solo",
+            "refreshments"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Use an open stance—groups shaped like a semicircle invite newcomers in.",
+          "persian": "از ایستادن باز استفاده کن؛ گروه‌های نیم‌دایره‌ای تازه‌واردها را راحت می‌پذیرند.",
+          "ipa": "/ˈsɛmiˌsɜːkəl/",
+          "tip": "زبان بدن باز حس صمیمیت ایجاد می‌کند.",
+          "keyWords": [
+            "open stance"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Listen for what energizes the other person instead of rehearsing your next line.",
+          "persian": "به چیزی که طرف مقابل را پرانرژی می‌کند گوش بده، نه اینکه جمله بعدیت را حفظ کنی.",
+          "ipa": "/ˈɛnədʒaɪzɪz/",
+          "tip": "گوش دادن واقعی فشار صحبت کردن را از دوشت برمی‌دارد.",
+          "keyWords": [
+            "energizes"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Take short five-minute breathers outside if your social battery dips.",
+          "persian": "اگر شارژ اجتماعی‌ات کم شد، پنج دقیقه بیرون نفس تازه بکش.",
+          "ipa": "/ˈbriːðəz/",
+          "tip": "«social battery» اصطلاح مدرن و بامزه برای انرژی ارتباطی است.",
+          "keyWords": [
+            "breathers",
+            "social battery"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Leave while the energy is still positive and send one thoughtful follow-up.",
+          "persian": "وقتی هنوز حال خوبی داری سالن را ترک کن و یک پیام پیگیری بامحبت بفرست.",
+          "ipa": "/ˈθɔːtfəl/",
+          "tip": "پایان باکیفیت اثر ماندگار می‌سازد.",
+          "keyWords": [
+            "follow-up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_networking_asking_a_mentor",
+      "title": "Asking someone to be your mentor",
+      "titlePersian": "درخواست حرفه‌ای منتورشیپ از فرد باتجربه",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Networking",
+      "descriptionPersian": "درخواست کوتاه، مشخص و محترمانه بدون اینکه بار زمانی سنگینی روی دوش منتور بگذارد.",
+      "culturalTipPersian": "همیشه اول با یک درخواست کوچک (یک گفت‌وگوی ۲۰ دقیقه‌ای) شروع کنید، نه تعهد یک‌ساله!",
+      "lines": [
+        {
+          "speaker": "Mentee",
+          "english": "Hi David, I've really admired how clearly you lead cross-functional teams.",
+          "persian": "سلام دیوید، واقعاً تحسین می‌کنم که چقدر شفاف تیم‌های بین‌واحدی را رهبری می‌کنی.",
+          "ipa": "/krɔːs ˈfʌŋkʃənəl/",
+          "tip": "تعریف دقیق و واقعی ارزش خودتان را نشان می‌دهد.",
+          "keyWords": [
+            "cross-functional"
+          ]
+        },
+        {
+          "speaker": "Mentor",
+          "english": "Oh thank you—that's very kind of you to say!",
+          "persian": "اوه ممنون؛ خیلی لطف داری این را می‌گویی!",
+          "ipa": "/ˈvɛri kaɪnd/",
+          "tip": "شروع گرم راه را برای درخواست باز می‌کند.",
+          "keyWords": [
+            "very kind"
+          ]
+        },
+        {
+          "speaker": "Mentee",
+          "english": "I'm preparing to step into a team lead role later this year.",
+          "persian": "امسال دارم خودم را برای نقش سرپرستی تیم آماده می‌کنم.",
+          "ipa": "/stɛp ˈɪntuː/",
+          "tip": "بیان واضح هدف شما به منتور کمک می‌کند.",
+          "keyWords": [
+            "team lead role"
+          ]
+        },
+        {
+          "speaker": "Mentee",
+          "english": "Would you be open to a quick twenty-minute chat next month for advice?",
+          "persian": "آیا مایل هستی ماه آینده یک گفت‌وگوی کوتاه بیست‌دقیقه‌ای برای مشورت داشته باشیم؟",
+          "ipa": "/ˈoʊpən tə/",
+          "tip": "درخواست محدود و کم‌فشار بسیار بیشتر پذیرفته می‌شود.",
+          "keyWords": [
+            "twenty-minute chat"
+          ]
+        },
+        {
+          "speaker": "Mentor",
+          "english": "I'd be happy to! What specific area would be most helpful to cover?",
+          "persian": "خوشحال می‌شوم! روی چه بخش مشخصی حرف بزنیم بیشتر کمک می‌کند؟",
+          "ipa": "/spəˈsɪfɪk/",
+          "tip": "منتورها عاشق سؤال‌های هدفمند هستند.",
+          "keyWords": [
+            "specific area"
+          ]
+        },
+        {
+          "speaker": "Mentee",
+          "english": "Mostly giving constructive feedback without discouraging newer teammates.",
+          "persian": "بیشتر ارائه بازخورد سازنده بدون دلسرد کردن هم‌تیمی‌های تازه‌کار.",
+          "ipa": "/dɪsˈkɜːrɪdʒɪŋ/",
+          "tip": "نشان می‌دهد دقیق فکر کرده‌اید و آماده می‌آیید.",
+          "keyWords": [
+            "constructive feedback"
+          ]
+        },
+        {
+          "speaker": "Mentee",
+          "english": "I'll send two calendar slots and three short questions beforehand.",
+          "persian": "دو زمان پیشنهادی و سه سؤال کوتاه از قبل برایت می‌فرستم.",
+          "ipa": "/ˈkælənˌdər slɑːts/",
+          "tip": "آمادگی قبلی احترام کامل به وقت منتور است.",
+          "keyWords": [
+            "beforehand"
+          ]
+        },
+        {
+          "speaker": "Mentor",
+          "english": "Love that preparation—send them over and I'll pick a slot!",
+          "persian": "عاشق این آماده‌سازی‌ام؛ بفرستشان تا یک زمان انتخاب کنم!",
+          "ipa": "/ˌprɛpəˈreɪʃən/",
+          "tip": "پاسخ مثبت و صمیمی.",
+          "keyWords": [
+            "preparation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_job_search_salary_negotiation",
+      "title": "Negotiating a job offer salary",
+      "titlePersian": "مذاکره حقوق هنگام دریافت پیشنهاد شغلی",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Job Search",
+      "descriptionPersian": "پاسخ مؤدبانه، مستند و مطمئن به پیشنهاد حقوق اولیه کارفرما برای رسیدن به عدد بهتر.",
+      "culturalTipPersian": "همیشه با قدردانی و اشتیاق به شغل شروع کنید تا نشان بدهید هدف شما فقط پول نیست، بلکه شروع منصفانه است.",
+      "lines": [
+        {
+          "speaker": "Recruiter",
+          "english": "We're thrilled to formally offer you the Operations Analyst position at eighty-two thousand.",
+          "persian": "بسیار خوشحالیم که موقعیت تحلیلگر عملیات را با حقوق هشتادودو هزار رسماً پیشنهاد می‌دهیم.",
+          "ipa": "/ˈfɔːrməli ˈɔːfər/",
+          "tip": "لحظه دریافت پیشنهاد رسمی.",
+          "keyWords": [
+            "formally offer"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Thank you so much! I'm genuinely excited about joining the team.",
+          "persian": "خیلی ممنون! واقعاً بابت پیوستن به تیم هیجان‌زده‌ام.",
+          "ipa": "/ˈdʒɛnjuənli/",
+          "tip": "همیشه اول اشتیاق واقعی را نشان بدهید.",
+          "keyWords": [
+            "genuinely excited"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Based on my five years of SQL and forecasting impact, I was hoping for closer to ninety.",
+          "persian": "بر پایه پنج سال تجربه SQL و تأثیر در پیش‌بینی، انتظار عددی نزدیک به نود داشتم.",
+          "ipa": "/ˈfɔːrkæstɪŋ ˈɪmpækt/",
+          "tip": "تکیه بر اثر واقعی به جای ادعای کلی.",
+          "keyWords": [
+            "forecasting"
+          ]
+        },
+        {
+          "speaker": "Recruiter",
+          "english": "I appreciate your transparency. Eighty-five is usually the top of our initial band.",
+          "persian": "از شفافیتتان قدردانم. معمولاً هشتادوپنج سقف بازه اولیه ما است.",
+          "ipa": "/trænsˈpærənsi/",
+          "tip": "«band» بازه حقوقی مصوب شرکت برای آن نقش است.",
+          "keyWords": [
+            "transparency",
+            "band"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Would eighty-eight be possible, or could we revisit after a six-month review?",
+          "persian": "آیا هشتادوهشت ممکن است، یا بعد از بررسی شش‌ماهه دوباره بازنگری کنیم؟",
+          "ipa": "/riːˈvɪzɪt/",
+          "tip": "ارائه راهکار خلاقانه وقتی سقف حقوق سفت است.",
+          "keyWords": [
+            "six-month review"
+          ]
+        },
+        {
+          "speaker": "Recruiter",
+          "english": "Let me check with our VP—I can likely stretch to eighty-six plus a three-thousand signing bonus.",
+          "persian": "با معاون چک می‌کنم؛ احتمالاً بتوانیم به هشتادوشش به‌اضافه سه هزار پاداش امضا برسانیم.",
+          "ipa": "/strɛtʃ/",
+          "tip": "«stretch» یعنی نزدیک شدن به سقف بیشتر از حد معمول.",
+          "keyWords": [
+            "signing bonus"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "That feels very fair and generous—thank you for advocating for me!",
+          "persian": "این خیلی منصفانه و خوب است؛ ممنون که پیگیری و حمایت کردید!",
+          "ipa": "/ˈædvəˌkeɪtɪŋ/",
+          "tip": "«advocate for» یعنی دفاع و پیگیری به نفع کسی.",
+          "keyWords": [
+            "advocating"
+          ]
+        },
+        {
+          "speaker": "Recruiter",
+          "english": "My pleasure! I'll email the updated offer letter this afternoon.",
+          "persian": "باعث افتخار است! امروز بعدازظهر نامه پیشنهاد به‌روزشده را ایمیل می‌کنم.",
+          "ipa": "/ˈɔːfər ˈlɛtər/",
+          "tip": "همیشه توافق نهایی را کتبی دریافت و بررسی کنید.",
+          "keyWords": [
+            "offer letter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_customer_service_making_a_complaint",
+      "title": "Making a polite complaint",
+      "titlePersian": "ثبت شکایت مؤدبانه و مؤثر از خدمات",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Customer Service",
+      "descriptionPersian": "توضیح آرام و دقیق مشکل کیفیت یا تأخیر و درخواست راه‌حل منصفانه.",
+      "culturalTipPersian": "شکایت آرام و مستند («Here's what happened and what I'd like to fix») خیلی سریع‌تر از عصبانیت جواب می‌دهد.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "Good morning, I'd like to raise a polite complaint about my recent delivery.",
+          "persian": "صبح بخیر، می‌خواهم یک شکایت مؤدبانه درباره ارسال اخیرم مطرح کنم.",
+          "ipa": "/reɪz kəmˈpleɪnt/",
+          "tip": "شروع رسمی و باوقار.",
+          "keyWords": [
+            "raise a polite complaint"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Of course—I'm sorry to hear something went wrong. What happened?",
+          "persian": "حتماً؛ متأسفم که مشکلی پیش آمده. چه اتفاقی افتاد؟",
+          "ipa": "/wɛnt rɒŋ/",
+          "tip": "شنیدن بدون دفاعی شدن.",
+          "keyWords": [
+            "went wrong"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "The ceramic lamp arrived cracked because there was almost no bubble wrap inside.",
+          "persian": "آباژور سرامیکی ترک‌خورده رسید چون داخلش تقریباً هیچ نایلون حباب‌داری نبود.",
+          "ipa": "/krækt ˈbʌbəl ræp/",
+          "tip": "ذکر علت واقعی به بهبود بسته‌بندی هم کمک می‌کند.",
+          "keyWords": [
+            "cracked",
+            "bubble wrap"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Oh no, that's unacceptable. Did you take a quick photo of the damage?",
+          "persian": "اوه نه، این قابل قبول نیست. یک عکس سریع از آسیب گرفتید؟",
+          "ipa": "/ˌʌnəkˈsɛptəbəl/",
+          "tip": "همیشه از کالای آسیب‌دیده همان لحظه عکس بگیرید.",
+          "keyWords": [
+            "unacceptable",
+            "damage"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Yes, I attached two clear photos to my order email just now.",
+          "persian": "بله، همین الان دو عکس واضح به ایمیل سفارشم پیوست کردم.",
+          "ipa": "/əˈtætʃt/",
+          "tip": "مدرک بصری پیگیری را فوری می‌کند.",
+          "keyWords": [
+            "attached"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Wonderful—would you prefer a full refund or a free replacement sent today?",
+          "persian": "عالی؛ بازگشت کامل وجه را ترجیح می‌دهید یا ارسال رایگان جایگزین امروز؟",
+          "ipa": "/rɪˈpleɪsmənt/",
+          "tip": "دادن انتخاب به مشتری تجربه را حرفه‌ای می‌کند.",
+          "keyWords": [
+            "full refund",
+            "replacement"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "A replacement would be great, with extra protective padding please.",
+          "persian": "یک جایگزین عالی است، لطفاً با محافظ بیشتر.",
+          "ipa": "/prəˈtɛktɪv ˈpædɪŋ/",
+          "tip": "«padding» لایه ضربه‌گیر بسته‌بندی است.",
+          "keyWords": [
+            "padding"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Definitely! I've marked it as fragile priority and refunded your shipping fee too.",
+          "persian": "حتماً! برچسب شکستنی اولویت‌دار زدم و هزینه ارسالتان را هم برگرداندم.",
+          "ipa": "/ˈfrædʒaɪl/",
+          "tip": "«fragile» یعنی شکستنی و نیازمند حمل با دقت.",
+          "keyWords": [
+            "fragile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_customer_service_calming_an_angry_customer",
+      "title": "Calming an upset customer",
+      "titlePersian": "آرام‌سازی همدلانه مشتری ناراحت",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Customer Service",
+      "descriptionPersian": "جذب آرام فشار عاطفی مشتری، پذیرش مسئولیت و حرکت سریع به سمت راه‌حل واقعی.",
+      "culturalTipPersian": "سه کلمه کلیدی که عصبانیت را آب می‌کنند: «I hear you»، «I'm sorry»، «Here's what I'll do right now.»",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "I've been waiting on hold for forty minutes and nobody seems to care!",
+          "persian": "چهل دقیقه است پشت خط انتظارم و انگار هیچ‌کس اهمیت نمی‌دهد!",
+          "ipa": "/ɑːn hoʊld/",
+          "tip": "در لحظه اوج خشم، شنیدن و پذیرش قبل از توضیح ضروری است.",
+          "keyWords": [
+            "on hold"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Waiting that long is genuinely exhausting—thank you for staying on the line.",
+          "persian": "آن‌قدر منتظر ماندن واقعاً کلافه‌کننده است؛ ممنون که پشت خط ماندید.",
+          "ipa": "/ɪɡˈzɔːstɪŋ/",
+          "tip": "قدردانی از صبر مشتری تنش را کاهش می‌دهد.",
+          "keyWords": [
+            "staying on the line"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "My hotel booking vanished right before I boarded my flight!",
+          "persian": "رزرو هتلم درست قبل از سوار شدن به هواپیما ناپدید شد!",
+          "ipa": "/ˈvænɪʃt/",
+          "tip": "«vanish» یعنی ناگهان غیب شدن.",
+          "keyWords": [
+            "vanished"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "That would stress anyone out! Let me take full ownership of fixing this right now.",
+          "persian": "آن به هر کسی استرس می‌دهد! بذارید همین الان مسئولیت کامل حلش را بر عهده بگیرم.",
+          "ipa": "/ˈoʊnərʃɪp/",
+          "tip": "جمله‌ای فوق‌العاده آرام‌بخش و مطمئن.",
+          "keyWords": [
+            "full ownership"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Good news—I found your confirmation under the airline bundle reference.",
+          "persian": "خبر خوب؛ تأییدیه‌تان را زیر شماره پیگیری پکیج ایرلاین پیدا کردم.",
+          "ipa": "/ˌkɑːnfərˈmeɪʃən/",
+          "tip": "دادن خبر فوری حس امنیت را برمی‌گرداند.",
+          "keyWords": [
+            "confirmation"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Oh thank goodness! So my room is definitely held for tonight?",
+          "persian": "اوه خداروشکر! پس اتاقم برای امشب قطعی نگه داشته شده؟",
+          "ipa": "/ˈdɛfənətli hɛld/",
+          "tip": "نیاز مشتری به تأیید قطعی.",
+          "keyWords": [
+            "held for tonight"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Yes, I just called the hotel directly, and I'm emailing your updated voucher now.",
+          "persian": "بله، همین الان مستقیم به هتل زنگ زدم و واچر جدیدتان را ایمیل می‌کنم.",
+          "ipa": "/ˈvaʊtʃər/",
+          "tip": "اقدام فراتر از انتظار اعتماد را برمی‌گرداند.",
+          "keyWords": [
+            "voucher"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "You turned a terrible afternoon around—thank you truly!",
+          "persian": "یک بعدازظهر افتضاح را کاملاً عوض کردی؛ واقعاً ممنون!",
+          "ipa": "/tɜːrnd əˈraʊnd/",
+          "tip": "رضایت نهایی پس از همدلی و اقدام سریع.",
+          "keyWords": [
+            "turned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_customer_service_service_idioms",
+      "title": "Customer service idioms",
+      "titlePersian": "اصطلاحات کاربردی خدمات مشتریان",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Customer Service",
+      "descriptionPersian": "اصطلاحات حرفه‌ای برای نشان دادن همدلی، پیگیری و رضایت مشتری.",
+      "culturalTipPersian": "زبان مثبت در خدمات مشتریان همیشه روی چیزی تمرکز می‌کند که **می‌توانید انجام بدهید**.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "english": "We always aim to go above and beyond for our members.",
+          "persian": "ما همیشه تلاش می‌کنیم برای اعضا فراتر از انتظار عمل کنیم.",
+          "ipa": "/əˈbʌv ənd bɪˈjɒnd/",
+          "tip": "اصطلاح محبوب برای کیفیت خدمات ممتاز.",
+          "keyWords": [
+            "above and beyond"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I'll get to the bottom of this issue today.",
+          "persian": "امروز تا ریشه اصلی این مشکل را پیدا می‌کنم.",
+          "ipa": "/ˈbɒtəm əv ðɪs/",
+          "tip": "«get to the bottom of» یعنی کشف علت واقعی.",
+          "keyWords": [
+            "bottom of this"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Please bear with me for just one moment while the page loads.",
+          "persian": "لطفاً یک لحظه با من شکیبایی کنید تا صفحه بارگذاری شود.",
+          "ipa": "/bɛə wɪð miː/",
+          "tip": "«bear with me» روش بسیار شیکی برای صبر کردن است.",
+          "keyWords": [
+            "bear with me"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "We want to make this right for you immediately.",
+          "persian": "می‌خواهیم این اشتباه را فوراً برایتان جبران کنیم.",
+          "ipa": "/meɪk ðɪs raɪt/",
+          "tip": "«make it right» یعنی اصلاح و جبران کامل.",
+          "keyWords": [
+            "make this right"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "We're glad to meet you in the middle on the return fee.",
+          "persian": "خوشحالیم درباره هزینه برگشت در نیمه راه توافق کنیم.",
+          "ipa": "/ɪn ðə ˈmɪdəl/",
+          "tip": "نشان‌دهنده انعطاف‌پذیری عادلانه.",
+          "keyWords": [
+            "in the middle"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Our team is on the ball and tracking it closely.",
+          "persian": "تیم ما کاملاً هوشیار است و از نزدیک پیگیری می‌کند.",
+          "ipa": "/ɒn ðə bɔːl/",
+          "tip": "«on the ball» یعنی دقیق، سریع و مسلط.",
+          "keyWords": [
+            "on the ball"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Don't hesitate to drop us a line anytime.",
+          "persian": "هر زمانی خواستید درنگ نکنید و یک پیام بگذارید.",
+          "ipa": "/drɒp ʌs ə laɪn/",
+          "tip": "«drop a line» یعنی پیام یا ایمیل کوتاه فرستادن.",
+          "keyWords": [
+            "drop us a line"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Happy customers are truly the lifeblood of our business.",
+          "persian": "مشتریان راضی واقعاً خون جاری در رگ‌های کسب‌وکار ما هستند.",
+          "ipa": "/ˈlaɪfblʌd/",
+          "tip": "«lifeblood» یعنی عامل حیاتی بقا و رشد.",
+          "keyWords": [
+            "lifeblood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_customer_service_polite_complaints",
+      "title": "Phrasing polite complaints",
+      "titlePersian": "بیان مؤدبانه نارضایتی بدون تنش",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Customer Service",
+      "descriptionPersian": "الگوهای آماده و محترمانه برای اشاره به خطا در صورت‌حساب، خدمات یا زمان تحویل.",
+      "culturalTipPersian": "استفاده از «I'm afraid» و «It seems» لحن شکایت را کاملاً حرفه‌ای و مؤثر نگه می‌دارد.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "I'm afraid there seems to be a mistake on my bill.",
+          "persian": "متأسفانه به نظر می‌رسد اشتباهی در صورت‌حسابم وجود دارد.",
+          "ipa": "/mɪˈsteɪk/",
+          "tip": "بسیار مودبانه‌تر از «You overcharged me!».",
+          "keyWords": [
+            "mistake on my bill"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "This isn't quite what I was expecting based on the photos.",
+          "persian": "این دقیقاً چیزی نیست که با توجه به عکس‌ها انتظار داشتم.",
+          "ipa": "/ɪkˈspɛktɪŋ/",
+          "tip": "بیان آرام تفاوت کیفیت.",
+          "keyWords": [
+            "expecting"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "I hate to bring this up, but the room hasn't been cleaned yet.",
+          "persian": "دوست نداشتم مطرحش کنم، ولی اتاق هنوز تمیز نشده.",
+          "ipa": "/brɪŋ ðɪs ʌp/",
+          "tip": "شروع بسیار نرم در هتل یا رستوران.",
+          "keyWords": [
+            "bring this up"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Unfortunately, the delivery arrived two days later than promised.",
+          "persian": "متأسفانه بسته دو روز دیرتر از زمان وعده‌داده‌شده رسید.",
+          "ipa": "/ˌʌnˈfɔːrtʃənətli/",
+          "tip": "ذکر تاریخ واقعی بدون عصبانیت.",
+          "keyWords": [
+            "later than promised"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "I'd really appreciate it if you could look into this.",
+          "persian": "خیلی قدردان می‌شوم اگر این موضوع را بررسی کنید.",
+          "ipa": "/lʊk ˈɪntuː/",
+          "tip": "«look into» یعنی بررسی دقیق.",
+          "keyWords": [
+            "look into"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Could we find a fair way to resolve this today?",
+          "persian": "می‌توانیم راه منصفانه‌ای برای حل این موضوع امروز پیدا کنیم؟",
+          "ipa": "/rɪˈzɑːlv/",
+          "tip": "تمرکز بر راه‌حل به جای دعوا.",
+          "keyWords": [
+            "resolve"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "To be completely honest, I was disappointed by the delay.",
+          "persian": "اگر کاملاً صادق باشم، از این تأخیر ناامید شدم.",
+          "ipa": "/ˌdɪsəˈpɔɪntəd/",
+          "tip": "بیان محترمانه احساس.",
+          "keyWords": [
+            "disappointed"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Thank you for listening—that really makes a difference.",
+          "persian": "ممنون که گوش دادید؛ این واقعاً فرق بزرگی می‌سازد.",
+          "ipa": "/ˈdɪfərəns/",
+          "tip": "تشکر در پایان پیگیری.",
+          "keyWords": [
+            "makes a difference"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_customer_service_a_support_call",
+      "title": "A helpful support call",
+      "titlePersian": "یک تماس پشتیبانی موفق و سریع",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Customer Service",
+      "descriptionPersian": "مدیریت گام‌به‌گام یک تماس پشتیبانی ساده از احوال‌پرسی تا تأیید حل کامل مشکل.",
+      "culturalTipPersian": "همیشه در پایان تماس پشتیبانی شماره پیگیری یا ایمیل تأیید بگیرید.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "english": "Hello, thanks for calling BrightBox! My name is Sara—how can I help?",
+          "persian": "سلام، ممنون از تماس با برایت‌باکس! اسم من سارا است؛ چطور کمک کنم؟",
+          "ipa": "/haʊ kæn aɪ hɛlp/",
+          "tip": "شروع کوتاه، گرم و شفاف.",
+          "keyWords": [
+            "help"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Hi Sara, I can't log into my account since I changed my email.",
+          "persian": "سلام سارا، از وقتی ایمیلم را عوض کردم نمی‌توانم وارد حسابم شوم.",
+          "ipa": "/lɔːɡ ˈɪntuː/",
+          "tip": "توضیح دقیق زمان شروع مشکل.",
+          "keyWords": [
+            "log into"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I'd be happy to sort that out! What's your full name and old email?",
+          "persian": "با کمال میل درستش می‌کنم! نام کامل و ایمیل قبلی‌تان چیست؟",
+          "ipa": "/sɔːrt ðæt aʊt/",
+          "tip": "«sort out» یعنی حل کردن.",
+          "keyWords": [
+            "sort that out"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "It's Amir Hosseini, and the old email was amir@mail.com.",
+          "persian": "امیر حسینی هستم و ایمیل قبلی amir@mail.com بود.",
+          "ipa": "/ɪts/",
+          "tip": "هجی آرام ایمیل جلوی خطا را می‌گیرد.",
+          "keyWords": [
+            "old email"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Thanks—I see your new email wasn't verified yet.",
+          "persian": "ممنون؛ می‌بینم ایمیل جدیدتان هنوز تأیید نشده بود.",
+          "ipa": "/ˈvɛrəˌfaɪd/",
+          "tip": "تشخیص سریع علت مشکل.",
+          "keyWords": [
+            "verified"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Oh, that explains it! Could you resend the verification link?",
+          "persian": "اوه، همینه که هست! می‌توانید لینک تأیید را دوباره بفرستید؟",
+          "ipa": "/ˌriːˈsɛnd/",
+          "tip": "درخواست شفاف.",
+          "keyWords": [
+            "resend",
+            "verification link"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Sent! Please check your inbox and tap confirm while we're on the line.",
+          "persian": "فرستادم! لطفاً تا پشت خطیم ایمیلتان را چک کنید و تأیید را بزنید.",
+          "ipa": "/tæp kənˈfɜːrm/",
+          "tip": "همراهی تا پایان واقعی مشکل بهترین خدمات است.",
+          "keyWords": [
+            "inbox",
+            "confirm"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "All set—I'm logged right back in! Thank you so much!",
+          "persian": "همه‌چیز حل شد؛ دوباره وارد شدم! خیلی ممنون!",
+          "ipa": "/ɔːl sɛt/",
+          "tip": "«All set» یعنی همه‌چیز آماده و درست شده.",
+          "keyWords": [
+            "All set"
+          ]
+        }
+      ]
+    }
+  ]
+}

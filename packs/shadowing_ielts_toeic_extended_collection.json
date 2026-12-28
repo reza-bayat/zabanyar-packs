@@ -1,0 +1,4091 @@
+{
+  "packId": "shadowing_ielts_toeic_extended_collection",
+  "titleEnglish": "Shadowing Pack: IELTS & TOEIC Extended",
+  "titlePersian": "سایه‌خوانی تکمیلی آزمون‌های IELTS و TOEIC (۴۰ درس)",
+  "deckName": "سایه‌خوانی تکمیلی IELTS و TOEIC",
+  "deckDescription": "۴۰ درس تخصصی شامل IELTS Speaking Part 1، IELTS Listening Part 2، TOEIC Listening Short Talks و TOEIC Speaking با ترجمه فارسی، آوانگاری IPA و کلمات کلیدی.",
+  "version": 1,
+  "cards": [],
+  "stories": [],
+  "shadowingLessons": [
+    {
+      "id": "repo_ielts_speaking_part_1_p1_work_or_study",
+      "title": "IELTS Part 1: Work or study",
+      "titlePersian": "آیلتس بخش ۱: کار یا تحصیل",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "تمرین پاسخ‌های روان و طبیعی بخش اول اسپیکینگ آیلتس درباره شغل یا رشته تحصیلی.",
+      "culturalTipPersian": "در بخش اول آیلتس پاسخ را نه خیلی کوتاه بدهید و نه خیلی طولانی؛ ۲ تا ۳ جمله دقیق با دلیل یا مثال کافی است.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Let's talk about what you do. Do you work or are you a student?",
+          "persian": "بیایید درباره کارتان صحبت کنیم. شاغل هستید یا دانشجو؟",
+          "ipa": "/wɜːk ɔːr ɑː juː/",
+          "tip": "سؤال استاندارد شروع بخش اول آزمون آیلتس.",
+          "keyWords": [
+            "work",
+            "student"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I work full-time as a product designer at a small software studio.",
+          "persian": "به‌صورت تمام‌وقت به‌عنوان طراح محصول در یک استودیوی کوچک نرم‌افزار کار می‌کنم.",
+          "ipa": "/ˈprɒdʌkt dɪˈzaɪnə/",
+          "tip": "نام بردن از شغل همراه با محیط کار شروع حرفه‌ای می‌سازد.",
+          "keyWords": [
+            "full-time",
+            "product designer"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What do you enjoy most about your job?",
+          "persian": "بیشتر از همه از چه بخشی از کارتان لذت می‌برید؟",
+          "ipa": "/ɪnˈdʒɔɪ məʊst/",
+          "tip": "به جای «good» با دلیل شخصی پاسخ دهید.",
+          "keyWords": [
+            "enjoy most",
+            "job"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I love solving tricky user problems and sketching simple interfaces with teammates.",
+          "persian": "عاشق حل کردن چالش‌های پیچیده کاربران و طراحی رابط‌های ساده همراه هم‌تیمی‌ها هستم.",
+          "ipa": "/ˈɪntəfeɪsɪz/",
+          "tip": "کلمات «tricky» و «sketching» واژگان طبیعی سطح B2 هستند.",
+          "keyWords": [
+            "tricky",
+            "interfaces"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Is there anything you find challenging about it?",
+          "persian": "آیا چیزی در آن هست که برایتان چالش‌برانگیز باشد؟",
+          "ipa": "/ˈtʃælɪndʒɪŋ/",
+          "tip": "صادقانه اما مثبت جواب بدهید.",
+          "keyWords": [
+            "challenging",
+            "anything"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Tight deadlines can get stressful, especially when several projects overlap.",
+          "persian": "ضرب‌الاجل‌های فشرده گاهی پراسترس می‌شوند، مخصوصاً وقتی چند پروژه همزمان می‌شوند.",
+          "ipa": "/ˌəʊvəˈlæp/",
+          "tip": "فعل «overlap» یعنی هم‌پوشانی زمانی داشتن.",
+          "keyWords": [
+            "tight deadlines",
+            "overlap"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Would you like to stay in this field in the future?",
+          "persian": "آیا دوست دارید در آینده در همین حوزه بمانید؟",
+          "ipa": "/ɪn ðɪs fiːld/",
+          "tip": "از ترکیب «field» برای حوزه کاری استفاده کنید.",
+          "keyWords": [
+            "this field",
+            "future"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Definitely—I'd love to move into mentoring younger designers within a few years.",
+          "persian": "قطعاً؛ دوست دارم ظرف چند سال آینده به سمت راهنمایی طراحان جوان‌تر بروم.",
+          "ipa": "/ˈmɛntɔːrɪŋ/",
+          "tip": "«mentoring» یعنی آموزش و هدایت نیروهای کم‌تجربه‌تر.",
+          "keyWords": [
+            "Definitely",
+            "mentoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_hometown",
+      "title": "IELTS Part 1: Hometown",
+      "titlePersian": "آیلتس بخش ۱: زادگاه و شهر من",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "پاسخ‌های سنجیده و توصیفی درباره شهر محل زندگی، امکانات و تغییرات آن در سال‌های اخیر.",
+      "culturalTipPersian": "از ترکیب‌هایی مثل «known for»، «hustle and bustle» و «changed dramatically» برای نمره واژگان بالاتر استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Where is your hometown, and what is it like?",
+          "persian": "زادگاهتان کجاست و چطور جایی است؟",
+          "ipa": "/ˈhəʊmtaʊn/",
+          "tip": "شروع استاندارد سؤال‌های مربوط به محل زندگی.",
+          "keyWords": [
+            "hometown",
+            "what is it like"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I'm from Shiraz, a historic city in southern Iran known for gardens and poetry.",
+          "persian": "اهل شیراز هستم، شهری تاریخی در جنوب ایران که به باغ‌ها و شعرش معروف است.",
+          "ipa": "/hɪˈstɒrɪk/",
+          "tip": "«known for» برای معرفی ویژگی برجسته شهر عالی است.",
+          "keyWords": [
+            "historic city",
+            "known for"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What do visitors usually like doing there?",
+          "persian": "مسافران معمولاً دوست دارند در آنجا چه کار کنند؟",
+          "ipa": "/ˈvɪzɪtəz/",
+          "tip": "به جای «tourists» از «visitors» هم استفاده کنید.",
+          "keyWords": [
+            "visitors",
+            "usually"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Most love strolling through traditional bazaars and having tea in shaded courtyards.",
+          "persian": "بیشترشان عاشق قدم زدن در بازارهای سنتی و نوشیدن چای در حیاط‌های سایه‌دار هستند.",
+          "ipa": "/ˈstrəʊlɪŋ/",
+          "tip": "«strolling» یعنی قدم زدن آرام و لذت‌بخش.",
+          "keyWords": [
+            "strolling",
+            "courtyards"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Has your hometown changed much since you were a child?",
+          "persian": "آیا شهرتان از کودکی شما تا امروز خیلی تغییر کرده؟",
+          "ipa": "/tʃeɪndʒd mʌtʃ/",
+          "tip": "پرسش حال کامل (Present Perfect) برای مقایسه گذشته و اکنون.",
+          "keyWords": [
+            "changed much",
+            "child"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Quite a bit—modern cafés and wider metro lines have popped up across the city.",
+          "persian": "کمی زیاد؛ کافه‌های مدرن و خطوط متروی گسترده‌تر در سراسر شهر سبز شده‌اند.",
+          "ipa": "/pɒpt ʌp/",
+          "tip": "«pop up» یعنی سریع و تازه ظاهر شدن.",
+          "keyWords": [
+            "Quite a bit",
+            "popped up"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Would you say it's a good place for young people?",
+          "persian": "آیا آن را جای خوبی برای جوانان می‌دانید؟",
+          "ipa": "/jʌŋ ˈpiːpəl/",
+          "tip": "پاسخ متعادل نقطه قوت و ضعف هر دو را می‌آورد.",
+          "keyWords": [
+            "good place",
+            "young people"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Overall, yes—the atmosphere is warm, though job options could be broader.",
+          "persian": "در کل بله؛ فضایش گرم است، هرچند فرصت‌های شغلی می‌تواند گسترده‌تر باشد.",
+          "ipa": "/ˈɔːvərɔːl/",
+          "tip": "«Overall» و «though» پیونددهنده‌های بسیار طبیعی هستند.",
+          "keyWords": [
+            "Overall",
+            "broader"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_home_accommodation",
+      "title": "IELTS Part 1: Home & accommodation",
+      "titlePersian": "آیلتس بخش ۱: خانه و محل سکونت",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "توصیف طبیعی آپارتمان یا خانه، اتاق مورد علاقه و حس آرامش محیط زندگی.",
+      "culturalTipPersian": "در انگلیسی «accommodation» اسم غیرقابل شمارش است و هیچ‌گاه جمع بسته نمی‌شود.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Do you live in a house or a flat at the moment?",
+          "persian": "در حال حاضر در خانه ویلایی زندگی می‌کنید یا آپارتمان؟",
+          "ipa": "/ə flæt/",
+          "tip": "در بریتانیا «flat» و در آمریکا «apartment» به کار می‌رود.",
+          "keyWords": [
+            "house",
+            "flat"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I live in a sunlit two-bedroom flat on the fourth floor of a quiet building.",
+          "persian": "در یک آپارتمان دوخوابه آفتاب‌گیر در طبقه چهارم یک ساختمان آرام زندگی می‌کنم.",
+          "ipa": "/ˈsʌnlɪt/",
+          "tip": "صفت ترکیبی «sunlit» بسیار تصویری و دقیق است.",
+          "keyWords": [
+            "sunlit",
+            "fourth floor"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Which room do you spend the most time in?",
+          "persian": "بیشتر وقتتان را در کدام اتاق می‌گذرانید؟",
+          "ipa": "/spɛnd ðə məʊst/",
+          "tip": "تکیه روی «most» و «time».",
+          "keyWords": [
+            "room",
+            "most time"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Probably the living room, because it has big windows and a cozy reading corner.",
+          "persian": "احتمالاً اتاق نشیمن، چون پنجره‌های بزرگ و یک گوشه دنج مطالعه دارد.",
+          "ipa": "/ˈkəʊzi/",
+          "tip": "«cozy» (بریتانیایی: cosy) یعنی گرم و دنج.",
+          "keyWords": [
+            "living room",
+            "cozy"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What do you like about your neighborhood?",
+          "persian": "چه چیزی درباره محله‌تان را دوست دارید؟",
+          "ipa": "/ˈneɪbəhʊd/",
+          "tip": "جمع‌بندی کوتاه امکانات اطراف.",
+          "keyWords": [
+            "like about",
+            "neighborhood"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Everything is within walking distance—the bakery, pharmacy, and a leafy park.",
+          "persian": "همه‌چیز در فاصله پیاده‌روی است؛ نانوایی، داروخانه و یک پارک پر از درخت.",
+          "ipa": "/ˈliːfi/",
+          "tip": "«within walking distance» عبارت کلیدی بخش مسکن آیلتس.",
+          "keyWords": [
+            "walking distance",
+            "leafy park"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Is there anything you'd change about your home if you could?",
+          "persian": "اگر می‌توانستید چیزی را در خانه‌تان تغییر می‌دادید؟",
+          "ipa": "/ɪf juː kʊd/",
+          "tip": "ساختار شرطی نوع دوم برای پاسخ‌های خیالی.",
+          "keyWords": [
+            "change about",
+            "if you could"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I'd definitely add a wider balcony so I could grow herbs and drink morning coffee outside.",
+          "persian": "قطعاً یک بالکن بزرگ‌تر اضافه می‌کردم تا سبزی بکارم و قهوه صبح را بیرون بنوشم.",
+          "ipa": "/ˈbælkəni/",
+          "tip": "شروع با «I'd definitely...» بسیار روان است.",
+          "keyWords": [
+            "wider balcony",
+            "grow herbs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_hobbies_free_time",
+      "title": "IELTS Part 1: Hobbies & free time",
+      "titlePersian": "آیلتس بخش ۱: سرگرمی‌ها و اوقات فراغت",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "صحبت باانرژی درباره کارهایی که برای استراحت و تخلیه ذهن در زمان آزاد انجام می‌دهید.",
+      "culturalTipPersian": "به‌جای گفتن مداوم «I like»، از فعل‌های «unwind»، «be keen on» و «get into» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "What do you like to do in your free time?",
+          "persian": "در اوقات فراغتتان دوست دارید چه کار کنید؟",
+          "ipa": "/friː taɪm/",
+          "tip": "سؤال کلاسیک و پرتکرار آیلتس.",
+          "keyWords": [
+            "free time",
+            "like to do"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "To unwind after work, I usually sketch landscapes or listen to history podcasts.",
+          "persian": "برای رفع خستگی بعد از کار معمولاً منظره‌ها را طراحی می‌کنم یا پادکست تاریخ گوش می‌دهم.",
+          "ipa": "/ʌnˈwaɪnd/",
+          "tip": "«unwind» یعنی آرام شدن و رها کردن فشار روزانه.",
+          "keyWords": [
+            "unwind",
+            "podcasts"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Have you always had those hobbies?",
+          "persian": "آیا همیشه همین سرگرمی‌ها را داشته‌اید؟",
+          "ipa": "/ˈhɒbiz/",
+          "tip": "به زمان حال کامل در سؤال و پاسخ دقت کنید.",
+          "keyWords": [
+            "always had",
+            "hobbies"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I've drawn since school, though I only got into podcasts about two years ago.",
+          "persian": "از زمان مدرسه نقاشی می‌کشیدم، اما فقط دو سال پیش سراغ پادکست رفتم.",
+          "ipa": "/ɡɒt ˈɪntuː/",
+          "tip": "«get into» یعنی کم‌کم علاقه‌مند شدن به چیزی.",
+          "keyWords": [
+            "drawn",
+            "got into"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you prefer spending free time alone or with others?",
+          "persian": "ترجیح می‌دهید وقت آزادتان را تنها بگذرانید یا با دیگران؟",
+          "ipa": "/prɪˈfɜːr/",
+          "tip": "پاسخ ترکیبی («a mix of both») بسیار طبیعی است.",
+          "keyWords": [
+            "prefer",
+            "alone"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "A mix of both—quiet solo evenings recharge me, while weekends are for friends.",
+          "persian": "ترکیبی از هر دو؛ شب‌های آرام و تنها انرژی‌ام را برمی‌گرداند و آخر هفته‌ها مال دوستان است.",
+          "ipa": "/ˌriːˈtʃɑːrdʒ/",
+          "tip": "«recharge» استعاره عالی برای تجدید انرژی.",
+          "keyWords": [
+            "mix of both",
+            "recharge"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Is there a new hobby you'd like to try soon?",
+          "persian": "سرگرمی جدیدی هست که بخواهید به‌زودی امتحان کنید؟",
+          "ipa": "/traɪ suːn/",
+          "tip": "یک هدف واقعی و کوچک بیان کنید.",
+          "keyWords": [
+            "new hobby",
+            "try soon"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Yes, I'd love to try pottery because working with clay looks super calming.",
+          "persian": "بله، خیلی دوست دارم سفالگری را امتحان کنم چون کار با گل خیلی آرامش‌بخش به نظر می‌رسد.",
+          "ipa": "/ˈpɑːtəri/",
+          "tip": "«pottery» یعنی هنر سفالگری.",
+          "keyWords": [
+            "pottery",
+            "calming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_daily_routine",
+      "title": "IELTS Part 1: Daily routine",
+      "titlePersian": "آیلتس بخش ۱: برنامه و روال روزانه",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "بیان مرتب و ساده برنامه صبح، کار و شب با قیدهای زمان طبیعی.",
+      "culturalTipPersian": "از ترتیب‌دهنده‌های نرم مثل «First thing in the morning»، «Mid-afternoon» و «By ten» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "What does a typical weekday look like for you?",
+          "persian": "یک روز معمولی کاری برای شما چطور می‌گذرد؟",
+          "ipa": "/ˈtɪpɪkəl ˈwiːkdeɪ/",
+          "tip": "«typical weekday» یعنی روز غیرتعطیل معمولی.",
+          "keyWords": [
+            "typical weekday",
+            "look like"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I'm an early riser, so I'm usually up by six thirty with a glass of water.",
+          "persian": "سحرخیز هستم، بنابراین معمولاً ساعت شش و نیم با یک لیوان آب بیدار می‌شوم.",
+          "ipa": "/ˈɜːrli ˈraɪzər/",
+          "tip": "«early riser» عبارت خیلی خوبی به‌جای «I wake up early» است.",
+          "keyWords": [
+            "early riser",
+            "glass of water"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What's the first thing you do before leaving home?",
+          "persian": "اولین کاری که قبل از خروج از خانه انجام می‌دهید چیست؟",
+          "ipa": "/ˈliːvɪŋ hoʊm/",
+          "tip": "جزئیات روزمره پاسخ را واقعی می‌کند.",
+          "keyWords": [
+            "first thing",
+            "leaving home"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I brew coffee, scan my to-do list, and stretch for about ten minutes.",
+          "persian": "قهوه دم می‌کنم، فهرست کارهایم را مرور می‌کنم و حدود ده دقیقه کشش انجام می‌دهم.",
+          "ipa": "/bruː ˈkɒfi/",
+          "tip": "«brew coffee» بسیار طبیعی‌تر از «make coffee» است.",
+          "keyWords": [
+            "brew coffee",
+            "to-do list"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Are you more productive in the morning or at night?",
+          "persian": "صبح‌ها بهره‌ورتر هستید یا شب‌ها؟",
+          "ipa": "/prəˈdʌktɪv/",
+          "tip": "«productive» یعنی پرثمر و پربازده.",
+          "keyWords": [
+            "productive",
+            "morning"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Definitely in the morning—my focus fades fast after four in the afternoon.",
+          "persian": "قطعاً صبح‌ها؛ تمرکزم بعد از ساعت چهار عصر سریع کم می‌شود.",
+          "ipa": "/feɪdz fæst/",
+          "tip": "«fades» یعنی کم‌کم محو و ضعیف شدن.",
+          "keyWords": [
+            "focus fades",
+            "afternoon"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Would you like to change anything about your routine?",
+          "persian": "آیا دوست دارید چیزی را در برنامه روزانه‌تان عوض کنید؟",
+          "ipa": "/ruːˈtiːn/",
+          "tip": "یک تغییر منطقی و ساده بگویید.",
+          "keyWords": [
+            "change anything",
+            "routine"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I'd love to put my phone away an hour earlier so I sleep more deeply.",
+          "persian": "دوست دارم یک ساعت زودتر گوشی‌ام را کنار بگذارم تا عمیق‌تر بخوابم.",
+          "ipa": "/ˈdiːpli/",
+          "tip": "پایان دقیق و ملموس.",
+          "keyWords": [
+            "phone away",
+            "more deeply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_food_and_cooking",
+      "title": "IELTS Part 1: Food & cooking",
+      "titlePersian": "آیلتس بخش ۱: غذا و آشپزی",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "توصیف طعم‌ها، مهارت آشپزی و وعده‌های غذایی محبوب بدون تکرار کلمه «delicious».",
+      "culturalTipPersian": "به‌جای «delicious» از «flavorful»، «homemade»، «comfort food» و «savory» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Do you enjoy cooking at home?",
+          "persian": "آیا از آشپزی در خانه لذت می‌برید؟",
+          "ipa": "/ˈkʊkɪŋ/",
+          "tip": "سؤال ساده با فرصت خوب برای مثال شخصی.",
+          "keyWords": [
+            "enjoy cooking",
+            "home"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I do, especially on weekends when I'm not rushing after work.",
+          "persian": "بله، مخصوصاً آخر هفته‌ها وقتی بعد از کار عجله ندارم.",
+          "ipa": "/ˈrʌʃɪŋ/",
+          "tip": "«I do» پاسخ تأکیدی طبیعی است.",
+          "keyWords": [
+            "weekends",
+            "rushing"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What kind of food do you like to make?",
+          "persian": "دوست دارید چه نوع غذایی درست کنید؟",
+          "ipa": "/kaɪnd əv fuːd/",
+          "tip": "اسم یک غذای مشخص با دو ماده اصلی بگویید.",
+          "keyWords": [
+            "kind of food",
+            "make"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Mostly quick stir-fries and hearty soups with plenty of garlic and herbs.",
+          "persian": "بیشتر غذاهای سریع تفت‌دادنی و سوپ‌های مقوی با سیر و سبزی فراوان.",
+          "ipa": "/ˈhɑːti suːps/",
+          "tip": "«hearty» یعنی سیرکننده و مقوی.",
+          "keyWords": [
+            "stir-fries",
+            "hearty soups"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What's your favorite comfort food from childhood?",
+          "persian": "غذای آرامش‌بخش محبوبتان از دوران کودکی چیست؟",
+          "ipa": "/ˈkʌmfət fuːd/",
+          "tip": "«comfort food» غذایی است که حس خوبی و آرامش می‌آورد.",
+          "keyWords": [
+            "comfort food",
+            "childhood"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Nothing beats my mum's slow-cooked stew with warm flatbread on a rainy day.",
+          "persian": "هیچ‌چیز در یک روز بارانی به پای خورش آرام‌پز مادرم با نان گرم نمی‌رسد.",
+          "ipa": "/sləʊ kʊkt/",
+          "tip": "«Nothing beats...» عبارت بسیار طبیعی برای برتری.",
+          "keyWords": [
+            "Nothing beats",
+            "slow-cooked"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you ever eat out with friends?",
+          "persian": "آیا با دوستانتان بیرون غذا می‌خورید؟",
+          "ipa": "/iːt aʊt/",
+          "tip": "«eat out» یعنی در رستوران یا کافه غذا خوردن.",
+          "keyWords": [
+            "eat out",
+            "friends"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Once or twice a month—it's a lovely excuse to try new flavors together.",
+          "persian": "ماهی یک یا دو بار؛ بهانه خوبی است تا طعم‌های جدید را با هم امتحان کنیم.",
+          "ipa": "/ˈfleɪvəz/",
+          "tip": "در املای آمریکایی «flavors» و بریتانیایی «flavours».",
+          "keyWords": [
+            "excuse",
+            "new flavors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_technology",
+      "title": "IELTS Part 1: Technology",
+      "titlePersian": "آیلتس بخش ۱: فناوری و ابزارهای روزمره",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "پاسخ‌های متعادل درباره استفاده از گوشی، اپلیکیشن‌های کاربردی و فاصله گرفتن از صفحه‌نمایش.",
+      "culturalTipPersian": "ترکیب‌هایی مثل «rely on»، «screen time» و «a lifesaver» در موضوع فناوری بسیار طبیعی‌اند.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Which piece of technology do you use the most every day?",
+          "persian": "هر روز بیشتر از کدام ابزار فناوری استفاده می‌کنید؟",
+          "ipa": "/piːs əv tɛkˈnɒlədʒi/",
+          "tip": "کلمه «technology» غیرقابل شمارش است؛ برای یک وسیله «a piece of technology» بگویید.",
+          "keyWords": [
+            "piece of technology",
+            "every day"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Easily my smartphone—it doubles as my calendar, camera, and language notebook.",
+          "persian": "به‌راحتی گوشی هوشمندم؛ همزمان تقویم، دوربین و دفتر زبانم است.",
+          "ipa": "/ˈdʌbəlz æz/",
+          "tip": "«doubles as» یعنی همزمان کاربرد دیگری هم داشتن.",
+          "keyWords": [
+            "smartphone",
+            "doubles as"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Is there an app you couldn't live without?",
+          "persian": "اپلیکیشنی هست که نتوانید بدون آن زندگی کنید؟",
+          "ipa": "/lɪv wɪˈðaʊt/",
+          "tip": "اصطلاح رایج روزمره برای ابزار بسیار ضروری.",
+          "keyWords": [
+            "app",
+            "live without"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "My maps app is a total lifesaver whenever I explore an unfamiliar neighborhood.",
+          "persian": "اپ نقشه‌ام هر وقت در محله‌ای ناآشنا می‌گردم واقعاً ناجی است.",
+          "ipa": "/ˈlaɪfseɪvər/",
+          "tip": "«lifesaver» یعنی چیزی که در لحظه حساس نجات‌بخش است.",
+          "keyWords": [
+            "lifesaver",
+            "unfamiliar"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you think you spend too much time on screens?",
+          "persian": "فکر می‌کنید بیش از حد پای صفحه‌نمایش وقت می‌گذارید؟",
+          "ipa": "/skriːnz/",
+          "tip": "پاسخ متعادل و واقعی بدهید.",
+          "keyWords": [
+            "too much time",
+            "screens"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Sometimes, yes—I've started setting app timers so I don't scroll late at night.",
+          "persian": "گاهی بله؛ جدیداً محدودیت زمانی برای اپ‌ها می‌گذارم تا شب‌ها بی‌هدف اسکرول نکنم.",
+          "ipa": "/ˈtaɪmərz/",
+          "tip": "«scroll» واژه دقیق مرور صفحه‌های اجتماعی است.",
+          "keyWords": [
+            "app timers",
+            "scroll"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do older people in your family enjoy using new devices?",
+          "persian": "آیا افراد مسن‌تر خانواده‌تان از استفاده از دستگاه‌های جدید لذت می‌برند؟",
+          "ipa": "/dɪˈvaɪsɪz/",
+          "tip": "مثال کوتاه خانوادگی خیلی خوب جواب می‌دهد.",
+          "keyWords": [
+            "older people",
+            "devices"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Once things are explained simply, my grandma loves video calling us every Sunday.",
+          "persian": "وقتی ساده توضیح داده شود، مادربزرگم عاشق تماس تصویری با ما در هر یکشنبه است.",
+          "ipa": "/ˈvɪdioʊ ˈkɔːlɪŋ/",
+          "tip": "پایان گرم و انسانی.",
+          "keyWords": [
+            "explained simply",
+            "video calling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_weather_seasons",
+      "title": "IELTS Part 1: Weather & seasons",
+      "titlePersian": "آیلتس بخش ۱: آب‌وهوا و فصل‌ها",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "صحبت زنده درباره فصل محبوب، هوای بارانی و تأثیر آب‌وهوا بر حال‌وهوا و برنامه روزانه.",
+      "culturalTipPersian": "با صفت‌هایی مثل «crisp»، «chilly»، «mild» و «muggy» دایره واژگان آب‌وهوا را قوی کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "What's your favorite season of the year?",
+          "persian": "فصل محبوب شما در سال کدام است؟",
+          "ipa": "/ˈsiːzən/",
+          "tip": "همراه فصل دلیل حسی و فعالیتی بیاورید.",
+          "keyWords": [
+            "favorite season",
+            "year"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I absolutely love autumn because the air turns crisp and golden leaves cover the parks.",
+          "persian": "عاشق پاییزم چون هوا تازه و خنک می‌شود و برگ‌های طلایی پارک‌ها را می‌پوشانند.",
+          "ipa": "/krɪsp/",
+          "tip": "«crisp» برای هوای خنک، تازه و دلپذیر عالی است.",
+          "keyWords": [
+            "crisp",
+            "golden leaves"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What's the weather usually like in summer where you live?",
+          "persian": "هوا در تابستان شهر شما معمولاً چطور است؟",
+          "ipa": "/ˈwɛðə/",
+          "tip": "از «usually» برای بیان الگوی فصلی استفاده کنید.",
+          "keyWords": [
+            "usually like",
+            "summer"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "It gets pretty hot and dry by July, so most people go out after sunset.",
+          "persian": "تا جولای حسابی گرم و خشک می‌شود، بنابراین بیشتر مردم بعد از غروب بیرون می‌روند.",
+          "ipa": "/ˈsʌnsɛt/",
+          "tip": "ترکیب «hot and dry» دقیق و ساده.",
+          "keyWords": [
+            "hot and dry",
+            "after sunset"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Does the weather affect your mood?",
+          "persian": "آیا آب‌وهوا روی روحیه شما تأثیر می‌گذارد؟",
+          "ipa": "/əˈfɛkt/",
+          "tip": "دقت کنید: «affect» فعل و «effect» معمولاً اسم است.",
+          "keyWords": [
+            "affect",
+            "mood"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "A little! Bright sunny mornings boost my energy, while grey weeks make me sleepy.",
+          "persian": "کمی! صبح‌های روشن و آفتابی انرژی‌ام را بالا می‌برند، اما هفته‌های خاکستری خواب‌آلودم می‌کنند.",
+          "ipa": "/buːst/",
+          "tip": "«boost» یعنی بالا بردن و تقویت کردن.",
+          "keyWords": [
+            "boost",
+            "sleepy"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What do you enjoy doing on rainy days?",
+          "persian": "در روزهای بارانی از چه کاری لذت می‌برید؟",
+          "ipa": "/ˈreɪni deɪz/",
+          "tip": "تصویرسازی دنج و ملموس.",
+          "keyWords": [
+            "enjoy doing",
+            "rainy days"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Brewing spiced tea, putting on a playlist, and reading next to the window.",
+          "persian": "دم کردن چای ادویه‌ای، گذاشتن یک پلی‌لیست و کتاب خواندن کنار پنجره.",
+          "ipa": "/spaɪst tiː/",
+          "tip": "عبارت کوتاه و خوش‌آهنگ.",
+          "keyWords": [
+            "spiced tea",
+            "next to the window"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_music",
+      "title": "IELTS Part 1: Music",
+      "titlePersian": "آیلتس بخش ۱: موسیقی",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "صحبت صمیمی درباره سبک‌های موسیقی مورد علاقه، کنسرت زنده و گوش دادن حین کار یا مسیر.",
+      "culturalTipPersian": "از «catchy» (گیرا و ماندگار در ذهن) و «live music» در پاسخ‌های بخش موسیقی استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "What kinds of music do you usually listen to?",
+          "persian": "معمولاً چه سبک‌هایی از موسیقی گوش می‌دهید؟",
+          "ipa": "/ˈlɪsən tuː/",
+          "tip": "حرف «t» در «listen» کاملاً بی‌صدا است.",
+          "keyWords": [
+            "kinds of music",
+            "listen to"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Mostly acoustic indie and jazz—anything warm with a catchy melody.",
+          "persian": "بیشتر ایندی آکوستیک و جاز؛ هر چیزی که گرم باشد و ملودی گیرا داشته باشد.",
+          "ipa": "/ˈkætʃi ˈmɛlədi/",
+          "tip": "«catchy melody» یعنی آهنگی که زود در ذهن می‌ماند.",
+          "keyWords": [
+            "acoustic",
+            "catchy melody"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "When do you most often put music on?",
+          "persian": "بیشتر چه وقت‌هایی موسیقی پخش می‌کنید؟",
+          "ipa": "/pʊt ˈmjuːzɪk ɒn/",
+          "tip": "«put music on» بسیار طبیعی و محاوره‌ای است.",
+          "keyWords": [
+            "most often",
+            "put music on"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Usually on my morning commute or while tidying up the kitchen on Sundays.",
+          "persian": "معمولاً در مسیر رفت‌وآمد صبح یا موقع مرتب کردن آشپزخانه در یکشنبه‌ها.",
+          "ipa": "/kəˈmjuːt/",
+          "tip": "«commute» یعنی رفت‌وآمد روزانه به محل کار.",
+          "keyWords": [
+            "commute",
+            "tidying up"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Have you ever learned to play a musical instrument?",
+          "persian": "آیا تا به حال نواختن یک ساز موسیقی را یاد گرفته‌اید؟",
+          "ipa": "/ˈɪnstrəmənt/",
+          "tip": "به «play the guitar» دقت کنید (معمولاً با the).",
+          "keyWords": [
+            "musical instrument",
+            "learned"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I picked up the guitar briefly as a teen, though I'm pretty rusty now.",
+          "persian": "در نوجوانی مدتی کوتاه گیتار زدم، هرچند الان حسابی دستم از تمرین افتاده.",
+          "ipa": "/ˈrʌsti/",
+          "tip": "«rusty» یعنی مهارتی که به‌خاطر تمرین نکردن کم‌رنگ شده.",
+          "keyWords": [
+            "picked up",
+            "rusty"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you prefer listening with headphones or going to concerts?",
+          "persian": "گوش دادن با هدفون را ترجیح می‌دهید یا رفتن به کنسرت؟",
+          "ipa": "/ˈkɑːnsərts/",
+          "tip": "هر دو تجربه را کوتاه مقایسه کنید.",
+          "keyWords": [
+            "headphones",
+            "concerts"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Headphones for focus, but nothing matches the energy of live music with a crowd.",
+          "persian": "هدفون برای تمرکز، ولی هیچ‌چیز به انرژی موسیقی زنده در میان جمعیت نمی‌رسد.",
+          "ipa": "/laɪv ˈmjuːzɪk/",
+          "tip": "توجه: «live» اینجا /laɪv/ خوانده می‌شود نه /lɪv/.",
+          "keyWords": [
+            "live music",
+            "crowd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_sports_exercise",
+      "title": "IELTS Part 1: Sports & exercise",
+      "titlePersian": "آیلتس بخش ۱: ورزش و فعالیت بدنی",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "صحبت ساده و پرانرژی درباره ورزش‌های روزمره، پیاده‌روی و حفظ انگیزه برای تحرک.",
+      "culturalTipPersian": "از «work out»، «keep fit» و «clear my head» به‌جای تکرار ساده «do sport» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Do you do any regular exercise to keep fit?",
+          "persian": "آیا برای حفظ تناسب اندام ورزش منظمی انجام می‌دهید؟",
+          "ipa": "/kiːp fɪt/",
+          "tip": "«keep fit» ترکیب پرکاربرد انگلیسی بریتانیایی.",
+          "keyWords": [
+            "regular exercise",
+            "keep fit"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Yes, I jog three times a week and do light stretching at home.",
+          "persian": "بله، هفته‌ای سه بار نرم می‌دوم و در خانه کشش سبک انجام می‌دهم.",
+          "ipa": "/dʒɒɡ/",
+          "tip": "«jog» یعنی دویدن آهسته برای سلامتی.",
+          "keyWords": [
+            "jog",
+            "stretching"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What sports are most popular in your country?",
+          "persian": "چه ورزش‌هایی در کشورتان محبوب‌ترند؟",
+          "ipa": "/ˈpɒpjʊlə/",
+          "tip": "پاسخ کوتاه با دلیل اجتماعی.",
+          "keyWords": [
+            "sports",
+            "popular"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Football is easily number one, followed closely by volleyball and wrestling.",
+          "persian": "فوتبال به‌راحتی شماره یک است و بعد از آن والیبال و کشتی نزدیک هم هستند.",
+          "ipa": "/ˈrɛslɪŋ/",
+          "tip": "در «wrestling» حرف «w» و «t» بی‌صدا هستند.",
+          "keyWords": [
+            "Football",
+            "wrestling"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Did you enjoy PE lessons when you were at school?",
+          "persian": "وقتی مدرسه می‌رفتید از زنگ ورزش لذت می‌بردید؟",
+          "ipa": "/piː iː/",
+          "tip": "«PE» مخفف Physical Education (تربیت بدنی) است.",
+          "keyWords": [
+            "PE lessons",
+            "school"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Only team games! Running laps in cold weather wasn't really my favorite.",
+          "persian": "فقط بازی‌های تیمی! دور زدن در هوای سرد زیاد محبوبم نبود.",
+          "ipa": "/læps/",
+          "tip": "«laps» یعنی دورهای دویدن دور زمین.",
+          "keyWords": [
+            "team games",
+            "laps"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "How do you stay motivated when you feel tired?",
+          "persian": "وقتی احساس خستگی می‌کنید چطور باانگیزه می‌مانید؟",
+          "ipa": "/ˈməʊtɪveɪtɪd/",
+          "tip": "یک ترفند عملی شخصی بیان کنید.",
+          "keyWords": [
+            "motivated",
+            "tired"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I tell myself just ten minutes—and once I start, it always clears my head.",
+          "persian": "به خودم می‌گویم فقط ده دقیقه؛ و وقتی شروع می‌کنم همیشه ذهنم را باز می‌کند.",
+          "ipa": "/klɪəz maɪ hɛd/",
+          "tip": "«clear my head» یعنی آرام و شفاف شدن ذهن.",
+          "keyWords": [
+            "ten minutes",
+            "clears my head"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_travel_holidays",
+      "title": "IELTS Part 1: Travel & holidays",
+      "titlePersian": "آیلتس بخش ۱: سفر و تعطیلات",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "صحبت روان درباره سبک سفر مورد علاقه، جاهای دیدنی و خاطرات تعطیلات.",
+      "culturalTipPersian": "از ترکیب‌هایی مثل «off the beaten track»، «pack light» و «soak up the atmosphere» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Do you enjoy traveling to new places?",
+          "persian": "آیا از سفر به جاهای جدید لذت می‌برید؟",
+          "ipa": "/ˈtrævəlɪŋ/",
+          "tip": "با نوع سفر دلخواهتان سریع مشخص کنید.",
+          "keyWords": [
+            "traveling",
+            "new places"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Definitely—I especially love coastal towns where you can walk everywhere.",
+          "persian": "قطعاً؛ مخصوصاً عاشق شهرهای ساحلی هستم که همه‌جا می‌توان پیاده رفت.",
+          "ipa": "/ˈkəʊstəl taʊnz/",
+          "tip": "مثال مکانی روشن‌تر از پاسخ کلی است.",
+          "keyWords": [
+            "coastal towns",
+            "walk everywhere"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you prefer relaxing holidays or active sightseeing trips?",
+          "persian": "تعطیلات آرامش‌بخش را ترجیح می‌دهید یا سفرهای پرتحرک و گشت‌وگذار؟",
+          "ipa": "/ˈsaɪtsiːɪŋ/",
+          "tip": "«sightseeing» یعنی دیدن جاذبه‌های گردشگری.",
+          "keyWords": [
+            "relaxing holidays",
+            "sightseeing"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "A bit of both! Mornings for exploring old streets, afternoons relaxing with a book.",
+          "persian": "کمی از هر دو! صبح‌ها برای کشف خیابان‌های قدیمی و بعدازظهرها استراحت با یک کتاب.",
+          "ipa": "/ɪkˈsplɔːrɪŋ/",
+          "tip": "توازن دو انتخاب همیشه پاسخ زیبایی می‌سازد.",
+          "keyWords": [
+            "bit of both",
+            "exploring"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you usually plan every detail or stay flexible?",
+          "persian": "معمولاً همه‌چیز را جزئی برنامه‌ریزی می‌کنید یا انعطاف‌پذیر می‌مانید؟",
+          "ipa": "/ˈflɛksɪbəl/",
+          "tip": "«flexible» یعنی قابل تغییر و انعطاف‌پذیر.",
+          "keyWords": [
+            "every detail",
+            "flexible"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I book trains and hotels ahead, then leave room for spontaneous detours.",
+          "persian": "قطار و هتل را زودتر رزرو می‌کنم، اما جا برای مسیرهای ناگهانی و اتفاقی می‌گذارم.",
+          "ipa": "/spɒnˈteɪniəs/",
+          "tip": "«spontaneous» یعنی خودجوش و بدون برنامه قبلی.",
+          "keyWords": [
+            "ahead",
+            "spontaneous"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What's one place you'd love to visit someday?",
+          "persian": "یک جایی که دوست دارید روزی بروید کجاست؟",
+          "ipa": "/ˈsʌmdeɪ/",
+          "tip": "یک مقصد مشخص با یک دلیل حسی بیاورید.",
+          "keyWords": [
+            "place",
+            "someday"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Kyoto in spring—I'd love to see the quiet shrines and cherry blossoms.",
+          "persian": "کیوتو در بهار؛ دوست دارم معابد آرام و شکوفه‌های گیلاس را ببینم.",
+          "ipa": "/ˈtʃɛri ˈblɒsəmz/",
+          "tip": "پایان لطیف و به‌یادماندنی.",
+          "keyWords": [
+            "Kyoto",
+            "cherry blossoms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_shopping",
+      "title": "IELTS Part 1: Shopping",
+      "titlePersian": "آیلتس بخش ۱: خرید و عادت‌های مصرفی",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "پاسخ‌های طبیعی درباره خرید آنلاین در برابر خرید حضوری و پرهیز از خریدهای احساسی.",
+      "culturalTipPersian": "اصطلاح «impulse buy» (خرید بدون فکر و احساسی) برای نمره خوب در موضوع خرید عالی است.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Do you enjoy shopping, or do you find it tiring?",
+          "persian": "از خرید لذت می‌برید یا خسته‌کننده‌اش می‌دانید؟",
+          "ipa": "/ˈtaɪərɪŋ/",
+          "tip": "تفاوت صفت‌های «tired» (خسته) و «tiring» (خسته‌کننده) مهم است.",
+          "keyWords": [
+            "shopping",
+            "tiring"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I enjoy small bookshops and local markets, though crowded malls drain me fast.",
+          "persian": "از کتاب‌فروشی‌های کوچک و بازارهای محلی لذت می‌برم، ولی مراکز خرید شلوغ زود خسته‌ام می‌کنند.",
+          "ipa": "/dreɪn/",
+          "tip": "«drain» یعنی تخلیه کردن انرژی.",
+          "keyWords": [
+            "local markets",
+            "drain"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you prefer shopping online or in physical stores?",
+          "persian": "خرید آنلاین را ترجیح می‌دهید یا فروشگاه‌های حضوری؟",
+          "ipa": "/ˈfɪzɪkəl stɔːrz/",
+          "tip": "هر دو را بر اساس نوع کالا مقایسه کنید.",
+          "keyWords": [
+            "online",
+            "physical stores"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Online for electronics so I can compare prices, in person for shoes and jackets.",
+          "persian": "آنلاین برای وسایل الکترونیکی تا قیمت‌ها را مقایسه کنم، حضوری برای کفش و کاپشن.",
+          "ipa": "/kəmˈpɛr/",
+          "tip": "پاسخ منطقی و بسیار واقعی.",
+          "keyWords": [
+            "compare prices",
+            "in person"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you ever make impulse purchases?",
+          "persian": "آیا تا به حال خرید احساسی و ناگهانی داشته‌اید؟",
+          "ipa": "/ˈɪmpʌls/",
+          "tip": "«impulse purchase» یعنی خرید بی‌برنامه از روی هوس لحظه‌ای.",
+          "keyWords": [
+            "impulse",
+            "purchases"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Used to! Now I wait forty-eight hours before buying anything non-essential.",
+          "persian": "قبلاً بله! الان چهل‌وهشت ساعت صبر می‌کنم قبل از اینکه چیز غیرضروری بخرم.",
+          "ipa": "/ˌnɒnɪˈsɛnʃəl/",
+          "tip": "یک ترفند ساده و کاربردی.",
+          "keyWords": [
+            "forty-eight hours",
+            "non-essential"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What do you look for first when buying clothes?",
+          "persian": "وقتی لباس می‌خرید اول دنبال چه چیزی هستید؟",
+          "ipa": "/lʊk fɔːr/",
+          "tip": "تکیه روی ویژگی کاربردی.",
+          "keyWords": [
+            "look for",
+            "clothes"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Comfortable fabric and simple cuts that still look neat years later.",
+          "persian": "پارچه راحت و برش‌های ساده که سال‌ها بعد هم مرتب به نظر برسند.",
+          "ipa": "/ˈfæbrɪk/",
+          "tip": "«fabric» یعنی جنس پارچه.",
+          "keyWords": [
+            "fabric",
+            "simple cuts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_reading_books",
+      "title": "IELTS Part 1: Reading & books",
+      "titlePersian": "آیلتس بخش ۱: کتاب و مطالعه",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "صحبت دلنشین درباره کتاب‌های چاپی، کتاب‌های صوتی و عادت مطالعه قبل از خواب.",
+      "culturalTipPersian": "از اصطلاح «page-turner» برای کتاب بسیار جذاب و «curling up with a book» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Are you a big reader?",
+          "persian": "آیا اهل کتاب خواندن هستید؟",
+          "ipa": "/bɪɡ ˈriːdə/",
+          "tip": "روش طبیعی پرسیدن از عادت مطالعه.",
+          "keyWords": [
+            "big reader"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I try to be—I read about twenty pages every night before turning off the light.",
+          "persian": "سعی می‌کنم باشم؛ هر شب قبل از خاموش کردن چراغ حدود بیست صفحه می‌خوانم.",
+          "ipa": "/ˈtwɛnti ˈpeɪdʒɪz/",
+          "tip": "عادت مشخص خیلی بهتر از «yes, sometimes» است.",
+          "keyWords": [
+            "twenty pages",
+            "turning off"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What kinds of books do you enjoy most?",
+          "persian": "بیشتر از چه نوع کتاب‌هایی لذت می‌برید؟",
+          "ipa": "/kaɪndz əv bʊks/",
+          "tip": "به تفاوت fiction و non-fiction اشاره کنید.",
+          "keyWords": [
+            "kinds of books",
+            "enjoy most"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Mostly thoughtful non-fiction and the occasional fast-paced detective novel.",
+          "persian": "بیشتر کتاب‌های غیرداستانی تأمل‌برانگیز و گاهی رمان پلیسی پرشتاب.",
+          "ipa": "/ˌfɑːst ˈpeɪst/",
+          "tip": "«fast-paced» یعنی با ریتم تند و هیجان‌انگیز.",
+          "keyWords": [
+            "non-fiction",
+            "fast-paced"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Do you prefer paper books, e-books, or audiobooks?",
+          "persian": "کتاب چاپی، الکترونیکی یا صوتی را ترجیح می‌دهید؟",
+          "ipa": "/ˈɔːdiəʊbʊks/",
+          "tip": "هر کدام کاربرد خاص خود را دارد.",
+          "keyWords": [
+            "paper books",
+            "audiobooks"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Paper at home because I love the smell, and audiobooks whenever I'm commuting.",
+          "persian": "در خانه چاپی چون عطرش را دوست دارم و کتاب صوتی وقتی در رفت‌وآمد هستم.",
+          "ipa": "/ˈsmɛl/",
+          "tip": "پاسخ احساسی و کاربردی همزمان.",
+          "keyWords": [
+            "smell",
+            "commuting"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Can you remember a book that really grabbed you recently?",
+          "persian": "کتابی یادتان هست که جدیداً حسابی جذبتان کرده باشد؟",
+          "ipa": "/ɡræbd juː/",
+          "tip": "«grab you» یعنی کاملاً درگیر و جذب کردن.",
+          "keyWords": [
+            "grabbed you",
+            "recently"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Yes, a memoir about mountain climbers—it was a real page-turner from chapter one.",
+          "persian": "بله، خاطراتی درباره کوهنوردان؛ از فصل اول واقعاً نمی‌شد زمین گذاشت.",
+          "ipa": "/ˈpeɪdʒ tɜːnə/",
+          "tip": "«page-turner» اصطلاح عالی برای کتاب بسیار جذاب.",
+          "keyWords": [
+            "memoir",
+            "page-turner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_speaking_part_1_p1_friends",
+      "title": "IELTS Part 1: Friends",
+      "titlePersian": "آیلتس بخش ۱: دوستان و روابط",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Speaking Part 1",
+      "descriptionPersian": "صحبت صمیمی درباره ویژگی‌های یک دوست خوب، حلقه دوستان و وقت گذراندن با هم.",
+      "culturalTipPersian": "از «get along with»، «keep in touch» و «count on» در پاسخ‌های دوستی استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Examiner",
+          "english": "Do you have a small circle of close friends or a large group?",
+          "persian": "حلقه کوچکی از دوستان صمیمی دارید یا یک جمع بزرگ؟",
+          "ipa": "/ˈsɜːkəl/",
+          "tip": "«circle of friends» یعنی جمع دوستان نزدیک.",
+          "keyWords": [
+            "small circle",
+            "close friends"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Definitely a small, tight-knit circle—quality matters way more than quantity to me.",
+          "persian": "قطعاً یک حلقه کوچک و صمیمی؛ کیفیت برایم خیلی مهم‌تر از کمیت است.",
+          "ipa": "/ˈtaɪt nɪt/",
+          "tip": "«tight-knit» یعنی بسیار نزدیک و یکدل.",
+          "keyWords": [
+            "tight-knit",
+            "quantity"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "What qualities do you value most in a friend?",
+          "persian": "چه ویژگی‌هایی در یک دوست برایتان از همه ارزشمندتر است؟",
+          "ipa": "/ˈkwɒlətiz/",
+          "tip": "اسم دو ویژگی ملموس بیاورید.",
+          "keyWords": [
+            "qualities",
+            "value most"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Honesty and a good sense of humor—someone you can genuinely count on.",
+          "persian": "صداقت و حس شوخ‌طبعی خوب؛ کسی که واقعاً می‌شود رویش حساب کرد.",
+          "ipa": "/kaʊnt ɒn/",
+          "tip": "«count on» یعنی تکیه و اعتماد کردن به کسی.",
+          "keyWords": [
+            "sense of humor",
+            "count on"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "How do you usually spend time together?",
+          "persian": "معمولاً وقتتان را با هم چطور می‌گذرانید؟",
+          "ipa": "/təˈɡɛðə/",
+          "tip": "چند فعالیت ساده روزمره نام ببرید.",
+          "keyWords": [
+            "spend time",
+            "together"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Mostly grabbing coffee, walking in the park, or cooking dinner at someone's flat.",
+          "persian": "بیشتر قهوه خوردن، پیاده‌روی در پارک یا پختن شام در خانه یکی از بچه‌ها.",
+          "ipa": "/ˈɡræbɪŋ/",
+          "tip": "«grabbing coffee» لحنی بسیار صمیمی و طبیعی دارد.",
+          "keyWords": [
+            "grabbing coffee",
+            "cooking dinner"
+          ]
+        },
+        {
+          "speaker": "Examiner",
+          "english": "Is it easy to stay in touch when life gets busy?",
+          "persian": "وقتی زندگی شلوغ می‌شود راحت است در ارتباط بمانید؟",
+          "ipa": "/steɪ ɪn tʌtʃ/",
+          "tip": "واقع‌بینانه و گرم جواب بدهید.",
+          "keyWords": [
+            "stay in touch",
+            "busy"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Even quick voice notes help us feel close when weeks fly by.",
+          "persian": "حتی پیام‌های صوتی کوتاه کمک می‌کند وقتی هفته‌ها سریع می‌گذرند نزدیک بمانیم.",
+          "ipa": "/vɔɪs nəʊts/",
+          "tip": "«fly by» برای سریع گذشتن زمان.",
+          "keyWords": [
+            "voice notes",
+            "fly by"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_listening_part_2_l2_museum_guide",
+      "title": "IELTS Listening Part 2: Museum guide",
+      "titlePersian": "آیلتس لیسنینگ بخش ۲: راهنمای موزه",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Listening Part 2",
+      "descriptionPersian": "مونولوگ راهنمای موزه شامل نقشه سالن‌ها، زمان بازدید، امکانات و قوانین عکاسی.",
+      "culturalTipPersian": "در بخش دوم لیسنینگ آیلتس به کلمات جهت‌یابی مثل «on your immediate left»، «across from» و «head upstairs» خوب گوش بدهید.",
+      "lines": [
+        {
+          "speaker": "Guide",
+          "english": "Good morning, everyone, and welcome to the Maritime History Museum.",
+          "persian": "صبح همگی بخیر و به موزه تاریخ دریانوردی خوش آمدید.",
+          "ipa": "/ˈmærɪtaɪm/",
+          "tip": "«maritime» یعنی مرتبط با دریا و دریانوردی.",
+          "keyWords": [
+            "Maritime",
+            "Welcome"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Before we set off, please leave large backpacks in the free lockers by the entrance.",
+          "persian": "قبل از حرکت، لطفاً کوله‌پشتی‌های بزرگ را در کمدهای رایگان کنار ورودی بگذارید.",
+          "ipa": "/ˈlɒkəz/",
+          "tip": "در آیلتس به جزئیات مکان («by the entrance») توجه کنید.",
+          "keyWords": [
+            "backpacks",
+            "lockers"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "On your immediate left is the Shipwreck Gallery, featuring maps from 1840.",
+          "persian": "درست سمت چپتان گالری کشتی‌های غرق‌شده است با نقشه‌هایی از سال ۱۸۴۰.",
+          "ipa": "/ˈʃɪprɛk/",
+          "tip": "«shipwreck» یعنی لاشه کشتی غرق‌شده.",
+          "keyWords": [
+            "immediate left",
+            "Shipwreck"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Directly across from it, you'll find our hands-on navigation room for families.",
+          "persian": "دقیقاً روبه‌روی آن اتاق تعاملی ناوبری مخصوص خانواده‌ها را پیدا می‌کنید.",
+          "ipa": "/ˌnævɪˈɡeɪʃən/",
+          "tip": "«directly across from» یعنی دقیقاً روبه‌رو.",
+          "keyWords": [
+            "across from",
+            "navigation"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "To reach the Lighthouse Exhibition, head upstairs and turn right at the café.",
+          "persian": "برای رسیدن به نمایشگاه فانوس دریایی، به طبقه بالا بروید و کنار کافه به راست بپیچید.",
+          "ipa": "/ˌɛksɪˈbɪʃən/",
+          "tip": "کلمه «exhibition» برای نمایشگاه موزه کلیدی است.",
+          "keyWords": [
+            "Exhibition",
+            "head upstairs"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Guided talks run every hour on the hour starting at ten a.m.",
+          "persian": "سخنرانی‌های با راهنما از ساعت ده صبح رأس هر ساعت برگزار می‌شوند.",
+          "ipa": "/ɒn ði ˈaʊə/",
+          "tip": "«on the hour» یعنی دقیقاً سر ساعت (۱۰:۰۰، ۱۱:۰۰ و...).",
+          "keyWords": [
+            "every hour",
+            "on the hour"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Photography is welcome throughout, provided you switch off your flash.",
+          "persian": "عکاسی در همه‌جا آزاد است، به شرط اینکه فلاش دوربینتان را خاموش کنید.",
+          "ipa": "/prəˈvaɪdɪd/",
+          "tip": "«provided» یعنی «به شرط اینکه».",
+          "keyWords": [
+            "Photography",
+            "flash"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "We'll regroup beside the souvenir desk at twelve fifteen for questions.",
+          "persian": "ساعت دوازده و ربع کنار میز سوغات دوباره جمع می‌شویم تا به سؤالات پاسخ دهم.",
+          "ipa": "/ˌriːˈɡruːp/",
+          "tip": "«regroup» یعنی دوباره دور هم جمع شدن گروه.",
+          "keyWords": [
+            "regroup",
+            "souvenir desk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_listening_part_2_l2_community_centre",
+      "title": "IELTS Listening Part 2: Community centre",
+      "titlePersian": "آیلتس لیسنینگ بخش ۲: مرکز فرهنگی محله",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Listening Part 2",
+      "descriptionPersian": "معرفی امکانات، کلاس‌های هفتگی، عضویت و پارکینگ در یک مرکز اجتماعی محلی.",
+      "culturalTipPersian": "در بخش‌های معرفی مکان به تغییرات اخیر («newly refurbished»، «moved from... to...») دقت ویژه کنید.",
+      "lines": [
+        {
+          "speaker": "Coordinator",
+          "english": "Hello and thanks for joining today's tour of Riverside Community Centre.",
+          "persian": "سلام و ممنون که در بازدید امروز از مرکز محله ریورساید همراه شدید.",
+          "ipa": "/ˌkəˈmjuːnəti/",
+          "tip": "در انگلیسی بریتانیایی املای «centre» رایج است.",
+          "keyWords": [
+            "tour",
+            "Community Centre"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Our newly refurbished studio hosts yoga on Tuesdays and pottery on Thursdays.",
+          "persian": "استودیوی تازه‌بازسازی‌شده ما سه‌شنبه‌ها میزبان یوگا و پنجشنبه‌ها سفالگری است.",
+          "ipa": "/ˌriːˈfɜːbɪʃt/",
+          "tip": "«refurbished» یعنی بازسازی و نوسازی‌شده.",
+          "keyWords": [
+            "refurbished",
+            "pottery"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "The quiet reading room has moved upstairs beside the computer lab.",
+          "persian": "اتاق مطالعه آرام به طبقه بالا کنار آزمایشگاه کامپیوتر منتقل شده است.",
+          "ipa": "/ˈʌpstɛəz/",
+          "tip": "در آیلتس تغییرات مکان خیلی پرسیده می‌شوند.",
+          "keyWords": [
+            "moved upstairs",
+            "computer lab"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Annual membership costs thirty-five pounds, with a half-price rate for seniors.",
+          "persian": "عضویت سالانه سی‌وپنج پوند است با تعرفه نیم‌بها برای سالمندان.",
+          "ipa": "/ˈænjʊəl/",
+          "tip": "«annual» یعنی سالانه.",
+          "keyWords": [
+            "membership",
+            "seniors"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Members also get priority booking for weekend cinema screenings.",
+          "persian": "اعضا برای رزرو نمایش‌های سینمایی آخر هفته هم اولویت دارند.",
+          "ipa": "/praɪˈɒrəti/",
+          "tip": "«priority booking» یعنی حق اولویت در رزرو.",
+          "keyWords": [
+            "priority booking",
+            "screenings"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Bike racks are located behind the garden gate, free all day.",
+          "persian": "پایه‌های دوچرخه پشت دروازه باغ قرار دارند و تمام روز رایگان‌اند.",
+          "ipa": "/baɪk ræks/",
+          "tip": "«bike racks» یعنی محل پارک دوچرخه.",
+          "keyWords": [
+            "Bike racks",
+            "garden gate"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Please remember the car park closes promptly at nine thirty in the evening.",
+          "persian": "لطفاً به یاد داشته باشید پارکینگ دقیقاً ساعت نه و نیم شب بسته می‌شود.",
+          "ipa": "/ˈprɒmptli/",
+          "tip": "«promptly» یعنی سر ساعت و بدون تأخیر.",
+          "keyWords": [
+            "closes promptly",
+            "car park"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Pick up a printed timetable from reception on your way out.",
+          "persian": "هنگام خروج یک جدول زمانی چاپی از پذیرش بردارید.",
+          "ipa": "/ˈtaɪmteɪbəl/",
+          "tip": "«timetable» یعنی برنامه زمانی کلاس‌ها.",
+          "keyWords": [
+            "timetable",
+            "reception"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_listening_part_2_l2_festival_info",
+      "title": "IELTS Listening Part 2: Festival info",
+      "titlePersian": "آیلتس لیسنینگ بخش ۲: راهنمای جشنواره",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Listening Part 2",
+      "descriptionPersian": "اطلاعیه‌های کامل یک جشنواره تابستانی شامل بلیت، غرفه‌های غذا، مسیر دسترسی و نکات ایمنی.",
+      "culturalTipPersian": "در اطلاعیه‌های رویداد به زمان‌ها، تفاوت ورودی‌ها («main gate vs east gate») و استثناها توجه کنید.",
+      "lines": [
+        {
+          "speaker": "Organizer",
+          "english": "Welcome to the Harbor Summer Festival! Here is what you need to know.",
+          "persian": "به جشنواره تابستانی بندر خوش آمدید! این نکاتی است که باید بدانید.",
+          "ipa": "/ˈhɑːbə/",
+          "tip": "شروع شفاف برای یک اطلاعیه عمومی.",
+          "keyWords": [
+            "Harbor",
+            "need to know"
+          ]
+        },
+        {
+          "speaker": "Organizer",
+          "english": "Wristbands can be swapped for online tickets at the East Gate only.",
+          "persian": "دستبندها را فقط در ورودی شرقی می‌توانید با بلیت‌های آنلاین تعویض کنید.",
+          "ipa": "/ˈrɪstbændz/",
+          "tip": "قید «only» سرنخ طلایی سؤالات لیسنینگ است.",
+          "keyWords": [
+            "Wristbands",
+            "East Gate"
+          ]
+        },
+        {
+          "speaker": "Organizer",
+          "english": "The acoustic stage opens at noon, while the main concert starts at seven.",
+          "persian": "سکو آکوستیک ظهر باز می‌شود، در حالی که کنسرت اصلی ساعت هفت شروع می‌شود.",
+          "ipa": "/nuːn/",
+          "tip": "مقایسه دو زمان کلیدی با «while».",
+          "keyWords": [
+            "acoustic stage",
+            "seven"
+          ]
+        },
+        {
+          "speaker": "Organizer",
+          "english": "Street food stalls are lined along the boardwalk, including plenty of vegan choices.",
+          "persian": "غرفه‌های غذای خیابانی کنار تفرجگاه چوبی ردیف شده‌اند و گزینه‌های گیاهی فراوانی دارند.",
+          "ipa": "/ˈbɔːdwɔːk/",
+          "tip": "«boardwalk» یعنی مسیر چوبی کنار آب.",
+          "keyWords": [
+            "stalls",
+            "vegan choices"
+          ]
+        },
+        {
+          "speaker": "Organizer",
+          "english": "Free refillable water stations are marked with blue banners on your map.",
+          "persian": "ایستگاه‌های رایگان پرکردن آب روی نقشه با پرچم‌های آبی علامت زده شده‌اند.",
+          "ipa": "/ˌriːˈfɪləbəl/",
+          "tip": "«refillable» یعنی قابل پرکردن دوباره.",
+          "keyWords": [
+            "water stations",
+            "blue banners"
+          ]
+        },
+        {
+          "speaker": "Organizer",
+          "english": "Please note that glass bottles and folding chairs are not permitted near the stage.",
+          "persian": "لطفاً توجه کنید بطری شیشه‌ای و صندلی تاشو نزدیک صحنه مجاز نیست.",
+          "ipa": "/pəˈmɪtɪd/",
+          "tip": "«not permitted» معادل رسمی «not allowed».",
+          "keyWords": [
+            "glass bottles",
+            "not permitted"
+          ]
+        },
+        {
+          "speaker": "Organizer",
+          "english": "Shuttle buses run back to the central station every twenty minutes after nine.",
+          "persian": "اتوبوس‌های شاتل بعد از ساعت نه هر بیست دقیقه به ایستگاه مرکزی برمی‌گردند.",
+          "ipa": "/ˈʃʌtəl ˈbʌsɪz/",
+          "tip": "«shuttle bus» اتوبوس رفت‌وبرگشتی مخصوص رویداد.",
+          "keyWords": [
+            "Shuttle buses",
+            "central station"
+          ]
+        },
+        {
+          "speaker": "Organizer",
+          "english": "Lost property is held at the yellow information tent beside the fountain.",
+          "persian": "اشیای گم‌شده در چادر اطلاعات زرد رنگ کنار فواره نگهداری می‌شوند.",
+          "ipa": "/ˈfaʊntɪn/",
+          "tip": "«lost property» در انگلیسی بریتانیایی معادل lost and found است.",
+          "keyWords": [
+            "Lost property",
+            "fountain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_flight_announcement",
+      "title": "TOEIC: Flight announcement",
+      "titlePersian": "توئیک: اطلاعیه پرواز فرودگاه",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "اطلاعیه رسمی گیت فرودگاه درباره تأخیر، تغییر گیت و زمان سوار شدن گروه‌های پروازی.",
+      "culturalTipPersian": "در اطلاعیه‌های پرواز توئیک همیشه روی «new gate»، «delayed until» و «boarding groups» تمرکز کنید.",
+      "lines": [
+        {
+          "speaker": "Announcer",
+          "english": "Attention passengers traveling on Flight 418 to Chicago.",
+          "persian": "توجه مسافران پرواز شماره ۴۱۸ به مقصد شیکاگو.",
+          "ipa": "/əˈtɛnʃən ˈpæsəndʒərz/",
+          "tip": "عبارت کلاسیک شروع اطلاعیه‌های فرودگاهی.",
+          "keyWords": [
+            "Attention",
+            "Flight 418"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Please be advised that your departure gate has changed from B12 to C7.",
+          "persian": "لطفاً توجه داشته باشید که گیت پرواز شما از B12 به C7 تغییر کرده است.",
+          "ipa": "/dɪˈpɑːrtʃər ɡeɪt/",
+          "tip": "«Please be advised» سبک رسمی اطلاع‌رسانی است.",
+          "keyWords": [
+            "departure gate",
+            "changed"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Due to incoming weather, boarding has been delayed by twenty-five minutes.",
+          "persian": "به دلیل شرایط جوی ورودی، سوار شدن به هواپیما بیست‌وپنج دقیقه به تأخیر افتاده است.",
+          "ipa": "/dɪˈleɪd/",
+          "tip": "«due to» یعنی «به علت».",
+          "keyWords": [
+            "Due to",
+            "delayed"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Boarding will now begin promptly at three forty-five p.m.",
+          "persian": "سوار شدن اکنون دقیقاً ساعت سه و چهل‌وپنج دقیقه بعدازظهر آغاز خواهد شد.",
+          "ipa": "/ˈprɑːmptli/",
+          "tip": "به تبدیل زمان دقیق در سؤالات توئیک توجه کنید.",
+          "keyWords": [
+            "begin promptly",
+            "three forty-five"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Passengers requiring extra assistance are invited to board first.",
+          "persian": "مسافرانی که نیاز به کمک اضافه دارند دعوت می‌شوند ابتدا سوار شوند.",
+          "ipa": "/əˈsɪstəns/",
+          "tip": "«extra assistance» شامل سالمندان یا مسافران با ویلچر است.",
+          "keyWords": [
+            "extra assistance",
+            "board first"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Please have your boarding pass and government-issued ID ready at the desk.",
+          "persian": "لطفاً کارت پرواز و مدرک شناسایی رسمی خود را در میز گیت آماده داشته باشید.",
+          "ipa": "/ˈbɔːrdɪŋ pæs/",
+          "tip": "«government-issued ID» یعنی کارت ملی یا گذرنامه معتبر.",
+          "keyWords": [
+            "boarding pass",
+            "ID ready"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Oversized carry-on bags will be checked at the gate free of charge.",
+          "persian": "چمدان‌های دستی بزرگ‌تر از حد مجاز به‌صورت رایگان در گیت تحویل گرفته می‌شوند.",
+          "ipa": "/friː əv tʃɑːrdʒ/",
+          "tip": "«free of charge» یعنی کاملاً رایگان.",
+          "keyWords": [
+            "carry-on",
+            "free of charge"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "We apologize for the inconvenience and thank you for your patience.",
+          "persian": "بابت این ناراحتی پوزش می‌طلبیم و از صبر شما سپاسگزاریم.",
+          "ipa": "/ˌɪnkənˈviːniəns/",
+          "tip": "پایان رسمی استاندارد در اطلاعیه‌های سفر.",
+          "keyWords": [
+            "apologize",
+            "inconvenience"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_voicemail_message",
+      "title": "TOEIC: Voicemail message",
+      "titlePersian": "توئیک: پیام صوتی کاری",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "پیام صوتی شفاف از طرف تأمین‌کننده یا همکار درباره تغییر زمان جلسه و ارسال فایل.",
+      "culturalTipPersian": "در پیام صوتی توئیک سه نکته طلایی را شکار کنید: نام فرستنده، دلیل تماس و اقدام درخواستی.",
+      "lines": [
+        {
+          "speaker": "Caller",
+          "english": "Hi David, this is Rachel Morales calling from Crestline Printing.",
+          "persian": "سلام دیوید، ریچل مورالس هستم از چاپخانه کرستلاین.",
+          "ipa": "/ˈprɪntɪŋ/",
+          "tip": "معرفی نام و شرکت در جمله اول پیام صوتی.",
+          "keyWords": [
+            "Rachel Morales",
+            "calling from"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I'm calling to confirm the brochure order you submitted on Tuesday.",
+          "persian": "برای تأیید سفارش بروشوری که سه‌شنبه ثبت کردید تماس گرفتم.",
+          "ipa": "/broʊˈʃʊr/",
+          "tip": "«brochure» یعنی بروشور تبلیغاتی.",
+          "keyWords": [
+            "confirm",
+            "brochure order"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Unfortunately, the glossy paper stock won't arrive until Friday morning.",
+          "persian": "متأسفانه موجودی کاغذ گلاسه تا صبح جمعه نمی‌رسد.",
+          "ipa": "/ˈɡlɒsi/",
+          "tip": "«glossy» یعنی براق و صیقلی.",
+          "keyWords": [
+            "paper stock",
+            "Friday morning"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "We can either wait for that stock or switch to our matte finish today.",
+          "persian": "می‌توانیم یا منتظر آن کاغذ بمانیم یا امروز روی نوع مات برویم.",
+          "ipa": "/mæt ˈfɪnɪʃ/",
+          "tip": "«matte finish» یعنی پوشش مات و بدون درخشش.",
+          "keyWords": [
+            "switch to",
+            "matte finish"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "The matte option keeps your original delivery date and saves ten percent.",
+          "persian": "گزینه مات تاریخ تحویل اصلی شما را حفظ می‌کند و ده درصد هم صرفه‌جویی دارد.",
+          "ipa": "/dɪˈlɪvəri deɪt/",
+          "tip": "مقایسه دو گزینه با مزیت مالی روشن.",
+          "keyWords": [
+            "delivery date",
+            "ten percent"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I've emailed sample photos to your work address for quick review.",
+          "persian": "عکس‌های نمونه را برای بررسی سریع به ایمیل کاری‌تان ارسال کرده‌ام.",
+          "ipa": "/ˈsæmpəl ˈfoʊtoʊz/",
+          "tip": "«quick review» یعنی بررسی کوتاه و سریع.",
+          "keyWords": [
+            "sample photos",
+            "quick review"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Please call me back at extension 204 before four o'clock if possible.",
+          "persian": "اگر ممکن است قبل از ساعت چهار با داخلی ۲۰۴ با من تماس بگیرید.",
+          "ipa": "/ɪkˈstɛnʃən/",
+          "tip": "در آزمون توئیک شماره داخلی و ساعت پایان تماس خیلی مهم‌اند.",
+          "keyWords": [
+            "extension 204",
+            "four o'clock"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Thanks so much, David—I look forward to hearing from you soon.",
+          "persian": "خیلی ممنون دیوید؛ منتظر شنیدن پاسختان هستم.",
+          "ipa": "/ˈhɪrɪŋ frɒm/",
+          "tip": "پایان محترمانه پیام صوتی تجاری.",
+          "keyWords": [
+            "Thanks so much",
+            "hearing from you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_store_announcement",
+      "title": "TOEIC: Store announcement",
+      "titlePersian": "توئیک: اطلاعیه فروشگاه بزرگ",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "اعلام تخفیف ویژه، بستن صندوق‌ها و محل خدمات مشتریان داخل یک فروشگاه زنجیره‌ای.",
+      "culturalTipPersian": "عبارات «aisle» (راهرو فروشگاه) و «register» (صندوق) بسیار پرتکرارند.",
+      "lines": [
+        {
+          "speaker": "Announcer",
+          "english": "Good evening, shoppers, and welcome to Harbor Market.",
+          "persian": "عصر بخیر خریداران عزیز و به فروشگاه هاربر مارکت خوش آمدید.",
+          "ipa": "/ˈʃɑːpərz/",
+          "tip": "خطاب محترمانه به مشتریان داخل فروشگاه.",
+          "keyWords": [
+            "shoppers",
+            "Welcome"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "For the next thirty minutes, all fresh bakery items are thirty percent off.",
+          "persian": "برای سی دقیقه آینده تمام اقلام نانوایی تازه سی درصد تخفیف دارند.",
+          "ipa": "/ˈbeɪkəri/",
+          "tip": "تخفیف زمانی محدود در اطلاعیه‌های فروشگاه.",
+          "keyWords": [
+            "thirty minutes",
+            "percent off"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "You'll find our bakery counter straight ahead in aisle three.",
+          "persian": "پیشخوان نانوایی را مستقیم در راهروی شماره سه پیدا خواهید کرد.",
+          "ipa": "/aɪl θriː/",
+          "tip": "حرف «s» در «aisle» کاملاً بی‌صدا است.",
+          "keyWords": [
+            "bakery counter",
+            "aisle three"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Just a reminder that our store will be closing in fifteen minutes.",
+          "persian": "فقط یادآوری می‌کنیم که فروشگاه ما پانزده دقیقه دیگر بسته خواهد شد.",
+          "ipa": "/rɪˈmaɪndər/",
+          "tip": "اعلام زمان بسته‌شدن فروشگاه.",
+          "keyWords": [
+            "reminder",
+            "fifteen minutes"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Please bring your final selections to the express registers up front.",
+          "persian": "لطفاً انتخاب‌های نهایی‌تان را به صندوق‌های سریع در قسمت جلو بیاورید.",
+          "ipa": "/ɪkˈsprɛs ˈrɛdʒɪstərz/",
+          "tip": "«express registers» صندوق ویژه خریدهای کم‌تعداد.",
+          "keyWords": [
+            "express registers",
+            "up front"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Gift wrapping remains available beside the customer service desk.",
+          "persian": "خدمات کادوپیچی همچنان کنار میز خدمات مشتریان فعال است.",
+          "ipa": "/ˈræpɪŋ/",
+          "tip": "در «wrapping» حرف «w» تلفظ نمی‌شود.",
+          "keyWords": [
+            "Gift wrapping",
+            "service desk"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Customers holding loyalty cards earn double points on every purchase tonight.",
+          "persian": "مشتریان دارای کارت وفاداری امشب روی هر خرید امتیاز دوبرابر می‌گیرند.",
+          "ipa": "/ˈlɔɪəlti kɑːrdz/",
+          "tip": "«loyalty card» کارت امتیاز مشتریان وفادار.",
+          "keyWords": [
+            "loyalty cards",
+            "double points"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Thank you for shopping with us, and have a wonderful evening.",
+          "persian": "ممنون که از ما خرید کردید و عصر بسیار خوبی داشته باشید.",
+          "ipa": "/ˈwʌndərfəl/",
+          "tip": "پایان گرم و استاندارد فروشگاهی.",
+          "keyWords": [
+            "shopping with us",
+            "evening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_radio_advertisement",
+      "title": "TOEIC: Radio advertisement",
+      "titlePersian": "توئیک: تبلیغ رادیویی کوتاه",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "تبلیغ صوتی پرانرژی برای معرفی یک سرویس جدید، پیشنهاد ثبت‌نام و دعوت به اقدام.",
+      "culturalTipPersian": "در تبلیغات رادیویی توئیک به نوع کسب‌وکار، مزیت اصلی و شرط تخفیف («first-time customers») دقت کنید.",
+      "lines": [
+        {
+          "speaker": "Voiceover",
+          "english": "Tired of spending your entire Sunday catching up on laundry?",
+          "persian": "از اینکه کل یکشنبه‌تان صرف جمع کردن لباس‌های شستنی می‌شود خسته شده‌اید؟",
+          "ipa": "/ˈlɔːndri/",
+          "tip": "شروع با پرسشی که مشکل مشتری را نشان می‌دهد.",
+          "keyWords": [
+            "Tired of",
+            "laundry"
+          ]
+        },
+        {
+          "speaker": "Voiceover",
+          "english": "Meet BrightFold, the city's fastest pickup and delivery laundry service.",
+          "persian": "با برایت‌فولد آشنا شوید؛ سریع‌ترین سرویس جمع‌آوری و تحویل لباس شهر.",
+          "ipa": "/ˈpɪkʌp/",
+          "tip": "معرفی برند و خدمت اصلی در یک جمله.",
+          "keyWords": [
+            "BrightFold",
+            "delivery"
+          ]
+        },
+        {
+          "speaker": "Voiceover",
+          "english": "Simply schedule a slot in our app, and we'll arrive at your door.",
+          "persian": "کافی است یک بازه زمانی در اپ ما رزرو کنید تا به درِ منزلتان بیاییم.",
+          "ipa": "/ˈskɛdʒuːl/",
+          "tip": "در آمریکایی /ˈskɛdʒuːl/ و در بریتانیایی /ˈʃɛdjuːl/ خوانده می‌شود.",
+          "keyWords": [
+            "schedule",
+            "slot"
+          ]
+        },
+        {
+          "speaker": "Voiceover",
+          "english": "Your clothes return washed, neatly folded, and smelling fresh within twenty-four hours.",
+          "persian": "لباس‌هایتان ظرف بیست‌وچهار ساعت شسته، مرتب تا‌شده و خوشبو برمی‌گردند.",
+          "ipa": "/ˈniːtli ˈfoʊldɪd/",
+          "tip": "توصیف نتیجه واضح با قید زمان.",
+          "keyWords": [
+            "neatly folded",
+            "twenty-four hours"
+          ]
+        },
+        {
+          "speaker": "Voiceover",
+          "english": "New customers save fifteen dollars on their very first order.",
+          "persian": "مشتریان جدید روی اولین سفارششان پانزده دلار صرفه‌جویی می‌کنند.",
+          "ipa": "/ˈfɪftiːn ˈdɑːlərz/",
+          "tip": "پیشنهاد تشویقی برای جذب مشتری جدید.",
+          "keyWords": [
+            "New customers",
+            "first order"
+          ]
+        },
+        {
+          "speaker": "Voiceover",
+          "english": "Just enter promo code SUNDAY when checking out online.",
+          "persian": "فقط موقع پرداخت آنلاین کد تخفیف SUNDAY را وارد کنید.",
+          "ipa": "/ˈproʊmoʊ koʊd/",
+          "tip": "«promo code» کد تخفیف تبلیغاتی.",
+          "keyWords": [
+            "promo code",
+            "checking out"
+          ]
+        },
+        {
+          "speaker": "Voiceover",
+          "english": "Offer expires on the last day of this month.",
+          "persian": "این پیشنهاد در آخرین روز این ماه منقضی می‌شود.",
+          "ipa": "/ɪkˈspaɪərz/",
+          "tip": "ایجاد حس فوریت با «expires».",
+          "keyWords": [
+            "expires",
+            "this month"
+          ]
+        },
+        {
+          "speaker": "Voiceover",
+          "english": "Download BrightFold today and take back your weekend!",
+          "persian": "امروز برایت‌فولد را دانلود کنید و آخر هفته‌تان را پس بگیرید!",
+          "ipa": "/teɪk bæk/",
+          "tip": "فراخوان اقدام (CTA) پرانرژی.",
+          "keyWords": [
+            "Download",
+            "weekend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_conference_welcome",
+      "title": "TOEIC: Conference welcome",
+      "titlePersian": "توئیک: خوش‌آمدگویی همایش",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "سخنرانی افتتاحیه یک کنفرانس بین‌المللی شامل معرفی سخنران کلیدی، کارگاه‌ها و پذیرایی.",
+      "culturalTipPersian": "واژه‌های «keynote» (سخنرانی کلیدی)، «breakout session» (کارگاه تخصصی) و «badge» کلیدی هستند.",
+      "lines": [
+        {
+          "speaker": "Chair",
+          "english": "Good morning, everyone, and welcome to the Annual Design Summit.",
+          "persian": "صبح همگی بخیر و به اجلاس سالانه طراحی خوش آمدید.",
+          "ipa": "/ˈsʌmɪt/",
+          "tip": "«summit» یعنی اجلاس یا گردهمایی سطح بالا.",
+          "keyWords": [
+            "welcome",
+            "Summit"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "We're thrilled to host over six hundred delegates from fourteen countries.",
+          "persian": "بسیار خوشحالیم که میزبان بیش از ششصد نماینده از چهارده کشور هستیم.",
+          "ipa": "/ˈdɛlɪɡəts/",
+          "tip": "«delegates» یعنی شرکت‌کنندگان رسمی همایش.",
+          "keyWords": [
+            "delegates",
+            "countries"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Please wear your name badge visibly at all times while inside the hall.",
+          "persian": "لطفاً هنگام حضور در سالن همیشه کارت اسمتان را به‌طور واضح نصب کنید.",
+          "ipa": "/bædʒ/",
+          "tip": "«name badge» کارت شناسایی گردنی.",
+          "keyWords": [
+            "name badge",
+            "visibly"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Our keynote speaker, Maria Chen, will begin shortly in Auditorium A.",
+          "persian": "سخنران کلیدی ما، ماریا چن، به‌زودی در تالار A آغاز خواهد کرد.",
+          "ipa": "/ˈkiːnəʊt/",
+          "tip": "«keynote speaker» مهم‌ترین سخنران رویداد.",
+          "keyWords": [
+            "keynote speaker",
+            "Auditorium"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Afterward, afternoon breakout sessions will cover accessibility and mobile tools.",
+          "persian": "پس از آن، کارگاه‌های تخصصی بعدازظهر موضوع دسترس‌پذیری و ابزارهای موبایل را پوشش می‌دهند.",
+          "ipa": "/ˈbreɪkaʊt/",
+          "tip": "«breakout session» کارگاه‌های موازی کوچک‌تر.",
+          "keyWords": [
+            "breakout sessions",
+            "accessibility"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Refreshments and light lunches are served on the mezzanine terrace.",
+          "persian": "نوشیدنی‌ها و ناهار سبک در تراس نیم‌طبقه سرو می‌شوند.",
+          "ipa": "/ˈmɛzəniːn/",
+          "tip": "«mezzanine» یعنی طبقه نیم‌طبقه بین همکف و طبقه اول.",
+          "keyWords": [
+            "Refreshments",
+            "mezzanine"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Kindly switch your mobile phones to silent mode before we begin.",
+          "persian": "لطفاً پیش از شروع، تلفن‌های همراهتان را روی حالت بی‌صدا قرار دهید.",
+          "ipa": "/ˈsaɪlənt məʊd/",
+          "tip": "عبارت مودبانه استاندارد با «Kindly».",
+          "keyWords": [
+            "Kindly switch",
+            "silent mode"
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "english": "Enjoy the day, connect with peers, and make the most of every session.",
+          "persian": "از امروز لذت ببرید، با همکاران ارتباط بگیرید و از هر جلسه بهترین استفاده را ببرید.",
+          "ipa": "/pɪəz/",
+          "tip": "«peers» یعنی هم‌حوزه‌ها و همکاران حرفه‌ای.",
+          "keyWords": [
+            "peers",
+            "every session"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_guided_tour_talk",
+      "title": "TOEIC: Guided tour talk",
+      "titlePersian": "توئیک: توضیح راهنمای تور",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "سخنان یک راهنمای گردشگری درباره تاریخچه میدان قدیمی، توقف عکس و ساعت برگشت اتوبوس.",
+      "culturalTipPersian": "در تورها روی زمان توقف («free time until...») و نقطه ملاقات («meet right under...») تمرکز کنید.",
+      "lines": [
+        {
+          "speaker": "Guide",
+          "english": "Look out to your right, folks—that stone arch dates back to 1792.",
+          "persian": "دوستان به سمت راستتان نگاه کنید؛ آن طاق سنگی به سال ۱۷۹۲ برمی‌گردد.",
+          "ipa": "/deɪts bæk/",
+          "tip": "«date back to» یعنی قدمت داشتن تا یک تاریخ مشخص.",
+          "keyWords": [
+            "stone arch",
+            "dates back"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "It originally marked the entrance to the old spice traders' courtyard.",
+          "persian": "در اصل ورودی حیاط قدیمی بازرگانان ادویه را مشخص می‌کرد.",
+          "ipa": "/əˈrɪdʒɪnəli/",
+          "tip": "«originally» برای بیان کارکرد نخستین یک بنا.",
+          "keyWords": [
+            "originally",
+            "traders"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "In just a moment, we'll step off the coach for a forty-minute walk.",
+          "persian": "چند لحظه دیگر برای یک پیاده‌روی چهل‌دقیقه‌ای از اتوبوس پیاده می‌شویم.",
+          "ipa": "/kəʊtʃ/",
+          "tip": "در بریتانیایی «coach» یعنی اتوبوس بین‌شهری یا تور.",
+          "keyWords": [
+            "coach",
+            "forty-minute"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Please stay together along the cobbled lane since it gets quite narrow.",
+          "persian": "لطفاً در مسیر سنگ‌فرش کنار هم بمانید چون خیلی باریک می‌شود.",
+          "ipa": "/ˈkɒbəld/",
+          "tip": "«cobbled lane» یعنی کوچه سنگ‌فرش‌شده.",
+          "keyWords": [
+            "cobbled lane",
+            "narrow"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "You'll then have free time until three o'clock for photos or coffee.",
+          "persian": "سپس تا ساعت سه برای عکس یا قهوه وقت آزاد خواهید داشت.",
+          "ipa": "/friː taɪm/",
+          "tip": "زمان دقیق بازگشت معمولاً در سؤالات پرسیده می‌شود.",
+          "keyWords": [
+            "free time",
+            "three o'clock"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "I recommend grabbing a window seat upstairs at the corner bakery.",
+          "persian": "پیشنهاد می‌کنم طبقه بالای نانوایی نبش خیابان یک میز کنار پنجره بگیرید.",
+          "ipa": "/ˈkɔːnə ˈbeɪkəri/",
+          "tip": "توصیه دوستانه راهنمای تور.",
+          "keyWords": [
+            "window seat",
+            "bakery"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Please keep your camera straps secure around your wrist in busy squares.",
+          "persian": "لطفاً در میدان‌های شلوغ بند دوربینتان را دور مچتان محکم نگه دارید.",
+          "ipa": "/sɪˈkjʊə/",
+          "tip": "هشدار امنیتی مودبانه.",
+          "keyWords": [
+            "straps",
+            "busy squares"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "We'll meet right under the blue clock tower so the bus can leave on time.",
+          "persian": "دقیقاً زیر برج ساعت آبی همدیگر را می‌بینیم تا اتوبوس سر وقت حرکت کند.",
+          "ipa": "/ˈklɒk taʊə/",
+          "tip": "نشانه مکانی روشن و غیرقابل اشتباه.",
+          "keyWords": [
+            "clock tower",
+            "on time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_traffic_weather_report",
+      "title": "TOEIC: Traffic & weather report",
+      "titlePersian": "توئیک: گزارش ترافیک و آب‌وهوا",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "گزارش کوتاه رادیویی از بارش صبحگاهی، بسته بودن یک مسیر و جایگزین پیشنهادی.",
+      "culturalTipPersian": "در گزارش‌های ترافیک عبارت‌هایی مثل «backed up» (گره خورده)، «detour» (مسیر انحرافی) و «clear up» (صاف شدن هوا) پرتکرارند.",
+      "lines": [
+        {
+          "speaker": "Anchor",
+          "english": "Here's your eight a.m. traffic and weather check on Metro Radio.",
+          "persian": "این گزارش ترافیک و آب‌وهوای ساعت هشت صبح شما از رادیو مترو است.",
+          "ipa": "/ˈmɛtroʊ/",
+          "tip": "شروع استاندارد گزارش کوتاه رادیویی.",
+          "keyWords": [
+            "traffic",
+            "weather check"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Light drizzle is making the downtown bridges slippery this morning.",
+          "persian": "باران نم‌نم صبح امروز پل‌های مرکز شهر را لغزنده کرده است.",
+          "ipa": "/ˈdrɪzəl/",
+          "tip": "«drizzle» یعنی نم‌نم باران بسیار ریز.",
+          "keyWords": [
+            "drizzle",
+            "slippery"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Eastbound lanes on Highway 9 are backed up near Exit 14 after a minor fender bender.",
+          "persian": "خطوط شرق‌به‌غرب بزرگراه ۹ نزدیک خروجی ۱۴ پس از یک تصادف جزئی قفل شده‌اند.",
+          "ipa": "/ˈbækt ʌp/",
+          "tip": "«fender bender» یعنی تصادف سپربه‌سپر و جزئی.",
+          "keyWords": [
+            "backed up",
+            "fender bender"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Drivers are advised to take River Road as a faster detour.",
+          "persian": "به رانندگان توصیه می‌شود جاده ریور را به‌عنوان مسیر جایگزین سریع‌تر انتخاب کنند.",
+          "ipa": "/ˈdiːtʊr/",
+          "tip": "«detour» یعنی مسیر انحرافی یا جایگزین.",
+          "keyWords": [
+            "advised",
+            "detour"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Crews expect the stalled vehicle to be towed away within twenty minutes.",
+          "persian": "نیروها انتظار دارند خودروی متوقف‌شده ظرف بیست دقیقه یدک کشیده شود.",
+          "ipa": "/toʊd/",
+          "tip": "«stalled» یعنی خاموش و گیرکرده وسط راه.",
+          "keyWords": [
+            "stalled vehicle",
+            "towed away"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Good news on the weather: clouds should clear up by early afternoon.",
+          "persian": "خبر خوب درباره هوا: ابرها باید تا اوایل بعدازظهر کنار بروند.",
+          "ipa": "/klɪr ʌp/",
+          "tip": "«clear up» برای صاف شدن هوا.",
+          "keyWords": [
+            "clear up",
+            "afternoon"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Highs will reach seventy-two degrees with a pleasant breeze off the bay.",
+          "persian": "حداکثر دما به هفتادودو درجه فارنهایت می‌رسد با نسیمی دلپذیر از سمت خلیج.",
+          "ipa": "/briːz/",
+          "tip": "در گزارش‌های آمریکایی دما به فارنهایت گفته می‌شود.",
+          "keyWords": [
+            "degrees",
+            "breeze"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "We'll be back in fifteen minutes with your next commuter update.",
+          "persian": "پانزده دقیقه دیگر با گزارش بعدی رفت‌وآمد برمی‌گردیم.",
+          "ipa": "/kəˈmjuːtər/",
+          "tip": "«commuter» یعنی فردی که روزانه بین خانه و کار رفت‌وآمد می‌کند.",
+          "keyWords": [
+            "fifteen minutes",
+            "commuter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_automated_phone_menu",
+      "title": "TOEIC: Automated phone menu",
+      "titlePersian": "توئیک: منوی صوتی تلفن گویا",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "درک سریع و دقیق گزینه‌های تلفن گویا برای بخش صورتحساب، پشتیبانی فنی و ساعات کاری.",
+      "culturalTipPersian": "در منوهای صوتی فعل «press» (فشار دادن کلید) و ساختار «for X, press Y» همیشه تکرار می‌شود.",
+      "lines": [
+        {
+          "speaker": "Recording",
+          "english": "Thank you for calling Northstar Internet Support.",
+          "persian": "ممنون که با پشتیبانی اینترنت نورث‌استار تماس گرفتید.",
+          "ipa": "/səˈpɔːrt/",
+          "tip": "پیام خوش‌آمدگویی استاندارد سیستم تلفن گویا.",
+          "keyWords": [
+            "calling",
+            "Support"
+          ]
+        },
+        {
+          "speaker": "Recording",
+          "english": "Please listen carefully, as our menu options have recently changed.",
+          "persian": "لطفاً با دقت گوش دهید، چون گزینه‌های منوی ما اخیراً تغییر کرده‌اند.",
+          "ipa": "/ˈɔːpʃənz/",
+          "tip": "هشدار رایج برای توجه بیشتر شنونده.",
+          "keyWords": [
+            "listen carefully",
+            "menu options"
+          ]
+        },
+        {
+          "speaker": "Recording",
+          "english": "For billing questions or to make a payment, press one.",
+          "persian": "برای سؤالات صورتحساب یا پرداخت، کلید یک را فشار دهید.",
+          "ipa": "/ˈbɪlɪŋ/",
+          "tip": "«billing» یعنی امور قبض و پرداخت.",
+          "keyWords": [
+            "billing",
+            "press one"
+          ]
+        },
+        {
+          "speaker": "Recording",
+          "english": "For technical assistance with your router or Wi-Fi speed, press two.",
+          "persian": "برای پشتیبانی فنی مودم یا سرعت وای‌فای، کلید دو را فشار دهید.",
+          "ipa": "/ˈtɛknɪkəl/",
+          "tip": "تکیه روی هجای اول «TECH-ni-cal».",
+          "keyWords": [
+            "technical assistance",
+            "press two"
+          ]
+        },
+        {
+          "speaker": "Recording",
+          "english": "To schedule an installation appointment, press three.",
+          "persian": "برای رزرو وقت نصب و راه‌اندازی، کلید سه را فشار دهید.",
+          "ipa": "/ˌɪnstəˈleɪʃən/",
+          "tip": "«installation» یعنی نصب تجهیز یا سرویس.",
+          "keyWords": [
+            "installation",
+            "press three"
+          ]
+        },
+        {
+          "speaker": "Recording",
+          "english": "Our live agents are available Monday through Friday from eight to six.",
+          "persian": "کارشناسان ما دوشنبه تا جمعه از ساعت هشت تا شش در دسترس‌اند.",
+          "ipa": "/ˈeɪdʒənts/",
+          "tip": "«live agents» یعنی اپراتور انسانی (نه ربات).",
+          "keyWords": [
+            "live agents",
+            "Monday through Friday"
+          ]
+        },
+        {
+          "speaker": "Recording",
+          "english": "For faster service, please have your eight-digit account number ready.",
+          "persian": "برای دریافت خدمات سریع‌تر، لطفاً شماره حساب هشت‌رقمی خود را آماده داشته باشید.",
+          "ipa": "/ˈdɪdʒɪt/",
+          "tip": "«digit» یعنی رقم عددی.",
+          "keyWords": [
+            "eight-digit",
+            "account number"
+          ]
+        },
+        {
+          "speaker": "Recording",
+          "english": "To repeat this menu, press the star key at any time.",
+          "persian": "برای تکرار این منو، هر زمان خواستید کلید ستاره را فشار دهید.",
+          "ipa": "/stɑːr kiː/",
+          "tip": "«star key» همان کلید * روی تلفن است.",
+          "keyWords": [
+            "repeat",
+            "star key"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_new_employee_orientation",
+      "title": "TOEIC: Employee orientation",
+      "titlePersian": "توئیک: جلسه معارفه کارمندان جدید",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "آشنایی با کارت تردد، ساعت ناهار، سیستم منابع انسانی و قوانین دورکاری در روز اول شرکت.",
+      "culturalTipPersian": "اصطلاح «onboarding» و «orientation» هر دو برای فرآیند خوش‌آمدگویی و آموزش کارمندان جدید به کار می‌روند.",
+      "lines": [
+        {
+          "speaker": "HR Lead",
+          "english": "Welcome aboard, everyone! We're delighted you're joining our team today.",
+          "persian": "همگی خوش آمدید! بسیار خرسندیم که امروز به تیم ما می‌پیوندید.",
+          "ipa": "/ˈwɛlkəm əˈbɔːd/",
+          "tip": "«welcome aboard» عبارت گرم برای خوش‌آمدگویی به همکار جدید.",
+          "keyWords": [
+            "Welcome aboard",
+            "joining"
+          ]
+        },
+        {
+          "speaker": "HR Lead",
+          "english": "Before noon, IT will distribute your laptops and security access badges.",
+          "persian": "پیش از ظهر، واحد فناوری اطلاعات لپ‌تاپ‌ها و کارت‌های ورود امنیتی شما را تحویل می‌دهد.",
+          "ipa": "/dɪˈstrɪbjuːt/",
+          "tip": "«distribute» یعنی توزیع و تحویل دادن.",
+          "keyWords": [
+            "distribute",
+            "access badges"
+          ]
+        },
+        {
+          "speaker": "HR Lead",
+          "english": "Please remember your badge opens the side lift and the bike locker.",
+          "persian": "لطفاً به یاد داشته باشید کارت شما آسانسور کناری و پارکینگ دوچرخه را باز می‌کند.",
+          "ipa": "/lɪft/",
+          "tip": "در بریتانیا «lift» و در آمریکا «elevator».",
+          "keyWords": [
+            "side lift",
+            "bike locker"
+          ]
+        },
+        {
+          "speaker": "HR Lead",
+          "english": "This afternoon, we'll complete a quick tour of the HR benefits portal.",
+          "persian": "امروز بعدازظهر یک معرفی کوتاه از سامانه مزایای منابع انسانی خواهیم داشت.",
+          "ipa": "/ˈbɛnɪfɪts/",
+          "tip": "«benefits» شامل بیمه، مرخصی و مزایای شغلی است.",
+          "keyWords": [
+            "benefits portal",
+            "quick tour"
+          ]
+        },
+        {
+          "speaker": "HR Lead",
+          "english": "Flexible hours begin after your first month, once training wraps up.",
+          "persian": "ساعات کاری منعطف بعد از ماه اول و پس از پایان دوره آموزشی آغاز می‌شود.",
+          "ipa": "/ˈflɛksɪbəl ˈaʊəz/",
+          "tip": "درک شرط زمانی («after your first month») بسیار مهم است.",
+          "keyWords": [
+            "Flexible hours",
+            "wraps up"
+          ]
+        },
+        {
+          "speaker": "HR Lead",
+          "english": "You're welcome to take lunch anywhere between twelve and two p.m.",
+          "persian": "می‌توانید هر زمانی بین دوازده تا دو بعدازظهر ناهار بخورید.",
+          "ipa": "/bɪˈtwiːn/",
+          "tip": "«be welcome to» یعنی با خیال راحت آزاد باشید که...",
+          "keyWords": [
+            "take lunch",
+            "twelve and two"
+          ]
+        },
+        {
+          "speaker": "HR Lead",
+          "english": "Each newcomer has been paired with a buddy for your first four weeks.",
+          "persian": "هر تازه‌وارد برای چهار هفته اول با یک همراه راهنما هماهنگ شده است.",
+          "ipa": "/ˈbʌdi/",
+          "tip": "«buddy system» روش مرسوم شرکت‌ها برای کمک به همکار جدید.",
+          "keyWords": [
+            "paired with",
+            "buddy"
+          ]
+        },
+        {
+          "speaker": "HR Lead",
+          "english": "If you need anything at all, drop by room 210—our door is always open.",
+          "persian": "اگر به هر چیزی نیاز داشتید سری به اتاق ۲۱۰ بزنید؛ در ما همیشه باز است.",
+          "ipa": "/drɒp baɪ/",
+          "tip": "«drop by» یعنی سر زدن کوتاه و صمیمی.",
+          "keyWords": [
+            "drop by",
+            "always open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_product_launch_briefing",
+      "title": "TOEIC: Product launch briefing",
+      "titlePersian": "توئیک: جلسه رونمایی محصول جدید",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "معرفی کوتاه و هیجان‌انگیز یک محصول جدید برای تیم فروش و بازاریابی پیش از عرضه عمومی.",
+      "culturalTipPersian": "در جلسات رونمایی به تفاوت تاریخ «pre-order» (پیش‌فروش) و «general release» (عرضه عمومی) دقت کنید.",
+      "lines": [
+        {
+          "speaker": "Director",
+          "english": "Team, thank you for jumping on this morning's product launch briefing.",
+          "persian": "تیم عزیز، ممنون که در جلسه کوتاه امروز برای رونمایی محصول حاضر شدید.",
+          "ipa": "/ˈlɔːntʃ/",
+          "tip": "«product launch» یعنی عرضه رسمی محصول جدید.",
+          "keyWords": [
+            "launch briefing",
+            "jumping on"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Our new smart thermostat officially ships to retail partners on May twelfth.",
+          "persian": "ترموستات هوشمند جدید ما رسماً دوازدهم مه به همکاران خرده‌فروش ارسال می‌شود.",
+          "ipa": "/ˈθɜːrməstæt/",
+          "tip": "«retail partners» یعنی فروشگاه‌ها و توزیع‌کنندگان.",
+          "keyWords": [
+            "officially ships",
+            "May twelfth"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Pre-orders go live on our website one week earlier, on May fifth.",
+          "persian": "پیش‌فروش‌ها یک هفته زودتر، پنجم مه، روی وب‌سایت ما فعال می‌شوند.",
+          "ipa": "/priː ˈɔːrdərz/",
+          "tip": "«go live» یعنی فعال شدن و در دسترس عموم قرار گرفتن.",
+          "keyWords": [
+            "Pre-orders",
+            "go live"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "The standout upgrade is a twenty percent drop in home heating costs.",
+          "persian": "ارتقای برجسته محصول کاهش بیست درصدی هزینه گرمایش خانه است.",
+          "ipa": "/ˈstændaʊt/",
+          "tip": "«standout» یعنی متمایز و چشمگیر.",
+          "keyWords": [
+            "standout upgrade",
+            "heating costs"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Marketing will share refreshed brochure PDFs by end of day tomorrow.",
+          "persian": "واحد بازاریابی فایل‌های PDF بروشور جدید را تا پایان فردا به اشتراک می‌گذارد.",
+          "ipa": "/rɪˈfrɛʃt/",
+          "tip": "«by end of day» یکی از رایج‌ترین مهلت‌های کاری.",
+          "keyWords": [
+            "refreshed",
+            "end of day"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Please flag any common customer questions in the shared spreadsheet.",
+          "persian": "لطفاً هر سؤال رایج مشتریان را در جدول مشترک علامت بزنید.",
+          "ipa": "/ˈsprɛdʃiːt/",
+          "tip": "«flag» یعنی برجسته و گزارش کردن یک مورد مهم.",
+          "keyWords": [
+            "flag",
+            "spreadsheet"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Support staff will hold two live Q&A drills later this week.",
+          "persian": "تیم پشتیبانی اواخر این هفته دو تمرین زنده پرسش‌وپاسخ برگزار خواهد کرد.",
+          "ipa": "/drɪlz/",
+          "tip": "«drill» یعنی تمرین شبیه‌سازی‌شده برای آمادگی.",
+          "keyWords": [
+            "Q&A drills",
+            "later this week"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Let's make this our smoothest rollout yet—great work everyone!",
+          "persian": "بیایید این را روان‌ترین عرضه تا امروزمان کنیم؛ خسته نباشید همگی!",
+          "ipa": "/ˈroʊlaʊt/",
+          "tip": "«rollout» یعنی عرضه و استقرار مرحله‌ای محصول.",
+          "keyWords": [
+            "smoothest",
+            "rollout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_health_safety_briefing",
+      "title": "TOEIC: Health & safety briefing",
+      "titlePersian": "توئیک: نکات ایمنی محیط کار",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "آموزش سریع ایمنی انبار و دفتر شامل خروجی اضطراری، کفش ایمنی و محل جعبه کمک‌های اولیه.",
+      "culturalTipPersian": "فعل‌های الزامی «must»، «are required to» و «remain clear» امضای متن‌های ایمنی هستند.",
+      "lines": [
+        {
+          "speaker": "Officer",
+          "english": "Before entering the workshop floor, let's review three essential safety rules.",
+          "persian": "قبل از ورود به محوطه کارگاه، بیایید سه قانون ضروری ایمنی را مرور کنیم.",
+          "ipa": "/ɪˈsɛnʃəl/",
+          "tip": "تکیه روی هجای دوم «es-SEN-tial».",
+          "keyWords": [
+            "workshop",
+            "safety rules"
+          ]
+        },
+        {
+          "speaker": "Officer",
+          "english": "First, closed-toe footwear and high-visibility vests are required at all times.",
+          "persian": "اول اینکه کفش جلوبسته و جلیقه شبرنگ همیشه الزامی هستند.",
+          "ipa": "/ˌhaɪ vɪzɪˈbɪləti/",
+          "tip": "«high-visibility vest» جلیقه شب‌نما برای دیده شدن.",
+          "keyWords": [
+            "closed-toe",
+            "required"
+          ]
+        },
+        {
+          "speaker": "Officer",
+          "english": "Please keep marked yellow walkways completely clear of boxes and cables.",
+          "persian": "لطفاً مسیرهای زردرنگ علامت‌گذاری‌شده را کاملاً از جعبه و کابل خالی نگه دارید.",
+          "ipa": "/ˈwɔːkweɪz/",
+          "tip": "«walkway» یعنی راهروی عبور ایمن.",
+          "keyWords": [
+            "yellow walkways",
+            "completely clear"
+          ]
+        },
+        {
+          "speaker": "Officer",
+          "english": "Our first-aid cabinet is mounted beside the drinking fountain near Bay 2.",
+          "persian": "کابینت کمک‌های اولیه کنار آب‌خوری نزدیک بخش ۲ نصب شده است.",
+          "ipa": "/ˈfɜːst eɪd/",
+          "tip": "«first-aid» کمک‌های اولیه پزشکی.",
+          "keyWords": [
+            "first-aid",
+            "Bay 2"
+          ]
+        },
+        {
+          "speaker": "Officer",
+          "english": "If a fire alarm sounds, leave tools behind and exit calmly via the east stairs.",
+          "persian": "اگر آژیر حریق به صدا درآمد، ابزارها را رها کنید و آرام از پله‌های شرقی خارج شوید.",
+          "ipa": "/əˈlɑːm/",
+          "tip": "در بریتانیایی حرف «r» در «alarm» تلفظ نمی‌شود.",
+          "keyWords": [
+            "fire alarm",
+            "east stairs"
+          ]
+        },
+        {
+          "speaker": "Officer",
+          "english": "Never use lifts during an evacuation drill or real emergency.",
+          "persian": "در تمرین تخلیه یا وضعیت اضطراری واقعی هرگز از آسانسور استفاده نکنید.",
+          "ipa": "/ɪˌvækjʊˈeɪʃən/",
+          "tip": "«evacuation» یعنی تخلیه اضطراری ساختمان.",
+          "keyWords": [
+            "Never use",
+            "evacuation"
+          ]
+        },
+        {
+          "speaker": "Officer",
+          "english": "Everyone gathers at the green assembly sign across the car park.",
+          "persian": "همه کنار تابلوی سبز محل تجمع روبه‌روی پارکینگ جمع می‌شوند.",
+          "ipa": "/əˈsɛmbli saɪn/",
+          "tip": "«assembly point/sign» محل امن تجمع.",
+          "keyWords": [
+            "assembly sign",
+            "car park"
+          ]
+        },
+        {
+          "speaker": "Officer",
+          "english": "Report any spill or damaged cord right away—prevention keeps us safe.",
+          "persian": "هرگونه ریخت‌وپاش یا سیم آسیب‌دیده را فوراً گزارش دهید؛ پیشگیری ما را ایمن نگه می‌دارد.",
+          "ipa": "/prɪˈvɛnʃən/",
+          "tip": "پایان دقیق و مسئولانه.",
+          "keyWords": [
+            "spill",
+            "prevention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_museum_tour",
+      "title": "TOEIC: Short museum tour",
+      "titlePersian": "توئیک: توضیح کوتاه سالن هنر",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "معرفی یک گالری مجسمه‌سازی، نکات صوت‌راهنما و ساعت پایان بازدید ویژه عصرانه.",
+      "culturalTipPersian": "با فعل‌های زمان حال استمراری («is currently displaying») برای نمایشگاه‌های موقت آشنا شوید.",
+      "lines": [
+        {
+          "speaker": "Docent",
+          "english": "Welcome to Gallery Four, where we're currently showcasing modern glass art.",
+          "persian": "به گالری چهار خوش آمدید، جایی که اکنون هنر شیشه‌ای مدرن را به نمایش گذاشته‌ایم.",
+          "ipa": "/ˈʃəʊkeɪsɪŋ/",
+          "tip": "«showcase» یعنی به نمایش گذاشتن آثار ارزشمند.",
+          "keyWords": [
+            "Gallery Four",
+            "showcasing"
+          ]
+        },
+        {
+          "speaker": "Docent",
+          "english": "Every sculpture in this wing was crafted without electric molds.",
+          "persian": "هر مجسمه در این بخش بدون قالب‌های برقی ساخته شده است.",
+          "ipa": "/ˈskʌlptʃə/",
+          "tip": "تلفظ «sculp-ture» بدون حرف اضافه.",
+          "keyWords": [
+            "sculpture",
+            "crafted"
+          ]
+        },
+        {
+          "speaker": "Docent",
+          "english": "Free audio guides are available in six languages at the entrance desk.",
+          "persian": "راهنماهای صوتی رایگان به شش زبان در میز ورودی در دسترس‌اند.",
+          "ipa": "/ˈɔːdiəʊ ɡaɪdz/",
+          "tip": "«audio guide» دستگاه راهنمای صوتی موزه.",
+          "keyWords": [
+            "audio guides",
+            "six languages"
+          ]
+        },
+        {
+          "speaker": "Docent",
+          "english": "Please avoid leaning over the rope barriers to protect delicate pieces.",
+          "persian": "لطفاً برای محافظت از آثار ظریف از خم شدن روی طناب‌های حائل خودداری کنید.",
+          "ipa": "/ˈdɛlɪkət/",
+          "tip": "«delicate» یعنی شکننده و ظریف.",
+          "keyWords": [
+            "barriers",
+            "delicate"
+          ]
+        },
+        {
+          "speaker": "Docent",
+          "english": "Our artist-in-residence will give a ten-minute blowing demo at two thirty.",
+          "persian": "هنرمند مقیم ما ساعت دو و نیم یک اجرای ده دقیقه‌ای شیشه‌گری خواهد داشت.",
+          "ipa": "/ˈdɛməʊ/",
+          "tip": "«demo» کوتاه‌شده demonstration.",
+          "keyWords": [
+            "demo",
+            "two thirty"
+          ]
+        },
+        {
+          "speaker": "Docent",
+          "english": "Feel free to sketch in pencil—ink pens and watercolors aren't permitted inside.",
+          "persian": "با خیال راحت با مداد طراحی کنید؛ خودکار و آبرنگ داخل سالن مجاز نیست.",
+          "ipa": "/skɛtʃ/",
+          "tip": "نکته مهم قوانین موزه.",
+          "keyWords": [
+            "sketch",
+            "permitted"
+          ]
+        },
+        {
+          "speaker": "Docent",
+          "english": "Tonight is our late-night opening, so galleries remain open until nine.",
+          "persian": "امشب شب بازدید طولانی است، بنابراین گالری‌ها تا ساعت نه باز می‌مانند.",
+          "ipa": "/ˈəʊpənɪŋ/",
+          "tip": "«late-night opening» باز ماندن تا دیروقت.",
+          "keyWords": [
+            "late-night",
+            "until nine"
+          ]
+        },
+        {
+          "speaker": "Docent",
+          "english": "Let's move quietly into the courtyard gallery to see our centerpiece.",
+          "persian": "بیایید آرام وارد گالری حیاط شویم تا اثر اصلی را ببینیم.",
+          "ipa": "/ˈsɛntəpiːs/",
+          "tip": "«centerpiece» یعنی شاخص‌ترین اثر نمایشگاه.",
+          "keyWords": [
+            "courtyard",
+            "centerpiece"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_seminar_introduction",
+      "title": "TOEIC: Seminar introduction",
+      "titlePersian": "توئیک: معرفی سخنران سمینار",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "معرفی حرفه‌ای سوابق یک سخنران مهمان پیش از شروع کارگاه آموزشی و اعلام زمان پرسش‌وپاسخ.",
+      "culturalTipPersian": "در معرفی سخنران، ترکیب‌هایی مثل «holds a degree in»، «specializes in» و «please join me in welcoming» کلاسیک هستند.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "english": "Good afternoon, and thank you for joining today's leadership seminar.",
+          "persian": "عصر بخیر و ممنون که در سمینار امروز درباره رهبری شرکت کردید.",
+          "ipa": "/ˈsɛmɪnɑːr/",
+          "tip": "شروع رسمی و گرم.",
+          "keyWords": [
+            "Good afternoon",
+            "seminar"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Our guest speaker brings over fifteen years of experience in global logistics.",
+          "persian": "سخنران مهمان ما بیش از پانزده سال تجربه در لجستیک جهانی دارد.",
+          "ipa": "/ləˈdʒɪstɪks/",
+          "tip": "تکیه روی «GIS» در «lo-GIS-tics».",
+          "keyWords": [
+            "experience",
+            "logistics"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Before founding her own consultancy, Dr. Kim led operations across three continents.",
+          "persian": "پیش از تأسیس شرکت مشاوره خود، دکتر کیم عملیات را در سه قاره رهبری کرد.",
+          "ipa": "/kənˈsʌltənsi/",
+          "tip": "«consultancy» یعنی شرکت مشاوره تخصصی.",
+          "keyWords": [
+            "consultancy",
+            "continents"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Her bestselling book explores how small teams build lasting trust.",
+          "persian": "کتاب پرفروش او بررسی می‌کند که تیم‌های کوچک چطور اعتماد پایدار می‌سازند.",
+          "ipa": "/ˌbɛstˈsɛlɪŋ/",
+          "tip": "معرفی اثر معتبر برای افزایش اعتبار سخنران.",
+          "keyWords": [
+            "bestselling",
+            "lasting trust"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Today, she'll share three practical frameworks you can apply Monday morning.",
+          "persian": "امروز او سه چارچوب عملی را به اشتراک می‌گذارد که می‌توانید دوشنبه صبح به کار ببندید.",
+          "ipa": "/ˈfreɪmwɜːrks/",
+          "tip": "«frameworks» یعنی الگوهای ساختاریافته کاری.",
+          "keyWords": [
+            "frameworks",
+            "apply"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Slides and worksheets will be emailed to all registered attendees afterward.",
+          "persian": "اسلایدها و کاربرگ‌ها پس از جلسه به تمام شرکت‌کنندگان ثبت‌نام‌شده ایمیل می‌شود.",
+          "ipa": "/əˈtɛndiːz/",
+          "tip": "«attendees» یعنی حاضران در سمینار.",
+          "keyWords": [
+            "worksheets",
+            "attendees"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "We've saved the final fifteen minutes for live audience questions.",
+          "persian": "پانزده دقیقه پایانی را برای سؤالات زنده حاضران نگه داشته‌ایم.",
+          "ipa": "/ˈɔːdiəns/",
+          "tip": "اعلام بخش Q&A.",
+          "keyWords": [
+            "final fifteen",
+            "questions"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Please join me in giving a warm welcome to Dr. Hannah Kim.",
+          "persian": "لطفاً با من همراه شوید و به دکتر هانا کیم خوش‌آمد گرم بگویید.",
+          "ipa": "/wɔːrm ˈwɛlkəm/",
+          "tip": "بهترین عبارت رسمی برای دعوت سخنران به صحنه.",
+          "keyWords": [
+            "join me",
+            "warm welcome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_short_talks_toeic_public_transit_announcement",
+      "title": "TOEIC: Transit announcement",
+      "titlePersian": "توئیک: اطلاعیه مترو و قطار",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening Short Talks",
+      "descriptionPersian": "اطلاعیه روزانه ایستگاه قطار درباره تغییر سکو، تعمیرات آخر هفته و اتوبوس جایگزین.",
+      "culturalTipPersian": "در اطلاعیه‌های قطار واژه‌های «platform» (سکو)، «terminates at» (پایان خط) و «replacement bus» کلیدی هستند.",
+      "lines": [
+        {
+          "speaker": "Announcer",
+          "english": "Good morning. The eight fifteen train to Manchester is now approaching.",
+          "persian": "صبح بخیر. قطار ساعت هشت و پانزده به مقصد منچستر در حال نزدیک شدن است.",
+          "ipa": "/əˈprəʊtʃɪŋ/",
+          "tip": "«approaching» یعنی در حال رسیدن به سکو.",
+          "keyWords": [
+            "approaching",
+            "train"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Please stand well back behind the yellow line on platform four.",
+          "persian": "لطفاً کاملاً پشت خط زرد روی سکوی چهار بایستید.",
+          "ipa": "/ˈplætfɔːm/",
+          "tip": "توصیه ایمنی استاندارد ایستگاه‌ها.",
+          "keyWords": [
+            "yellow line",
+            "platform four"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Due to track repairs, this service will terminate early at Stockport.",
+          "persian": "به دلیل تعمیرات ریل، این قطار زودتر در استاک‌پورت متوقف خواهد شد.",
+          "ipa": "/ˈtɜːmɪneɪt/",
+          "tip": "«terminate» در حمل‌ونقل یعنی پایان مسیر سرویس.",
+          "keyWords": [
+            "track repairs",
+            "terminate"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Passengers continuing onward should transfer to the replacement bus outside.",
+          "persian": "مسافرانی که ادامه مسیر می‌دهند باید بیرون ایستگاه سوار اتوبوس جایگزین شوند.",
+          "ipa": "/rɪˈpleɪsmənt/",
+          "tip": "«replacement bus» اتوبوسی که جای قطار تعطیل کار می‌کند.",
+          "keyWords": [
+            "transfer",
+            "replacement bus"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Your valid rail ticket will be accepted on all shuttle coaches.",
+          "persian": "بلیت معتبر قطار شما در تمام اتوبوس‌های شاتل پذیرفته خواهد شد.",
+          "ipa": "/ˈvælɪd/",
+          "tip": "«valid» یعنی دارای اعتبار زمانی و قانونی.",
+          "keyWords": [
+            "valid rail ticket",
+            "accepted"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Quiet carriages are located at the front of the train—cars A and B.",
+          "persian": "واگن‌های ساکت در جلوی قطار یعنی واگن‌های A و B قرار دارند.",
+          "ipa": "/ˈkærɪdʒɪz/",
+          "tip": "در بریتانیا «carriages» و در آمریکا «cars».",
+          "keyWords": [
+            "Quiet carriages",
+            "front"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "Please keep personal belongings with you and clear the doorways swiftly.",
+          "persian": "لطفاً وسایل شخصی‌تان را نزد خود نگه دارید و درها را سریع خالی کنید.",
+          "ipa": "/ˈswɪftli/",
+          "tip": "«swiftly» یعنی به‌سرعت و روان.",
+          "keyWords": [
+            "belongings",
+            "swiftly"
+          ]
+        },
+        {
+          "speaker": "Announcer",
+          "english": "We apologize for the delay and wish you a safe journey.",
+          "persian": "بابت تأخیر پوزش می‌طلبیم و سفر امنی برایتان آرزو می‌کنیم.",
+          "ipa": "/ˈdʒɜːni/",
+          "tip": "پایان رسمی اطلاعیه‌های راه‌آهن بریتانیا.",
+          "keyWords": [
+            "delay",
+            "safe journey"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_describe_a_photo_office",
+      "title": "TOEIC Speaking: Describe office photo",
+      "titlePersian": "توئیک اسپیکینگ: توصیف عکس دفتر کار",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "تمرین توصیف منظم یک عکس محیط اداری از نمای کلی تا جزئیات پس‌زمینه در ۴۵ ثانیه.",
+      "culturalTipPersian": "در توصیف عکس توئیک همیشه از این الگو بروید: نمای کلی → افراد وسط → جزئیات کنار و پس‌زمینه → حدس منطقی فضا.",
+      "lines": [
+        {
+          "speaker": "Candidate",
+          "english": "This photograph shows a bright, modern office during a small team meeting.",
+          "persian": "این عکس یک دفتر روشن و مدرن را حین یک جلسه کوچک تیمی نشان می‌دهد.",
+          "ipa": "/ˈfoʊtəɡræf/",
+          "tip": "شروع شفاف و دقیق برای امتیاز بالا.",
+          "keyWords": [
+            "bright, modern",
+            "team meeting"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "In the center, three colleagues are gathered around a wooden conference table.",
+          "persian": "در مرکز، سه همکار دور یک میز کنفرانس چوبی جمع شده‌اند.",
+          "ipa": "/ˈkɑːliːɡz/",
+          "tip": "«In the center» شنونده را سریع هدایت می‌کند.",
+          "keyWords": [
+            "In the center",
+            "colleagues"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "The woman on the left is pointing at a chart on her open laptop.",
+          "persian": "خانم سمت چپ به یک نمودار روی لپ‌تاپ بازش اشاره می‌کند.",
+          "ipa": "/ˈpɔɪntɪŋ/",
+          "tip": "استفاده درست از زمان حال استمراری برای اعمال داخل عکس.",
+          "keyWords": [
+            "on the left",
+            "pointing at"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Next to her, a man in a navy sweater is jotting down notes in a notebook.",
+          "persian": "کنارش مردی با پلیور سرمه‌ای در حال یادداشت برداشتن در دفترچه است.",
+          "ipa": "/ˈdʒɑːtɪŋ daʊn/",
+          "tip": "«jot down» یعنی یادداشت سریع برداشتن.",
+          "keyWords": [
+            "navy sweater",
+            "jotting down"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "On the right, another teammate leans forward, listening closely with a smile.",
+          "persian": "سمت راست، هم‌تیمی دیگری با لبخند کمی به جلو خم شده و با دقت گوش می‌دهد.",
+          "ipa": "/liːnz ˈfɔːrwərd/",
+          "tip": "توصیف زبان بدن امتیاز جزئیات را بالا می‌برد.",
+          "keyWords": [
+            "leans forward",
+            "listening closely"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Scattered across the table are coffee mugs, printed slides, and a tablet.",
+          "persian": "روی میز ماگ‌های قهوه، اسلایدهای چاپی و یک تبلت پراکنده شده است.",
+          "ipa": "/ˈskætərd/",
+          "tip": "«scattered» یعنی به‌طور غیرمنظم روی سطح قرار گرفته.",
+          "keyWords": [
+            "Scattered",
+            "mugs"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "In the background, tall glass windows let in plenty of natural daylight.",
+          "persian": "در پس‌زمینه، پنجره‌های شیشه‌ای بلند نور طبیعی فراوانی را به داخل می‌آورند.",
+          "ipa": "/ˈbækɡraʊnd/",
+          "tip": "پوشش دادن پس‌زمینه نشانه ساختار حرفه‌ای است.",
+          "keyWords": [
+            "In the background",
+            "daylight"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Overall, the atmosphere feels focused, friendly, and collaborative.",
+          "persian": "در کل فضا متمرکز، دوستانه و همراه با همکاری به نظر می‌رسد.",
+          "ipa": "/kəˈlæbərətɪv/",
+          "tip": "جمع‌بندی یک‌جمله‌ای بسیار هوشمندانه.",
+          "keyWords": [
+            "Overall",
+            "collaborative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_read_aloud_announcement",
+      "title": "TOEIC Speaking: Read aloud notice",
+      "titlePersian": "توئیک اسپیکینگ: روخوانی اطلاعیه رسمی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Pronunciation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "تمرین آهنگ جمله، مکث‌های منطقی و تلفظ روشن در بخش روخوانی متن (Read Aloud) آزمون توئیک.",
+      "culturalTipPersian": "در روخوانی روی اسم‌ها، اعداد و فعل‌های اصلی تکیه بگذارید و در کاماها مکث کوتاه نیم‌ثانیه‌ای داشته باشید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Good afternoon, valued members of Greenway Fitness Club.",
+          "persian": "عصر بخیر، اعضای ارزشمند باشگاه ورزشی گرین‌وی.",
+          "ipa": "/ˈvæljuːd/",
+          "tip": "در شروع اطلاعیه صدایتان را گرم و شفاف بالا بیاورید.",
+          "keyWords": [
+            "valued members",
+            "Fitness"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Starting next Monday, our main swimming pool will undergo routine maintenance.",
+          "persian": "از دوشنبه آینده، استخر اصلی ما تحت تعمیرات دوره‌ای قرار می‌گیرد.",
+          "ipa": "/ˌʌndərˈɡoʊ/",
+          "tip": "بعد از «Monday» مکث کوتاه کنید.",
+          "keyWords": [
+            "undergo",
+            "maintenance"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "During this five-day period, lap swimming will be temporarily unavailable.",
+          "persian": "در این بازه پنج‌روزه، شنای آزاد موقتاً در دسترس نخواهد بود.",
+          "ipa": "/ˌtɛmpəˈrɛrəli/",
+          "tip": "تکیه روی هجای سوم «tem-po-RA-ri-ly».",
+          "keyWords": [
+            "five-day",
+            "temporarily"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "However, our sauna, yoga studios, and cardio floor remain fully open.",
+          "persian": "با این حال، سونا، استودیوهای یوگا و سالن هوازی کاملاً باز می‌مانند.",
+          "ipa": "/ˈkɑːrdioʊ/",
+          "tip": "لحن فهرست‌وار: روی هر بخش کمی بالا بروید و در آخر پایین بیایید.",
+          "keyWords": [
+            "However",
+            "fully open"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Morning water-aerobics classes are canceled, and affected members receive free passes.",
+          "persian": "کلاس‌های ایروبیک آبی صبح لغو می‌شوند و اعضای متأثر کارت هدیه رایگان می‌گیرند.",
+          "ipa": "/ˈkænsəld/",
+          "tip": "توجه به تلفظ روشن «canceled» و «passes».",
+          "keyWords": [
+            "canceled",
+            "free passes"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We expect the freshly heated pool to reopen sharply at six a.m. Saturday.",
+          "persian": "انتظار داریم استخر تازه‌گرم‌شده دقیقاً ساعت شش صبح شنبه بازگشایی شود.",
+          "ipa": "/ˌriːˈoʊpən/",
+          "tip": "روی زمان دقیق «six a.m. Saturday» تکیه بگذارید.",
+          "keyWords": [
+            "reopen",
+            "six a.m."
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Updated schedules are posted at the front desk and inside our mobile app.",
+          "persian": "برنامه‌های به‌روزرسانی‌شده در میز پذیرش و داخل اپلیکیشن موبایل درج شده‌اند.",
+          "ipa": "/ˈpoʊstɪd/",
+          "tip": "صدای پیوسته در «front desk and».",
+          "keyWords": [
+            "Updated schedules",
+            "mobile app"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Thank you for your understanding as we improve your club experience.",
+          "persian": "ممنون از درک شما در حالی که تجربه باشگاهتان را بهتر می‌کنیم.",
+          "ipa": "/ˌʌndərˈstændɪŋ/",
+          "tip": "پایان با آهنگ نزولی و مطمئن.",
+          "keyWords": [
+            "understanding",
+            "experience"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_respond_to_questions_survey",
+      "title": "TOEIC Speaking: Survey questions",
+      "titlePersian": "توئیک اسپیکینگ: پاسخ به سؤالات نظرسنجی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "پاسخ‌های کوتاه، مستقیم و مستدل به سؤالات تلفنی درباره عادت‌های خرید یا استفاده از خدمات.",
+      "culturalTipPersian": "در این بخش توئیک فقط ۱۵ تا ۳۰ ثانیه فرصت دارید؛ مستقیم جواب بدهید و فوراً یک دلیل کوتاه بیاورید.",
+      "lines": [
+        {
+          "speaker": "Interviewer",
+          "english": "How often do you use public transit during a typical work week?",
+          "persian": "در یک هفته کاری معمولی چند بار از حمل‌ونقل عمومی استفاده می‌کنید؟",
+          "ipa": "/ˈpʌblɪk ˈtrænzɪt/",
+          "tip": "سؤال کوتاه نظرسنجی درباره بسامد استفاده.",
+          "keyWords": [
+            "How often",
+            "public transit"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I take the subway about four days a week to avoid rush-hour traffic.",
+          "persian": "حدود چهار روز در هفته با مترو می‌روم تا از ترافیک ساعت شلوغی دوری کنم.",
+          "ipa": "/ˈrʌʃ aʊər/",
+          "tip": "پاسخ مستقیم + دلیل کاربردی.",
+          "keyWords": [
+            "four days",
+            "rush-hour"
+          ]
+        },
+        {
+          "speaker": "Interviewer",
+          "english": "What do you consider the biggest benefit of taking the train?",
+          "persian": "بزرگ‌ترین مزیت سوار شدن به قطار را چه می‌دانید؟",
+          "ipa": "/ˈbɛnɪfɪt/",
+          "tip": "روی یک ویژگی اصلی تمرکز کنید.",
+          "keyWords": [
+            "biggest benefit",
+            "train"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Predictable travel times—plus I can read or catch up on emails.",
+          "persian": "زمان سفر قابل پیش‌بینی؛ به‌علاوه می‌توانم کتاب بخوانم یا ایمیل‌ها را مرور کنم.",
+          "ipa": "/prɪˈdɪktəbəl/",
+          "tip": "«predictable» یعنی قابل پیش‌بینی و مطمئن.",
+          "keyWords": [
+            "Predictable",
+            "emails"
+          ]
+        },
+        {
+          "speaker": "Interviewer",
+          "english": "What single improvement would make your commute much better?",
+          "persian": "کدام تغییر واحد رفت‌وآمدتان را خیلی بهتر می‌کند؟",
+          "ipa": "/ɪmˈpruːvmənt/",
+          "tip": "فقط یک پیشنهاد روشن و واقعی بدهید.",
+          "keyWords": [
+            "single improvement",
+            "commute"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "More frequent evening trains after eight p.m. would cut down my wait a lot.",
+          "persian": "قطارهای پرتکرارتر در عصر بعد از ساعت هشت انتظارم را خیلی کم می‌کند.",
+          "ipa": "/ˈfriːkwənt/",
+          "tip": "«more frequent» یعنی با فاصله زمانی کمتر.",
+          "keyWords": [
+            "frequent",
+            "evening trains"
+          ]
+        },
+        {
+          "speaker": "Interviewer",
+          "english": "Would you recommend this transit pass to a new coworker?",
+          "persian": "آیا این کارت حمل‌ونقل را به همکار جدید پیشنهاد می‌دهید؟",
+          "ipa": "/ˌrɛkəˈmɛnd/",
+          "tip": "پاسخ قطعی همراه با سود مالی.",
+          "keyWords": [
+            "recommend",
+            "transit pass"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Absolutely—the monthly pass saves almost thirty percent compared to single tickets.",
+          "persian": "قطعاً؛ کارت ماهانه در مقایسه با بلیت تک‌سفره حدود سی درصد صرفه‌جویی دارد.",
+          "ipa": "/kəmˈpɛrd tuː/",
+          "tip": "شروع محکم با «Absolutely».",
+          "keyWords": [
+            "monthly pass",
+            "thirty percent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_propose_a_solution",
+      "title": "TOEIC Speaking: Propose a solution",
+      "titlePersian": "توئیک اسپیکینگ: ارائه راه‌حل کاری",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "پاسخ حرفه‌ای ۶۰ ثانیه‌ای به پیام شکایت مشتری: همدلی، تشخیص مشکل و پیشنهاد راه‌حل فوری.",
+      "culturalTipPersian": "فرمول طلایی توئیک در Propose a Solution: معرفی ← تأیید مشکل + عذرخواهی ← ارائه ۲ اقدام عملی ← دعوت به پیگیری.",
+      "lines": [
+        {
+          "speaker": "Candidate",
+          "english": "Hello Ms. Park, this is Alex returning your call about the catering order.",
+          "persian": "سلام خانم پارک، الکس هستم و درباره سفارش پذیرایی با شما تماس می‌گیرم.",
+          "ipa": "/ˈkeɪtərɪŋ/",
+          "tip": "«catering» یعنی خدمات تهیه و پذیرایی غذا.",
+          "keyWords": [
+            "returning your call",
+            "catering"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I understand our delivery arrived short twenty vegetarian lunch boxes today.",
+          "persian": "متوجه‌ام که تحویل امروز ما بیست بسته ناهار گیاهی کم داشته است.",
+          "ipa": "/ˌvɛdʒəˈtɛriən/",
+          "tip": "تکرار دقیق مشکل نشان می‌دهد پیام را کامل فهمیده‌اید.",
+          "keyWords": [
+            "short",
+            "vegetarian"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I sincerely apologize for that mistake during your company workshop.",
+          "persian": "صمیمانه بابت این اشتباه حین کارگاه شرکتتان عذرخواهی می‌کنم.",
+          "ipa": "/sɪnˈsɪrli/",
+          "tip": "عذرخواهی صمیمی بدون بهانه‌تراشی.",
+          "keyWords": [
+            "sincerely apologize",
+            "workshop"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "First, I've already asked our kitchen to pack fresh replacements right now.",
+          "persian": "اول اینکه همین الان از آشپزخانه خواسته‌ام جایگزین‌های تازه را بسته‌بندی کنند.",
+          "ipa": "/rɪˈpleɪsmənts/",
+          "tip": "اقدام فوری و مشخص.",
+          "keyWords": [
+            "fresh replacements",
+            "right now"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "A courier will deliver them directly to your reception desk within forty minutes.",
+          "persian": "یک پیک آن‌ها را ظرف چهل دقیقه مستقیم به میز پذیرش شما تحویل می‌دهد.",
+          "ipa": "/ˈkʊriər/",
+          "tip": "«courier» یعنی پیک ارسال سریع.",
+          "keyWords": [
+            "courier",
+            "forty minutes"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Second, we're refunding the cost of those twenty meals plus twenty percent off your invoice.",
+          "persian": "دوم اینکه هزینه آن بیست وعده را برمی‌گردانیم به‌علاوه بیست درصد تخفیف روی فاکتورتان.",
+          "ipa": "/ˈɪnvɔɪs/",
+          "tip": "«invoice» یعنی صورتحساب رسمی.",
+          "keyWords": [
+            "refunding",
+            "invoice"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Please let me know if any guests have allergies so we can double-check every label.",
+          "persian": "لطفاً اگر مهمانی حساسیت غذایی دارد اطلاع دهید تا هر برچسب را دوباره چک کنیم.",
+          "ipa": "/ˈælərdʒiz/",
+          "tip": "توجه به جزئیات ایمنی مشتری را بسیار حرفه‌ای نشان می‌دهد.",
+          "keyWords": [
+            "allergies",
+            "double-check"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Feel free to reach me directly on my mobile line at any time today.",
+          "persian": "هر زمانی امروز خواستید مستقیم با خط موبایل خودم تماس بگیرید.",
+          "ipa": "/daɪˈrɛktli/",
+          "tip": "پایان مطمئن و مسئولیت‌پذیر.",
+          "keyWords": [
+            "reach me",
+            "mobile line"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_express_an_opinion",
+      "title": "TOEIC Speaking: Express an opinion",
+      "titlePersian": "توئیک اسپیکینگ: بیان استدلال و نظر",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "ارائه نظر روشن و ساختاریافته درباره کار تیمی دورکاری در برابر حضور فیزیکی در دفتر.",
+      "culturalTipPersian": "ساختار نمره‌آور: نظر روشن → دلیل اول با مثال → دلیل دوم → جمع‌بندی کوتاه.",
+      "lines": [
+        {
+          "speaker": "Candidate",
+          "english": "In my opinion, hybrid work offers the best balance for most modern teams.",
+          "persian": "به نظر من، کار ترکیبی بهترین تعادل را برای بیشتر تیم‌های امروزی فراهم می‌کند.",
+          "ipa": "/ˈhaɪbrɪd wɜːrk/",
+          "tip": "«hybrid work» ترکیب کار در دفتر و دورکاری.",
+          "keyWords": [
+            "In my opinion",
+            "hybrid work"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "To begin with, working from home twice a week saves hours of commuting stress.",
+          "persian": "برای شروع، دو روز کار از خانه در هفته ساعت‌ها از استرس رفت‌وآمد کم می‌کند.",
+          "ipa": "/kəˈmjuːtɪŋ/",
+          "tip": "«To begin with» ساختار پاسخ را خیلی شفاف می‌کند.",
+          "keyWords": [
+            "To begin with",
+            "saves hours"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Without long train rides, employees start fresh and focus better on deep tasks.",
+          "persian": "بدون سفرهای طولانی با قطار، کارمندان باانرژی شروع می‌کنند و روی کارهای عمیق تمرکز بهتری دارند.",
+          "ipa": "/diːp tæsks/",
+          "tip": "دلیل ملموس با نتیجه مستقیم.",
+          "keyWords": [
+            "start fresh",
+            "deep tasks"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "For instance, I always write reports faster on my quiet remote days.",
+          "persian": "برای مثال، در روزهای آرام دورکاری همیشه گزارش‌ها را سریع‌تر می‌نویسم.",
+          "ipa": "/rɪˈmoʊt deɪz/",
+          "tip": "مثال شخصی کوتاه به استدلال وزن می‌دهد.",
+          "keyWords": [
+            "For instance",
+            "reports faster"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "At the same time, meeting in person two or three days keeps collaboration strong.",
+          "persian": "در عین حال، دیدار حضوری دو یا سه روزه همکاری تیمی را قوی نگه می‌دارد.",
+          "ipa": "/kəˌlæbəˈreɪʃən/",
+          "tip": "استفاده از «At the same time» برای نگاه جامع.",
+          "keyWords": [
+            "At the same time",
+            "collaboration"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Quick hallway chats often spark creative ideas faster than endless video calls.",
+          "persian": "گپ‌های کوتاه در راهرو اغلب سریع‌تر از تماس‌های تصویری بی‌پایان ایده خلاقانه می‌سازند.",
+          "ipa": "/ˈɛndləs/",
+          "tip": "مقایسه جذاب و واقعی.",
+          "keyWords": [
+            "spark creative",
+            "endless"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "It also helps newer teammates feel genuinely welcomed and supported.",
+          "persian": "همچنین کمک می‌کند هم‌تیمی‌های تازه‌وارد واقعاً احساس پذیرش و حمایت کنند.",
+          "ipa": "/ˈdʒɛnjuɪnli/",
+          "tip": "«genuinely» یعنی واقعاً و از ته دل.",
+          "keyWords": [
+            "newer teammates",
+            "supported"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "For these reasons, a flexible hybrid model clearly beats either extreme.",
+          "persian": "به همین دلیل‌ها، یک الگوی ترکیبی منعطف به‌روشنی بهتر از دو حالت افراطی است.",
+          "ipa": "/ɪkˈstriːm/",
+          "tip": "نتیجه‌گیری دقیق و حرفه‌ای.",
+          "keyWords": [
+            "For these reasons",
+            "either extreme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_read_aloud_advertisement",
+      "title": "TOEIC Speaking: Read aloud ad",
+      "titlePersian": "توئیک اسپیکینگ: روخوانی متن تبلیغاتی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Pronunciation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "تمرین لحن شاد، تأکید روی صفت‌های مثبت و ضرباهنگ روان در خواندن یک تبلیغ فروشگاهی.",
+      "culturalTipPersian": "در متن‌های تبلیغاتی، انرژی صدا روی صفت‌ها («fresh»، «unlimited»، «free») باید کمی بالاتر از خبر رسمی باشد.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Looking for a smarter way to stay energized through busy workdays?",
+          "persian": "دنبال راه هوشمندانه‌تری هستید تا در روزهای شلوغ کاری پرانرژی بمانید؟",
+          "ipa": "/ˈɛnərdʒaɪzd/",
+          "tip": "آهنگ سؤال را در پایان جمله کمی بالا ببرید.",
+          "keyWords": [
+            "smarter way",
+            "energized"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Introducing RoastCraft, our small-batch coffee subscription delivered to your door.",
+          "persian": "آشنایی با روست‌کرفت؛ اشتراک قهوه دست‌چین ما که تا درِ منزلتان تحویل داده می‌شود.",
+          "ipa": "/səbˈskrɪpʃən/",
+          "tip": "«small-batch» یعنی تولید محدود و باکیفیت بالا.",
+          "keyWords": [
+            "small-batch",
+            "subscription"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Every bag is roasted fresh on Monday and arrives by Wednesday afternoon.",
+          "persian": "هر بسته دوشنبه تازه برشته‌کاری می‌شود و تا عصر چهارشنبه می‌رسد.",
+          "ipa": "/ˈroʊstɪd/",
+          "tip": "مکث کوتاه بعد از «Monday» برای ریتم واضح.",
+          "keyWords": [
+            "roasted fresh",
+            "Wednesday"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Choose bold espresso blends, smooth medium roasts, or naturally decaf beans.",
+          "persian": "ترکیب‌های قوی اسپرسو، رُست متوسط نرم یا دانه‌های طبیعی بدون کافئین را انتخاب کنید.",
+          "ipa": "/ˈdiːkæf/",
+          "tip": "تکیه روی صفت‌های هر گزینه: bold / smooth / naturally.",
+          "keyWords": [
+            "espresso blends",
+            "decaf"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Pause, skip, or change your flavor preferences anytime with one quick tap.",
+          "persian": "هر زمان با یک لمس ساده اشتراکتان را متوقف کنید، رد کنید یا طعمتان را عوض کنید.",
+          "ipa": "/ˈprɛfərənsɪz/",
+          "tip": "تند و شفاف در افعال «Pause, skip, or change».",
+          "keyWords": [
+            "Pause, skip",
+            "one quick tap"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Right now, enjoy twenty percent off plus a free stainless steel scoop.",
+          "persian": "همین حالا از بیست درصد تخفیف به‌علاوه یک پیمانه استیل رایگان لذت ببرید.",
+          "ipa": "/ˈsteɪnləs stiːl/",
+          "tip": "برجسته‌سازی عدد تخفیف و هدیه.",
+          "keyWords": [
+            "twenty percent off",
+            "stainless steel"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Visit roastcraft.example to pick your perfect morning roast today.",
+          "persian": "برای انتخاب قهوه صبح ایدئال خود امروز به سایت ما سر بزنید.",
+          "ipa": "/ˈpɜːrfɪkt/",
+          "tip": "خوانش آرام و شفاف آدرس اینترنتی.",
+          "keyWords": [
+            "pick your perfect",
+            "today"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Great mornings begin with one unforgettable cup.",
+          "persian": "صبح‌های عالی با یک فنجان فراموش‌نشدنی آغاز می‌شوند.",
+          "ipa": "/ˌʌnfərˈɡɛtəbəl/",
+          "tip": "پایان گرم، مطمئن و به‌یادماندنی.",
+          "keyWords": [
+            "Great mornings",
+            "unforgettable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_describe_a_photo_street",
+      "title": "TOEIC Speaking: Describe street photo",
+      "titlePersian": "توئیک اسپیکینگ: توصیف عکس خیابان",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "توصیف زنده یک خیابان شلوغ شهری شامل مغازه‌ها، عابران پیاده، دوچرخه‌سوار و حال‌وهوای آب‌وهوا.",
+      "culturalTipPersian": "از نشانه‌های موقعیت («in the foreground»، «along the sidewalk»، «beyond the crosswalk») برای نظم ذهنی استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Candidate",
+          "english": "This photo captures a lively city street on a sunny late afternoon.",
+          "persian": "این عکس یک خیابان پرجنب‌وجوش شهری را در یک بعدازظهر آفتابی نشان می‌دهد.",
+          "ipa": "/ˈkæptʃəz/",
+          "tip": "«captures» فعلی شیک‌تر از «shows» برای توصیف عکس.",
+          "keyWords": [
+            "captures",
+            "lively city street"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "In the foreground, several pedestrians are waiting calmly at a zebra crossing.",
+          "persian": "در پیش‌زمینه، چند عابر پیاده با آرامش پشت خط عابر پیاده منتظرند.",
+          "ipa": "/pəˈdɛstriənz/",
+          "tip": "در بریتانیا «zebra crossing» و در آمریکا «crosswalk».",
+          "keyWords": [
+            "foreground",
+            "pedestrians"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "A cyclist wearing a bright yellow helmet is rolling slowly past them.",
+          "persian": "یک دوچرخه‌سوار با کلاه ایمنی زرد روشن به آرامی از کنارشان عبور می‌کند.",
+          "ipa": "/ˈsaɪklɪst/",
+          "tip": "جزئیات رنگ، تصویر را کاملاً زنده می‌کند.",
+          "keyWords": [
+            "cyclist",
+            "yellow helmet"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Along the left side, small cafés have set out wooden tables beneath striped awnings.",
+          "persian": "در امتداد سمت چپ، کافه‌های کوچک میزهای چوبی زیر سایه‌بان‌های راه‌راه چیده‌اند.",
+          "ipa": "/ˈɔːnɪŋz/",
+          "tip": "«awnings» یعنی سایه‌بان پارچه‌ای بالای مغازه.",
+          "keyWords": [
+            "wooden tables",
+            "awnings"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Two friends sit near the corner, chatting happily over iced drinks.",
+          "persian": "دو دوست نزدیک نبش خیابان نشسته‌اند و کنار نوشیدنی‌های خنک با خوشحالی گپ می‌زنند.",
+          "ipa": "/ˈtʃætɪŋ/",
+          "tip": "استفاده طبیعی از حال استمراری.",
+          "keyWords": [
+            "corner",
+            "iced drinks"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Across the street, colorful flowers line the entrance of a corner market.",
+          "persian": "آن سوی خیابان، گل‌های رنگارنگ ورودی یک فروشگاه نبش کوچه را تزئین کرده‌اند.",
+          "ipa": "/ˈkʌləfʊl/",
+          "tip": "حرکت چشم بین دو سمت خیابان.",
+          "keyWords": [
+            "Across the street",
+            "colorful flowers"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "In the distance, taller glass office buildings rise beneath a clear blue sky.",
+          "persian": "در دوردست، ساختمان‌های اداری شیشه‌ای بلندتر زیر آسمان آبی صاف قرار دارند.",
+          "ipa": "/ˈdɪstəns/",
+          "tip": "«In the distance» نشانگر عمق صحنه.",
+          "keyWords": [
+            "In the distance",
+            "blue sky"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Overall, the scene feels cheerful, energetic, and welcoming.",
+          "persian": "در کل صحنه شاد، پرانرژی و خوشایند به نظر می‌رسد.",
+          "ipa": "/ˈtʃɪəfʊl/",
+          "tip": "پایان دقیق با سه صفت مکمل.",
+          "keyWords": [
+            "cheerful",
+            "welcoming"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_respond_with_information",
+      "title": "TOEIC Speaking: Respond with info",
+      "titlePersian": "توئیک اسپیکینگ: پاسخ با اطلاعات برنامه",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "پاسخ دقیق به سؤالات مشتری با استفاده از جدول زمانی و اصلاح مودبانه اطلاعات اشتباه.",
+      "culturalTipPersian": "در این بخش توئیک یک سؤال عمداً غلط می‌آید! مودبانه با «Actually, there's a small update...» اصلاحش کنید.",
+      "lines": [
+        {
+          "speaker": "Caller",
+          "english": "Could you tell me when the workshop registration desk opens?",
+          "persian": "ممکن است بگویید میز ثبت‌نام کارگاه چه ساعتی باز می‌شود؟",
+          "ipa": "/ˌrɛdʒɪˈstreɪʃən/",
+          "tip": "درخواست اطلاعات ساده از روی جدول برنامه.",
+          "keyWords": [
+            "registration desk",
+            "opens"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Sure! Registration opens at eight thirty a.m. in the main lobby.",
+          "persian": "حتماً! ثبت‌نام ساعت هشت و نیم صبح در لابی اصلی باز می‌شود.",
+          "ipa": "/ˈlɑːbi/",
+          "tip": "هم ساعت و هم مکان دقیق را در یک جمله بگویید.",
+          "keyWords": [
+            "eight thirty",
+            "main lobby"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I believe the keynote speech is scheduled in Room 302, right?",
+          "persian": "فکر می‌کنم سخنرانی کلیدی در اتاق ۳۰۲ برنامه‌ریزی شده، درسته؟",
+          "ipa": "/ˈkiːnoʊt/",
+          "tip": "مشتری اطلاعات اشتباه را بررسی می‌کند.",
+          "keyWords": [
+            "Room 302",
+            "right"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Actually, there was a room change—it's now held in the Grand Hall downstairs.",
+          "persian": "در واقع تغییر اتاق داشتیم؛ الان در تالار بزرگ طبقه پایین برگزار می‌شود.",
+          "ipa": "/ˈɡrænd hɔːl/",
+          "tip": "شروع با «Actually» اصلاحی بسیار مودبانه و دقیق است.",
+          "keyWords": [
+            "Actually",
+            "room change"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Oh, good thing I checked! Are any afternoon sessions focused on marketing?",
+          "persian": "اوه خوب شد پرسیدم! آیا جلسه بعدازظهری درباره بازاریابی هم هست؟",
+          "ipa": "/ˈmɑːrkɪtɪŋ/",
+          "tip": "پرسش چندبخشی که ممکن است بیش از یک مورد داشته باشد.",
+          "keyWords": [
+            "afternoon sessions",
+            "marketing"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Yes, there are two: Social Media Basics at two p.m. and Brand Strategy at three thirty.",
+          "persian": "بله، دو جلسه هست: مبانی شبکه‌های اجتماعی ساعت دو و استراتژی برند ساعت سه و نیم.",
+          "ipa": "/ˈstrætədʒi/",
+          "tip": "ارائه کامل هر دو مورد با ساعت دقیق.",
+          "keyWords": [
+            "two p.m.",
+            "Brand Strategy"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Do I need to pay separately for the lunch buffet?",
+          "persian": "آیا باید برای بوفه ناهار جداگانه پول بدهم؟",
+          "ipa": "/bəˈfeɪ/",
+          "tip": "حرف «t» در پایان «buffet» بی‌صدا است.",
+          "keyWords": [
+            "separately",
+            "lunch buffet"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Not at all—lunch and coffee breaks are fully included in your ticket price.",
+          "persian": "اصلاً؛ ناهار و میان‌وعده‌های قهوه کاملاً در قیمت بلیت شما لحاظ شده‌اند.",
+          "ipa": "/ɪnˈkluːdɪd/",
+          "tip": "«Not at all» پاسخی گرم و حرفه‌ای به سؤال منفی یا نگران‌کننده.",
+          "keyWords": [
+            "Not at all",
+            "included"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_speaking_toeic_express_a_preference",
+      "title": "TOEIC Speaking: Express a preference",
+      "titlePersian": "توئیک اسپیکینگ: بیان ترجیح و مقایسه",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Speaking",
+      "descriptionPersian": "مقایسه دو گزینه کاری (آموزش گروهی در برابر یادگیری فردی آنلاین) و دفاع منطقی از انتخاب.",
+      "culturalTipPersian": "از «I'd rather»، «whereas» و «on top of that» برای مقایسه شفاف دو گزینه استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Candidate",
+          "english": "When learning a new software tool, I definitely prefer live workshops over solo videos.",
+          "persian": "وقتی ابزار نرم‌افزاری جدیدی یاد می‌گیرم، قطعاً کارگاه‌های زنده را به ویدیوهای تنها ترجیح می‌دهم.",
+          "ipa": "/prɪˈfɜː/",
+          "tip": "ساختار دقیق «prefer A over B».",
+          "keyWords": [
+            "prefer",
+            "over"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "First, I can ask questions right away whenever I get stuck on a step.",
+          "persian": "اول اینکه هر وقت روی مرحله‌ای گیر کردم می‌توانم فوراً سؤال بپرسم.",
+          "ipa": "/ɡɛt stʌk/",
+          "tip": "مزیت فوری تعامل زنده.",
+          "keyWords": [
+            "right away",
+            "get stuck"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "With recorded videos, pausing and searching forums takes far more time.",
+          "persian": "با ویدیوهای ضبط‌شده، متوقف کردن و گشتن در انجمن‌ها خیلی بیشتر وقت می‌گیرد.",
+          "ipa": "/ˈfɔːrəmz/",
+          "tip": "مقایسه مستقیم نقطه ضعف گزینه مقابل.",
+          "keyWords": [
+            "recorded videos",
+            "more time"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Second, hands-on practice with classmates keeps my attention sharp.",
+          "persian": "دوم اینکه تمرین عملی کنار هم‌کلاسی‌ها توجهم را تیز نگه می‌دارد.",
+          "ipa": "/ʃɑːp/",
+          "tip": "کلمه «sharp» برای تمرکز و هوشیاری عالی است.",
+          "keyWords": [
+            "hands-on",
+            "sharp"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "When everyone tries the same exercise together, we spot useful shortcuts faster.",
+          "persian": "وقتی همه یک تمرین را با هم امتحان می‌کنیم، میان‌برهای مفید را سریع‌تر پیدا می‌کنیم.",
+          "ipa": "/ˈʃɔːtkʌts/",
+          "tip": "«shortcuts» یعنی راه‌های سریع و کلیدهای میان‌بر.",
+          "keyWords": [
+            "exercise",
+            "shortcuts"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "On top of that, scheduled sessions push me to finish the course on time.",
+          "persian": "به‌علاوه، جلسات زمان‌بندی‌شده انگیزه‌ام می‌دهند دوره را به‌موقع تمام کنم.",
+          "ipa": "/ɒn tɒp əv ðæt/",
+          "tip": "«On top of that» پیونددهنده طبیعی برای دلیل اضافه.",
+          "keyWords": [
+            "On top of that",
+            "on time"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Of course, quick videos remain handy for brushing up on small details later.",
+          "persian": "البته ویدیوهای کوتاه برای مرور جزئیات کوچک در آینده همچنان مفید می‌مانند.",
+          "ipa": "/ˈhændi/",
+          "tip": "دیدگاه متوازن نشان‌دهنده تفکر بالغ است.",
+          "keyWords": [
+            "handy",
+            "brushing up"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Still, for building real confidence fast, live training wins every time.",
+          "persian": "با این حال، برای ساختن سریع اعتمادبه‌نفس واقعی، آموزش زنده همیشه برنده است.",
+          "ipa": "/ˈkɒnfɪdəns/",
+          "tip": "پایان قاطع و پرقدرت.",
+          "keyWords": [
+            "confidence",
+            "wins every time"
+          ]
+        }
+      ]
+    }
+  ]
+}

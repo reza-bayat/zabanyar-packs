@@ -1,0 +1,3578 @@
+{
+  "packId": "shadowing_culture_media_opinions_collection",
+  "titleEnglish": "Shadowing Pack: Culture, Media, Environment & Opinions",
+  "titlePersian": "سایه‌خوانی فرهنگ، محیط‌زیست، رسانه و گفت‌وگوهای تحلیلی (۳۶ درس)",
+  "deckName": "سایه‌خوانی فرهنگ، رسانه و دیدگاه‌ها",
+  "deckDescription": "۳۶ درس مکالمه، مصاحبه و اصطلاح در موضوعات فرهنگ و رسوم، محیط‌زیست، فیلم و رسانه، آموزش، اخبار، دیدگاه و داستان‌گویی.",
+  "version": 1,
+  "cards": [],
+  "stories": [],
+  "shadowingLessons": [
+    {
+      "id": "repo_opinions_discussion_sharing_an_opinion",
+      "title": "Sharing an opinion naturally",
+      "titlePersian": "بیان طبیعی نظر شخصی در گفت‌وگو",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "تمرین جملات متنوع‌تر از «I think» برای بیان دیدگاه، دلیل و مثال کوتاه.",
+      "culturalTipPersian": "به‌جای تکرار مداوم «I think»، از ترکیب «From my perspective»، «I tend to believe» و «In my view» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Anna",
+          "english": "Do you think working four days a week could work for most offices?",
+          "persian": "به نظرت هفته کاری چهارروزه برای بیشتر ادارات جواب می‌دهد؟",
+          "ipa": "/wɜːrk fər moʊst/",
+          "tip": "سؤال باز عالی برای شروع بحث روزمره.",
+          "keyWords": [
+            "four days a week"
+          ]
+        },
+        {
+          "speaker": "Ben",
+          "english": "From my perspective, it really depends on the type of job.",
+          "persian": "از دید من، واقعاً بستگی به نوع شغل دارد.",
+          "ipa": "/pərˈspɛktɪv/",
+          "tip": "«From my perspective» جایگزین شیک‌تر «I think» است.",
+          "keyWords": [
+            "perspective",
+            "depends"
+          ]
+        },
+        {
+          "speaker": "Anna",
+          "english": "True—teams serving live customers still need coverage five days.",
+          "persian": "درسته؛ تیم‌هایی که مشتری زنده پشتیبانی می‌کنند هنوز پنج روز پوشش می‌خواهند.",
+          "ipa": "/ˈkʌvərɪdʒ/",
+          "tip": "«coverage» یعنی در دسترس بودن نیرو.",
+          "keyWords": [
+            "coverage"
+          ]
+        },
+        {
+          "speaker": "Ben",
+          "english": "Exactly! Yet for creative or research work, fewer hours often boost focus.",
+          "persian": "دقیقاً! اما برای کار خلاقانه یا پژوهشی، ساعت کمتر اغلب تمرکز را بالا می‌برد.",
+          "ipa": "/buːst ˈfoʊkəs/",
+          "tip": "ارائه دو سوی مسئله گفت‌وگو را بالغانه می‌کند.",
+          "keyWords": [
+            "boost focus"
+          ]
+        },
+        {
+          "speaker": "Anna",
+          "english": "I'd agree with that—rested people usually make fewer mistakes.",
+          "persian": "با آن موافقم؛ آدم‌های استراحت‌کرده معمولاً اشتباه کمتری می‌کنند.",
+          "ipa": "/ˈrɛstɪd ˈpiːpəl/",
+          "tip": "«I'd agree with that» موافقت نرم و متین است.",
+          "keyWords": [
+            "agree with that"
+          ]
+        },
+        {
+          "speaker": "Ben",
+          "english": "Plus, having an extra day off makes people far more loyal to their company.",
+          "persian": "به اضافه اینکه داشتن یک روز تعطیل اضافه آدم‌ها را خیلی وفادارتر به شرکت می‌کند.",
+          "ipa": "/ˈlɔɪəl/",
+          "tip": "«far more» تأکید طبیعی ایجاد می‌کند.",
+          "keyWords": [
+            "loyal"
+          ]
+        },
+        {
+          "speaker": "Anna",
+          "english": "That's a strong reason. Maybe a trial month is the smartest place to start.",
+          "persian": "دلیل قوی‌ای است. شاید یک ماه آزمایشی هوشمندانه‌ترین شروع باشد.",
+          "ipa": "/ˈtraɪəl mʌnθ/",
+          "tip": "جمع‌بندی عمل‌گرایانه گفت‌وگو.",
+          "keyWords": [
+            "trial month"
+          ]
+        },
+        {
+          "speaker": "Ben",
+          "english": "Definitely—testing ideas beats arguing forever!",
+          "persian": "حتماً؛ آزمایش کردن ایده‌ها خیلی بهتر از بحث بی‌پایان است!",
+          "ipa": "/ˈɑːrɡjuːɪŋ/",
+          "tip": "پایان شوخ و واقعی.",
+          "keyWords": [
+            "testing ideas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_opinions_discussion_a_vox_pop",
+      "title": "Street vox pop: City life",
+      "titlePersian": "مصاحبه خیابانی درباره زندگی در شهر",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "پاسخ‌های کوتاه و واقعی چند شهروند به یک سؤال مشترک با لحن‌های متفاوت.",
+      "culturalTipPersian": "در سبک vox pop گویندگان مستقیم و پرانرژی به اصل نکته می‌زنند — عالی برای تمرین سرعت طبیعی!",
+      "lines": [
+        {
+          "speaker": "Reporter",
+          "english": "Excuse me! What's your favorite and least favorite part of living in a big city?",
+          "persian": "ببخشید! بهترین و بدترین بخش زندگی در یک شهر بزرگ چیه؟",
+          "ipa": "/liːst ˈfeɪvərɪt/",
+          "tip": "سؤال دووجهی برای گرفتن پاسخ متعادل.",
+          "keyWords": [
+            "big city"
+          ]
+        },
+        {
+          "speaker": "Person 1",
+          "english": "Oh easy—the variety of food and concerts is unbeatable!",
+          "persian": "اوه خیلی آسونه؛ تنوع غذا و کنسرت‌ها بی‌رقیبه!",
+          "ipa": "/vəˈraɪəti ʌnˈbiːtəbəl/",
+          "tip": "«unbeatable» یعنی بی‌نظیر و غیرقابل رقابت.",
+          "keyWords": [
+            "variety",
+            "unbeatable"
+          ]
+        },
+        {
+          "speaker": "Person 1",
+          "english": "What drives me mad is waiting forever in rush-hour traffic.",
+          "persian": "چیزی که کلافه‌ام می‌کند انتظار بی‌پایان در ترافیک ساعات اوج است.",
+          "ipa": "/draɪvz miː mæd/",
+          "tip": "«drives me mad» اصطلاح طبیعی بریتانیایی برای کلافه شدن.",
+          "keyWords": [
+            "drives me mad"
+          ]
+        },
+        {
+          "speaker": "Person 2",
+          "english": "For me, the best bit is meeting people from every corner of the world.",
+          "persian": "برای من، بهترین بخشش آشنایی با آدم‌هایی از گوشه‌گوشه دنیا است.",
+          "ipa": "/ˈkɔːnə əv ðə wɜːld/",
+          "tip": "استفاده از تصویرسازی گرم و انسانی.",
+          "keyWords": [
+            "every corner"
+          ]
+        },
+        {
+          "speaker": "Person 2",
+          "english": "Rent prices, though, are honestly getting out of hand.",
+          "persian": "ولی راستش قیمت اجاره‌ها دیگه داره از کنترل خارج می‌شه.",
+          "ipa": "/aʊt əv hænd/",
+          "tip": "«out of hand» یعنی خارج از کنترل.",
+          "keyWords": [
+            "out of hand"
+          ]
+        },
+        {
+          "speaker": "Person 3",
+          "english": "I love how walkable my neighbourhood is—you never even need a car.",
+          "persian": "عاشق اینم که محله‌ام چقدر مناسب پیاده‌روی است؛ اصلاً ماشین لازم نداری.",
+          "ipa": "/ˈwɔːkəbəl/",
+          "tip": "«walkable» صفت عالی برای توصیف شهرهای خوب.",
+          "keyWords": [
+            "walkable"
+          ]
+        },
+        {
+          "speaker": "Person 3",
+          "english": "If I could change one thing, I'd plant twice as many street trees.",
+          "persian": "اگر می‌توانستم یک چیز را عوض کنم، دو برابر بیشتر درخت خیابانی می‌کاشتم.",
+          "ipa": "/twaɪs æz ˈmɛni/",
+          "tip": "جمله شرطی نوع دوم برای بیان آرزو.",
+          "keyWords": [
+            "twice as many"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Brilliant answers—thank you all for sharing your views!",
+          "persian": "پاسخ‌های عالی؛ ممنون از همگی که نظرتان را گفتید!",
+          "ipa": "/ʃɛərɪŋ jɔː vjuːz/",
+          "tip": "خداحافظی گرم گزارشگر.",
+          "keyWords": [
+            "views"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_opinions_discussion_opinion_idioms",
+      "title": "Idioms for sharing opinions",
+      "titlePersian": "اصطلاحات جذاب برای بیان نظر و بحث",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "اصطلاحات رایج مثل «on the fence»، «devil's advocate» و «agree to disagree».",
+      "culturalTipPersian": "وقتی هر دو طرف قانع نمی‌شوند، عبارت «Let's agree to disagree» بحث را بسیار محترمانه می‌بندد.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I'm still on the fence about moving abroad this year.",
+          "persian": "درباره مهاجرت امسال هنوز مرددم و تصمیم قطعی نگرفته‌ام.",
+          "ipa": "/ɒn ðə fɛns/",
+          "tip": "«on the fence» یعنی بین دو گزینه مردد بودن.",
+          "keyWords": [
+            "on the fence"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Just to play devil's advocate, what if prices drop next season?",
+          "persian": "فقط برای بررسی زاویه مخالف، اگر فصل بعد قیمت‌ها پایین بیاید چه؟",
+          "ipa": "/ˈdɛvəlz ˈædvəkət/",
+          "tip": "یعنی طرح عمدی نظر مخالف برای عمیق‌تر کردن بحث.",
+          "keyWords": [
+            "devil's advocate"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "You hit the nail on the head with that diagnosis.",
+          "persian": "با آن تشخیص دقیقاً زدی وسط خال!",
+          "ipa": "/neɪl ɒn ðə hɛd/",
+          "tip": "یعنی دقیقاً بیان کردن اصل حقیقت.",
+          "keyWords": [
+            "nail on the head"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That's just my two cents—take it or leave it.",
+          "persian": "این فقط نظر شخصی من بود؛ هرطور خودت صلاح می‌دانی.",
+          "ipa": "/tuː sɛnts/",
+          "tip": "«my two cents» راهی متواضعانه برای بیان نظر است.",
+          "keyWords": [
+            "two cents"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We see eye to eye on almost every major priority.",
+          "persian": "تقریباً روی تمام اولویت‌های اصلی هم‌نظریم.",
+          "ipa": "/aɪ tə aɪ/",
+          "tip": "«see eye to eye» یعنی توافق و هم‌فکری کامل.",
+          "keyWords": [
+            "see eye to eye"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Take that headline with a pinch of salt until it's confirmed.",
+          "persian": "آن تیتر را تا وقتی تأیید نشده با کمی شک و احتیاط بپذیر.",
+          "ipa": "/pɪntʃ əv sɔːlt/",
+          "tip": "در آمریکا «grain of salt» و در بریتانیا «pinch of salt» رایج‌تر است.",
+          "keyWords": [
+            "pinch of salt"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "There are always two sides to every coin.",
+          "persian": "همیشه هر سکه دو رو دارد و باید هر دو طرف را دید.",
+          "ipa": "/tuː saɪdz kɔɪn/",
+          "tip": "یادآوری عادلانه بودن در قضاوت.",
+          "keyWords": [
+            "two sides"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "No worries—let's simply agree to disagree and stay friends!",
+          "persian": "مشکلی نیست؛ بیایید روی اختلاف نظرمان توافق کنیم و دوست بمانیم!",
+          "ipa": "/əˈɡriː tə ˌdɪsəˈɡriː/",
+          "tip": "مؤدبانه‌ترین پایان برای یک بحث پرهیجان.",
+          "keyWords": [
+            "agree to disagree"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_opinions_discussion_moderating_a_panel",
+      "title": "Moderating a panel discussion",
+      "titlePersian": "مدیریت حرفه‌ای یک پنل گفت‌وگو",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "تسهیل‌گری میان دو دیدگاه مختلف، مدیریت زمان پاسخ و دعوت از مخاطبان برای سؤال.",
+      "culturalTipPersian": "مجری خوب خودش کمتر حرف می‌زند و با پل زدن بین حرف مهمانان گفت‌وگو را داغ و منصفانه نگه می‌دارد.",
+      "lines": [
+        {
+          "speaker": "Moderator",
+          "english": "Welcome back! Tonight we're asking how AI will reshape creative education.",
+          "persian": "خوش برگشتید! امشب می‌پرسیم هوش مصنوعی چطور آموزش خلاقانه را دگرگون می‌کند.",
+          "ipa": "/ˌriːˈʃeɪp/",
+          "tip": "شروع شفاف و جذاب یک پنل زنده.",
+          "keyWords": [
+            "reshape"
+          ]
+        },
+        {
+          "speaker": "Moderator",
+          "english": "Dr. Lin, I'd love to start with you—are classrooms ready for this shift?",
+          "persian": "دکتر لین، دوست دارم با شما شروع کنم؛ آیا کلاس‌ها آماده این تغییرند؟",
+          "ipa": "/ʃɪft/",
+          "tip": "ارجاع مستقیم با نام و سؤال متمرکز.",
+          "keyWords": [
+            "shift"
+          ]
+        },
+        {
+          "speaker": "Panelist A",
+          "english": "Not quite yet, though curious teachers are already testing helpful tools.",
+          "persian": "هنوز نه کاملاً، اما معلمان کنجکاو همین الان ابزارهای مفیدی را امتحان می‌کنند.",
+          "ipa": "/ˈkjʊəriəs/",
+          "tip": "پاسخ متعادل و واقع‌بینانه.",
+          "keyWords": [
+            "curious teachers"
+          ]
+        },
+        {
+          "speaker": "Moderator",
+          "english": "That's fascinating. Sam, you've pushed back on that idea recently—why?",
+          "persian": "این خیلی جالب است. سم، شما اخیراً با این ایده مخالفت کردید؛ چرا؟",
+          "ipa": "/pʊʃt bæk/",
+          "tip": "ایجاد تقابل سالم بین دو مهمان.",
+          "keyWords": [
+            "pushed back"
+          ]
+        },
+        {
+          "speaker": "Panelist B",
+          "english": "My worry is students skipping the messy thinking that actually builds skill.",
+          "persian": "نگرانی من این است که دانش‌آموزان فکر کردن سختی که واقعاً مهارت می‌سازد را رد کنند.",
+          "ipa": "/ˈmɛsi ˈθɪŋkɪŋ/",
+          "tip": "بیان دقیق دغدغه بدون حمله شخصی.",
+          "keyWords": [
+            "builds skill"
+          ]
+        },
+        {
+          "speaker": "Moderator",
+          "english": "Both points connect beautifully—tools should assist thought, not replace it.",
+          "persian": "هر دو نکته عالی به هم وصل می‌شوند؛ ابزار باید کمک به تفکر باشد، نه جایگزینش.",
+          "ipa": "/əˈsɪst rɪˈpleɪs/",
+          "tip": "خلاصه‌سازی میان‌پنل مخاطب را همراه نگه می‌دارد.",
+          "keyWords": [
+            "assist thought"
+          ]
+        },
+        {
+          "speaker": "Moderator",
+          "english": "We have time for two quick questions from our audience here tonight.",
+          "persian": "وقت دو سؤال کوتاه از مخاطبان حاضر در سالن امشب داریم.",
+          "ipa": "/ˈɔːdiəns/",
+          "tip": "درگیر کردن سالن در پایان.",
+          "keyWords": [
+            "audience"
+          ]
+        },
+        {
+          "speaker": "Moderator",
+          "english": "Thank you both for a thoughtful, balanced conversation!",
+          "persian": "ممنون از هر دو بابت این گفت‌وگوی عمیق و متوازن!",
+          "ipa": "/ˈbælənst/",
+          "tip": "پایان باوقار مجری.",
+          "keyWords": [
+            "balanced conversation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_opinions_discussion_expressing_nuance_in_arguments",
+      "title": "Expressing nuance in arguments",
+      "titlePersian": "بیان ظرافت و عمق در بحث‌های فکری",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "پرهیز از قضاوت سیاه‌وسفید با عبارات دقیق مثل «while it's true that»، «to some extent» و «nonetheless».",
+      "culturalTipPersian": "زبان‌آموزان پیشرفته به جای «Yes, it's good» یا «No, it's bad»، شرایط و محدودیت‌های حرفشان را هم دقیق می‌گویند.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "While it's true that remote work saves commute time, it isn't effortless.",
+          "persian": "هرچند درست است که دورکاری وقت رفت‌وآمد را ذخیره می‌کند، اما بی‌چالش نیست.",
+          "ipa": "/kəˈmjuːt ˈɛfərtləs/",
+          "tip": "ساختار «While it's true that...» شروع عالی برای تحلیل ظریف است.",
+          "keyWords": [
+            "While it's true"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "To some extent, flexibility boosts happiness across almost every team.",
+          "persian": "تا حدی، انعطاف‌پذیری شادی را تقریباً در هر تیمی بالا می‌برد.",
+          "ipa": "/tuː sʌm ɪkˈstɛnt/",
+          "tip": "«to some extent» جلوی تعمیم بیش از حد را می‌گیرد.",
+          "keyWords": [
+            "To some extent"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Nonetheless, younger hires often miss learning casually beside senior mentors.",
+          "persian": "با این حال، نیروهای تازه‌کار اغلب یادگیری غیررسمی کنار باتجربه‌ها را از دست می‌دهند.",
+          "ipa": "/ˌnʌnðəˈlɛs/",
+          "tip": "«Nonetheless» پیوند بسیار حرفه‌ای و دقیق برای تضاد است.",
+          "keyWords": [
+            "Nonetheless"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It's rarely a strict choice between fully remote and five days in the office.",
+          "persian": "به‌ندرت یک انتخاب مطلق بین تمام‌دورکار و پنج روز حضوری است.",
+          "ipa": "/strɪkt tʃɔɪs/",
+          "tip": "پرهیز از نگاه سیاه‌وسفید.",
+          "keyWords": [
+            "strict choice"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Context matters enormously—size of team, culture, and type of work.",
+          "persian": "زمینه به‌شدت مهم است؛ اندازه تیم، فرهنگ و نوع کار.",
+          "ipa": "/ˈkɑːntɛkst ɪˈnɔːrməsli/",
+          "tip": "تکیه «enormously» روی هجای دوم است.",
+          "keyWords": [
+            "Context matters"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "On balance, intentional hybrid models appear to capture the strongest benefits.",
+          "persian": "در مجموع، مدل‌های ترکیبی هدفمند به نظر می‌رسد بیشترین مزایا را می‌گیرند.",
+          "ipa": "/ɑːn ˈbæləns/",
+          "tip": "«On balance» یعنی با سبک‌سنگین کردن همه جوانب.",
+          "keyWords": [
+            "On balance"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That doesn't guarantee perfection—teams still have to revisit the policy yearly.",
+          "persian": "این بی‌نقص بودن را تضمین نمی‌کند؛ تیم‌ها هنوز باید سالانه سیاست را بازنگری کنند.",
+          "ipa": "/ˌɡærənˈtiː/",
+          "tip": "صداقت علمی در بحث قدرت استدلال را بالا می‌برد.",
+          "keyWords": [
+            "guarantee"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Nuance sounds slower at first, yet it builds far stronger trust.",
+          "persian": "بیان ظریف در ابتدا آهسته‌تر به نظر می‌رسد، اما اعتماد خیلی قوی‌تری می‌سازد.",
+          "ipa": "/ˈnuːɑːns/",
+          "tip": "«nuance» یعنی ظرافت و جزئی‌نگری در فکر و بیان.",
+          "keyWords": [
+            "Nuance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_opinions_discussion_linking_sounds_for_clarity_drill",
+      "title": "Drill: Linking for clear debates",
+      "titlePersian": "تمرین تلفظ: پیوند و وضوح در بحث و استدلال",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Pronunciation",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "تمرین جملات سریع بحث و استدلال با مکث منطقی و اتصال طبیعی کلمات.",
+      "culturalTipPersian": "وقتی نظر مهمی می‌گویید، بعد از عبارت شروع («Here's the thing...») نیم ثانیه مکث کنید تا گوش شنونده آماده شود.",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "As a matter of fact, the data points the other way.",
+          "persian": "در واقع، داده‌ها جهت دیگری را نشان می‌دهند.",
+          "ipa": "/ˈmætər əv fækt/",
+          "tip": "«As a matter of fact» سریع و یکپارچه ادا می‌شود.",
+          "keyWords": [
+            "matter of fact"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "On the one hand it's cheaper, on the other it's slower.",
+          "persian": "از یک طرف ارزان‌تر است، از طرف دیگر کندتر است.",
+          "ipa": "/wʌn hænd/",
+          "tip": "مکث واضح بین دو نیمه تقابل شنونده را همراه می‌کند.",
+          "keyWords": [
+            "one hand"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Here's the bottom line: focus on one goal at a time.",
+          "persian": "خلاصه کلام این است: هر بار روی یک هدف تمرکز کنید.",
+          "ipa": "/ˈbɑːtəm laɪn/",
+          "tip": "«bottom line» یعنی نتیجه نهایی و حیاتی.",
+          "keyWords": [
+            "bottom line"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "I get where you're coming from, but let's double-check.",
+          "persian": "می‌فهمم حرفت از کجا می‌آید، اما بیایید دوباره چک کنیم.",
+          "ipa": "/kʌmɪŋ frəm/",
+          "tip": "«where you're coming from» یعنی زاویه دید تو.",
+          "keyWords": [
+            "coming from"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "At the end of the day, trust is what keeps teams together.",
+          "persian": "در نهایت، اعتماد همان چیزی است که تیم‌ها را کنار هم نگه می‌دارد.",
+          "ipa": "/ɛnd əv ðə deɪ/",
+          "tip": "اتصال نرم «at the end of the».",
+          "keyWords": [
+            "end of the day"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "To be completely honest, I changed my mind after reading it.",
+          "persian": "اگر کاملاً صادق باشم، بعد از خواندنش نظرم عوض شد.",
+          "ipa": "/tʃeɪndʒd maɪ maɪnd/",
+          "tip": "تکیه روی «changed» تغییر دیدگاه را برجسته می‌کند.",
+          "keyWords": [
+            "changed my mind"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "It isn't all or nothing—there's plenty of room in between.",
+          "persian": "همه‌چیز صفر یا صد نیست؛ فضای زیادی در میانه وجود دارد.",
+          "ipa": "/ɔːl ɔːr ˈnʌθɪŋ/",
+          "tip": "ریتم تمیز تضاد «all or nothing».",
+          "keyWords": [
+            "all or nothing"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Clear pauses make complex opinions surprisingly easy to follow.",
+          "persian": "مکث‌های شفاف باعث می‌شوند نظرات پیچیده به‌طرز شگفت‌انگیزی ساده شنیده شوند.",
+          "ipa": "/klɪr ˈpɔːzɪz/",
+          "tip": "مکث درست ابزار پنهان سخنوران حرفه‌ای است.",
+          "keyWords": [
+            "Clear pauses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_opinions_discussion_agreeing_disagreeing",
+      "title": "Agreeing and disagreeing gracefully",
+      "titlePersian": "موافقت و مخالفت محترمانه در جمع",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "ده الگوی ساده و سریع برای همراه شدن با نظر دوست یا بیان نظر متفاوت.",
+      "culturalTipPersian": "حتی با انگلیسی ساده، انتخاب کلمات نرم مثل «I see what you mean, though...» خیلی حرفه‌ای‌تر از «You're wrong» است.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I couldn't agree with you more!",
+          "persian": "بیشتر از این نمی‌توانستم با تو موافق باشم!",
+          "ipa": "/ˈkʊdənt əˈɡriː/",
+          "tip": "موافقت گرم و بسیار رایج.",
+          "keyWords": [
+            "couldn't agree"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That's a really good point—I hadn't thought of that.",
+          "persian": "نکته خیلی خوبی بود؛ بهش فکر نکرده بودم.",
+          "ipa": "/ɡʊd pɔɪnt/",
+          "tip": "اعتبار دادن به فکر طرف مقابل.",
+          "keyWords": [
+            "good point"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I see what you mean, though I feel slightly differently.",
+          "persian": "می‌فهمم منظورت چیه، ولی حسم کمی فرق دارد.",
+          "ipa": "/ˈslaɪtli ˈdɪfərəntli/",
+          "tip": "نرم‌ترین جمله برای شروع مخالفت.",
+          "keyWords": [
+            "see what you mean"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Yes and no—it worked for me, just not every time.",
+          "persian": "هم آره هم نه؛ برای من جواب داد ولی نه همیشه.",
+          "ipa": "/jɛs ənd noʊ/",
+          "tip": "پاسخ طبیعی برای موضوعات خاکستری.",
+          "keyWords": [
+            "Yes and no"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'm not so sure about that, honestly.",
+          "persian": "راستش درباره آن خیلی مطمئن نیستم.",
+          "ipa": "/nɑːt soʊ ʃʊr/",
+          "tip": "مخالفت آرام و دوستانه.",
+          "keyWords": [
+            "not so sure"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "You're right—I totally overlooked that detail.",
+          "persian": "حق با توئه؛ آن جزئیات را کاملاً نادیده گرفته بودم.",
+          "ipa": "/ˌoʊvərˈlʊkt/",
+          "tip": "پذیرش اشتباه با احترام.",
+          "keyWords": [
+            "overlooked"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's look at it from another angle.",
+          "persian": "بیایید از یک زاویه دیگر بهش نگاه کنیم.",
+          "ipa": "/əˈnʌðər ˈæŋɡəl/",
+          "tip": "باز کردن افق گفت‌وگو.",
+          "keyWords": [
+            "another angle"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Good talk—hearing your view really helped me think!",
+          "persian": "گفت‌وگوی خوبی بود؛ شنیدن نظرت واقعاً کمکم کرد فکر کنم!",
+          "ipa": "/ɡʊd tɔːk/",
+          "tip": "جمع‌بندی دوستانه.",
+          "keyWords": [
+            "Good talk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_opinions_discussion_a_friendly_debate",
+      "title": "A friendly debate over coffee",
+      "titlePersian": "یک بحث دوستانه و جذاب سر قهوه",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Opinions & Discussion",
+      "descriptionPersian": "تبادل نظر شوخ و محترمانه بین دو دوست درباره کتاب کاغذی در برابر کتاب الکترونیکی.",
+      "culturalTipPersian": "بحث دوستانه عالی‌ترین تمرین مکالمه است چون هم استدلال دارد و هم لحن سبک و گرم!",
+      "lines": [
+        {
+          "speaker": "Liam",
+          "english": "Alright, settle a debate for me: physical books or e-readers?",
+          "persian": "خب، یک بحث را برایم فیصله بده: کتاب کاغذی یا کتاب‌خوان الکترونیکی؟",
+          "ipa": "/ˈsɛtəl ə dɪˈbeɪt/",
+          "tip": "شروع پرانرژی و صمیمی.",
+          "keyWords": [
+            "physical books",
+            "e-readers"
+          ]
+        },
+        {
+          "speaker": "Zara",
+          "english": "Physical books, no contest! I love turning real pages and writing in margins.",
+          "persian": "کتاب کاغذی، بدون شک! عاشق ورق زدن صفحه واقعی و نوشتن در حاشیه‌ام.",
+          "ipa": "/ˈmɑːdʒɪnz/",
+          "tip": "«no contest» یعنی اصلاً قابل مقایسه نیست.",
+          "keyWords": [
+            "no contest",
+            "margins"
+          ]
+        },
+        {
+          "speaker": "Liam",
+          "english": "Fair! Yet when you're travelling, carrying five novels feels like packing bricks.",
+          "persian": "منصفانه است! ولی موقع سفر، حمل پنج رمان مثل بستن آجر است.",
+          "ipa": "/pækɪŋ brɪks/",
+          "tip": "تشبیه بامزه بحث را سرزنده می‌کند.",
+          "keyWords": [
+            "packing bricks"
+          ]
+        },
+        {
+          "speaker": "Zara",
+          "english": "Haha, okay you've got me there—my suitcase suffered last summer.",
+          "persian": "هاها، باشه این یکی را خوب زدی؛ چمدانم تابستان قبل عذاب کشید.",
+          "ipa": "/ɡɒt miː ðɛə/",
+          "tip": "«you've got me there» یعنی این استدلالت را قبول دارم.",
+          "keyWords": [
+            "got me there"
+          ]
+        },
+        {
+          "speaker": "Liam",
+          "english": "Plus I can tap any tricky word to check its meaning instantly.",
+          "persian": "به اضافه اینکه روی هر کلمه سخت می‌زنم و فوراً معنیش را می‌بینم.",
+          "ipa": "/ˈɪnstəntli/",
+          "tip": "مثال ملموس از مزیت دیجیتال.",
+          "keyWords": [
+            "tricky word"
+          ]
+        },
+        {
+          "speaker": "Zara",
+          "english": "True, though nothing beats lending a battered favourite book to a friend.",
+          "persian": "درسته، اما هیچ چیز جای قرض دادن یک کتاب قدیمی محبوب به دوست را نمی‌گیرد.",
+          "ipa": "/ˈbætəd/",
+          "tip": "«battered» یعنی کمی کهنه اما دوست‌داشتنی.",
+          "keyWords": [
+            "battered"
+          ]
+        },
+        {
+          "speaker": "Liam",
+          "english": "Ooh, good answer! Maybe the real winner is using both depending on mood.",
+          "persian": "اوه، پاسخ عالی! شاید برنده واقعی استفاده از هر دو بسته به حال‌وهوا باشد.",
+          "ipa": "/ˈwɪnə muːd/",
+          "tip": "جمع‌بندی صلح‌آمیز و هوشمندانه.",
+          "keyWords": [
+            "real winner"
+          ]
+        },
+        {
+          "speaker": "Zara",
+          "english": "Now that's a debate result I can happily drink my latte to!",
+          "persian": "حالا این نتیجه بحثی است که با لذت لاته‌ام را به سلامتی‌اش می‌خورم!",
+          "ipa": "/ˈlɑːteɪ/",
+          "tip": "پایان شاد و خودمانی.",
+          "keyWords": [
+            "latte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_news_current_a_street_interview",
+      "title": "News: Street interview on transit",
+      "titlePersian": "اخبار: مصاحبه خیابانی درباره حمل‌ونقل شهری",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "News & Current Events",
+      "descriptionPersian": "شنیدن دیدگاه سریع مسافران درباره خطوط جدید دوچرخه، اتوبوس برقی و هزینه بلیط.",
+      "culturalTipPersian": "در گزارش‌های خیابانی جمله‌ها کوتاه و احساسی‌اند؛ روی اسم موضوع و صفت اصلی تمرکز کنید.",
+      "lines": [
+        {
+          "speaker": "Reporter",
+          "english": "We're outside Central Station asking commuters about the new electric buses.",
+          "persian": "بیرون ایستگاه مرکزی هستیم و از مسافران درباره اتوبوس‌های برقی جدید می‌پرسیم.",
+          "ipa": "/ɪˈlɛktrɪk ˈbʌsɪz/",
+          "tip": "گزارش خبری همیشه با مکان و موضوع شروع می‌شود.",
+          "keyWords": [
+            "commuters",
+            "electric buses"
+          ]
+        },
+        {
+          "speaker": "Commuter 1",
+          "english": "Honestly, the silence is amazing—I can actually hear my podcast now!",
+          "persian": "راستش سکوتشان شگفت‌انگیز است؛ الان واقعاً می‌توانم پادکستم را بشنوم!",
+          "ipa": "/ˈpɒdkɑːst/",
+          "tip": "اشاره ملموس به تغییر کیفیت زندگی.",
+          "keyWords": [
+            "silence",
+            "podcast"
+          ]
+        },
+        {
+          "speaker": "Commuter 2",
+          "english": "They're clean and reliable, though mornings still get packed around eight.",
+          "persian": "تمیز و مطمئنند، البته صبح‌ها حوالی ساعت هشت هنوز خیلی شلوغ می‌شوند.",
+          "ipa": "/rɪˈlaɪəbəl/",
+          "tip": "نقد سازنده و واقعی.",
+          "keyWords": [
+            "reliable",
+            "packed"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Has the faster route changed how often you leave your car at home?",
+          "persian": "آیا مسیر سریع‌تر تعداد دفعات استفاده نکردن از ماشین را تغییر داده؟",
+          "ipa": "/ruːt/",
+          "tip": "پرسش مستقیم درباره تغییر رفتار.",
+          "keyWords": [
+            "faster route"
+          ]
+        },
+        {
+          "speaker": "Commuter 2",
+          "english": "Yes! I used to drive three days a week, and now I take the bus every morning.",
+          "persian": "بله! قبلاً هفته‌ای سه روز رانندگی می‌کردم، ولی الان هر صبح اتوبوس سوار می‌شوم.",
+          "ipa": "/juːst tə draɪv/",
+          "tip": "مقایسه قبل و بعد عالی با «used to».",
+          "keyWords": [
+            "take the bus"
+          ]
+        },
+        {
+          "speaker": "Commuter 3",
+          "english": "I just wish weekend tickets were a little cheaper for students.",
+          "persian": "فقط کاش بلیط‌های آخر هفته برای دانشجویان کمی ارزان‌تر بود.",
+          "ipa": "/ˈtʃiːpə/",
+          "tip": "«I wish... were...» ساختار استاندارد آرزو.",
+          "keyWords": [
+            "cheaper"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Good point—we'll pass those views to city transport planners tonight.",
+          "persian": "نکته خوبی است؛ امشب این دیدگاه‌ها را به برنامه‌ریزان حمل‌ونقل شهر منتقل می‌کنیم.",
+          "ipa": "/ˈplænəz/",
+          "tip": "جمع‌بندی حرفه‌ای گزارشگر.",
+          "keyWords": [
+            "planners"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Back to the studio for the latest weather update.",
+          "persian": "برمی‌گردیم به استودیو برای آخرین خبر هواشناسی.",
+          "ipa": "/ˈstjuːdiəʊ/",
+          "tip": "عبارت کلاسیک انتقال خبر.",
+          "keyWords": [
+            "studio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_news_current_discussing_the_headlines",
+      "title": "Discussing today's headlines",
+      "titlePersian": "گفت‌وگو درباره تیترهای مهم خبر روز",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "News & Current Events",
+      "descriptionPersian": "مرور خبرهای فناوری، اقتصاد و محیط‌زیست با دوستان و جدا کردن واقعیت از تیتر جنجالی.",
+      "culturalTipPersian": "تیترهای خبری معمولاً برای جلب کلیک اغراق‌آمیز هستند — به آن «clickbait» می‌گویند!",
+      "lines": [
+        {
+          "speaker": "Sam",
+          "english": "Did you catch that headline about solar power beating coal last month?",
+          "persian": "آن تیتر درباره پیشی گرفتن برق خورشیدی از زغال‌سنگ در ماه پیش را دیدی؟",
+          "ipa": "/ˈsoʊlər ˈpaʊər/",
+          "tip": "«catch a headline» یعنی دیدن یا شنیدن خبر.",
+          "keyWords": [
+            "solar power"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "I did! I skimmed the article on the train—pretty encouraging news.",
+          "persian": "آره دیدم! مقاله را توی قطار سریع خواندم؛ خبر خیلی امیدبخشی است.",
+          "ipa": "/ɪnˈkɜːrɪdʒɪŋ/",
+          "tip": "«encouraging» یعنی دلگرم‌کننده و مثبت.",
+          "keyWords": [
+            "skimmed",
+            "encouraging"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Totally! It makes a nice change from all the gloomy stories lately.",
+          "persian": "دقیقاً! تنوع خوبی بین همه خبرهای ناامیدکننده اخیر است.",
+          "ipa": "/ˈɡluːmi/",
+          "tip": "«gloomy» یعنی گرفته، تاریک و ناامیدکننده.",
+          "keyWords": [
+            "gloomy stories"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "Though I always check the source before getting too excited about headlines.",
+          "persian": "البته قبل از زیادی هیجان‌زده شدن درباره تیترها همیشه منبع را چک می‌کنم.",
+          "ipa": "/tʃɛk ðə sɔːrs/",
+          "tip": "سواد رسانه‌ای مهم‌ترین مهارت عصر دیجیتال است.",
+          "keyWords": [
+            "source"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Smart habit—so many articles twist small studies into dramatic clickbait.",
+          "persian": "عادت هوشمندانه‌ای است؛ خیلی مقالات پژوهش‌های کوچک را به کلیک‌بیت بزرگ تبدیل می‌کنند.",
+          "ipa": "/ˈklɪkbeɪt/",
+          "tip": "«clickbait» تیتر فریبنده برای گرفتن کلیک.",
+          "keyWords": [
+            "clickbait"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "True! That's why reading past the first paragraph matters so much.",
+          "persian": "درسته! برای همین خواندن بعد از پاراگراف اول این‌قدر مهم است.",
+          "ipa": "/ˈpærəˌɡræf/",
+          "tip": "تأکید بر خواندن عمیق‌تر.",
+          "keyWords": [
+            "first paragraph"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "By the way, did you see the city library is staying open Sundays now?",
+          "persian": "راستی، دیدی کتابخانه شهر الان یکشنبه‌ها هم باز می‌ماند؟",
+          "ipa": "/ˈlaɪbrəri/",
+          "tip": "تلفظ دقیق «library» با سه هجاست.",
+          "keyWords": [
+            "city library"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "Wait really? That's my weekend reading spot sorted!",
+          "persian": "واقعاً؟ پس جای مطالعه آخر هفته‌ام جور شد!",
+          "ipa": "/ˈsɔːrtɪd/",
+          "tip": "«sorted» یعنی مرتب و قطعی شدن.",
+          "keyWords": [
+            "reading spot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_news_current_breaking_news_analysis",
+      "title": "Breaking news analysis",
+      "titlePersian": "تحلیل سریع و بی‌طرفانه یک خبر فوری",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "News & Current Events",
+      "descriptionPersian": "تمرین لحن تحلیلی مجری و کارشناس: جداسازی خبر تأییدشده از گمانه‌زنی اولیه.",
+      "culturalTipPersian": "در گزارش‌های تحلیلی عباراتی مثل «analysts caution» و «early reports suggest» دقت حرفه‌ای می‌سازند.",
+      "lines": [
+        {
+          "speaker": "Anchor",
+          "english": "Breaking this hour: global chipmakers announced a major supply partnership.",
+          "persian": "خبر فوری این ساعت: تراشه‌سازان جهانی یک همکاری بزرگ تأمین اعلام کردند.",
+          "ipa": "/ˈbrɛɪkɪŋ ˈpɑːrtnərʃɪp/",
+          "tip": "«Breaking this hour» شروع استاندارد خبر فوری است.",
+          "keyWords": [
+            "major supply"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Joining us for early analysis is technology correspondent Maya Chen.",
+          "persian": "برای تحلیل اولیه، مایا چن خبرنگار فناوری همراه ما است.",
+          "ipa": "/ˌkɔːrəˈspɑːndənt/",
+          "tip": "«correspondent» خبرنگار تخصصی مستقر یا موضوعی است.",
+          "keyWords": [
+            "correspondent"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Maya, what does this deal mean for everyday gadget prices?",
+          "persian": "مایا، این توافق چه معنایی برای قیمت روزمره دستگاه‌ها دارد؟",
+          "ipa": "/ˈɡædʒət/",
+          "tip": "پرسش ساده برای ترجمه خبر کلان به زندگی واقعی.",
+          "keyWords": [
+            "gadget prices"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Early reports suggest tighter cooperation could ease shortages within a year.",
+          "persian": "گزارش‌های اولیه نشان می‌دهد همکاری نزدیک‌تر می‌تواند ظرف یک سال کمبودها را کم کند.",
+          "ipa": "/ˈʃɔːrtɪdʒəz/",
+          "tip": "«shortage» یعنی کمبود عرضه.",
+          "keyWords": [
+            "shortages"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "However, analysts caution consumers not to expect sharp drops overnight.",
+          "persian": "با این حال، تحلیلگران به مصرف‌کنندگان هشدار می‌دهند انتظار افت ناگهانی یک‌شبه نداشته باشند.",
+          "ipa": "/ˈkɔːʃən/",
+          "tip": "«caution» به معنای هشدار محتاطانه است.",
+          "keyWords": [
+            "analysts caution"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "Are regulators expected to review the agreement closely?",
+          "persian": "آیا انتظار می‌رود نهادهای ناظر توافق را با دقت بررسی کنند؟",
+          "ipa": "/ˈrɛɡjəˌleɪtərz/",
+          "tip": "«regulators» نهادهای قانونی نظارت بر بازارند.",
+          "keyWords": [
+            "regulators"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Almost certainly—competition watchdogs will examine pricing transparency first.",
+          "persian": "تقریباً قطعاً؛ نهادهای رقابت اول شفافیت قیمت‌گذاری را می‌سنجند.",
+          "ipa": "/ˈwɑːtʃdɔːɡz/",
+          "tip": "«watchdog» نهاد مستقل ناظر بر بازار یا حقوق عمومی است.",
+          "keyWords": [
+            "watchdogs",
+            "transparency"
+          ]
+        },
+        {
+          "speaker": "Anchor",
+          "english": "We'll stay on top of this developing story throughout the evening.",
+          "persian": "در طول شب این خبر در حال تکمیل را لحظه‌به‌لحظه دنبال می‌کنیم.",
+          "ipa": "/dɪˈvɛləpɪŋ ˈstɔːri/",
+          "tip": "«developing story» خبری است که جزئیاتش هنوز در حال انتشار است.",
+          "keyWords": [
+            "developing story"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_news_current_vox_pop_global_issues",
+      "title": "Vox pop: Global challenges & hope",
+      "titlePersian": "مصاحبه مردمی: چالش‌های جهانی و امیدواری",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "News & Current Events",
+      "descriptionPersian": "پاسخ‌های متفاوت و تأمل‌برانگیز به سؤال «کدام اقدام کوچک بیشترین امید را می‌دهد؟».",
+      "culturalTipPersian": "در مکالمات درباره موضوعات جهانی، ترکیب صفت‌های دقیق مثل «practical»، «collective» و «encouraging» سطح بیان را بالا می‌برد.",
+      "lines": [
+        {
+          "speaker": "Reporter",
+          "english": "With so many big global challenges in the news, what still gives you hope?",
+          "persian": "با این همه چالش بزرگ جهانی در خبرها، چه چیزی هنوز به شما امید می‌دهد؟",
+          "ipa": "/ˈɡləʊbəl ˈtʃælɪndʒɪz/",
+          "tip": "سؤال عمیق برای گرفتن پاسخ‌های واقعی.",
+          "keyWords": [
+            "global challenges"
+          ]
+        },
+        {
+          "speaker": "Guest 1",
+          "english": "Honestly, young people refusing to treat big problems as someone else's job.",
+          "persian": "راستش جوان‌هایی که حاضر نیستند مشکلات بزرگ را وظیفه دیگران بدانند.",
+          "ipa": "/rɪˈfjuːzɪŋ/",
+          "tip": "بیان روشن نسل فعال.",
+          "keyWords": [
+            "someone else's job"
+          ]
+        },
+        {
+          "speaker": "Guest 2",
+          "english": "For me, practical local action—community gardens, repair cafés, and shared tools.",
+          "persian": "برای من، اقدامات عملی محلی؛ باغچه‌های جمعی، کافه‌های تعمیر و ابزارهای اشتراکی.",
+          "ipa": "/ˈpræktɪkəl/",
+          "tip": "«repair café» جایی است که مردم رایگان وسایلشان را تعمیر می‌کنند.",
+          "keyWords": [
+            "local action",
+            "repair cafés"
+          ]
+        },
+        {
+          "speaker": "Guest 2",
+          "english": "It turns anxiety into something useful you can actually hold in your hands.",
+          "persian": "اضطراب را تبدیل به کاری مفید می‌کند که می‌توانی در دستت لمسش کنی.",
+          "ipa": "/æŋˈzaɪəti/",
+          "tip": "جمله‌ای الهام‌بخش و دقیق.",
+          "keyWords": [
+            "anxiety"
+          ]
+        },
+        {
+          "speaker": "Guest 3",
+          "english": "Scientific breakthroughs amaze me—cleaner batteries and faster medical tests.",
+          "persian": "جهش‌های علمی حیرت‌زده‌ام می‌کند؛ باتری‌های پاک‌تر و آزمایش‌های پزشکی سریع‌تر.",
+          "ipa": "/ˈbreɪkθruːz/",
+          "tip": "«breakthrough» یعنی پیشرفت علمی بزرگ و ناگهانی.",
+          "keyWords": [
+            "breakthroughs"
+          ]
+        },
+        {
+          "speaker": "Guest 3",
+          "english": "When experts collaborate across borders, progress moves astonishingly fast.",
+          "persian": "وقتی متخصصان فراتر از مرزها همکاری می‌کنند، پیشرفت شگفت‌انگیز سریع می‌شود.",
+          "ipa": "/əˈstɒnɪʃɪŋli/",
+          "tip": "«across borders» یعنی همکاری بین‌المللی.",
+          "keyWords": [
+            "collaborate"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "It sounds like local kindness and global science make a powerful pair.",
+          "persian": "به نظر می‌رسد مهربانی محلی و علم جهانی جفت قدرتمندی می‌سازند.",
+          "ipa": "/ˈpaʊəfəl pɛə/",
+          "tip": "جمع‌بندی شاعرانه و روشن.",
+          "keyWords": [
+            "powerful pair"
+          ]
+        },
+        {
+          "speaker": "Guest 1",
+          "english": "Exactly—every small effort counts more than people realize.",
+          "persian": "دقیقاً؛ هر تلاش کوچک بیشتر از آن‌که مردم بفهمند حساب می‌شود.",
+          "ipa": "/ˈɛfət kaʊnts/",
+          "tip": "پایان انگیزشی عالی.",
+          "keyWords": [
+            "small effort"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_news_current_news_sounds_drill_linking_and_stress",
+      "title": "Drill: Broadcast linking & stress",
+      "titlePersian": "تمرین تلفظ: ریتم و تکیه گویندگان خبر",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Pronunciation",
+      "topic": "News & Current Events",
+      "descriptionPersian": "تمرین صداسازی دقیق، مکث نفس‌گیری و تکیه روی افعال و آمار در خوانش خبر.",
+      "culturalTipPersian": "گویندگان حرفه‌ای هر جمله را به «بسته‌های معنایی» (thought groups) کوتاه تقسیم می‌کنند.",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "In the NEWS today, rail strikes entered their SECOND day.",
+          "persian": "در اخبار امروز، اعتصابات ریلی وارد دومین روز خود شد.",
+          "ipa": "/reɪl straɪks/",
+          "tip": "مکث کوتاه بعد از «today» و تکیه روی کلمات کلیدی.",
+          "keyWords": [
+            "rail strikes"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Officials announced an AGREEMENT late LAST night.",
+          "persian": "مقامات اواخر دیشب یک توافق اعلام کردند.",
+          "ipa": "/əˈɡriːmənt/",
+          "tip": "«an agreement» کاملاً متصل خوانده می‌شود.",
+          "keyWords": [
+            "AGREEMENT"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Turn off the noise and LISTEN to the rhythm.",
+          "persian": "صدا را خاموش کن و به ریتم جمله گوش بده.",
+          "ipa": "/ˈrɪðəm/",
+          "tip": "در انگلیسی ریتم روی تکیه‌های منظم سوار است.",
+          "keyWords": [
+            "rhythm"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Temperatures climbed to a RECORD thirty-eight degrees.",
+          "persian": "دما به رکورد بی‌سابقه سی‌وهشت درجه رسید.",
+          "ipa": "/ˈrɛkɔːd/",
+          "tip": "اسم «RE-cord» تکیه اول دارد.",
+          "keyWords": [
+            "RECORD"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Millions tuned in to WATCH the live broadcast.",
+          "persian": "میلیون‌ها نفر برای تماشای پخش زنده همراه شدند.",
+          "ipa": "/ˈbrɔːdkɑːst/",
+          "tip": "«tune in» یعنی شنیدن یا دیدن برنامه رادیویی/تلویزیونی.",
+          "keyWords": [
+            "tuned in",
+            "broadcast"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Investigators are LOOKING into the cause of the outage.",
+          "persian": "بازرسان در حال بررسی علت قطعی هستند.",
+          "ipa": "/ˈaʊtɪdʒ/",
+          "tip": "«outage» یعنی قطعی برق یا اینترنت.",
+          "keyWords": [
+            "LOOKING into",
+            "outage"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Pause right before a key number to give listeners time.",
+          "persian": "درست قبل از عدد مهم مکث کن تا شنونده فرصت جذب داشته باشد.",
+          "ipa": "/pɔːz/",
+          "tip": "تکنیک اصلی گویندگان BBC و NPR.",
+          "keyWords": [
+            "key number"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Steady pace plus crisp endings builds instant authority.",
+          "persian": "سرعت پایدار به اضافه پایان شفاف کلمات فوری وقار ایجاد می‌کند.",
+          "ipa": "/ɔːˈθɒrɪti/",
+          "tip": "«authority» یعنی اقتدار و اعتماد در صدا.",
+          "keyWords": [
+            "Steady pace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_news_current_tech_update",
+      "title": "Quick morning tech update",
+      "titlePersian": "مرور کوتاه اخبار جدید فناوری",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "News & Current Events",
+      "descriptionPersian": "خلاصه سبک و کاربردی از پیشرفت‌های باتری، ترجمه زنده و ابزارهای روزمره.",
+      "culturalTipPersian": "برای تعریف خبر فناوری به زبان ساده، اول بگویید «چه مشکلی را حل می‌کند» و بعد نامش را بیاورید.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "english": "Welcome to your two-minute tech update for Wednesday!",
+          "persian": "به مرور دودقیقه‌ای فناوری چهارشنبه خوش آمدید!",
+          "ipa": "/tuː ˈmɪnɪt/",
+          "tip": "شروع پرانرژی و کوتاه.",
+          "keyWords": [
+            "tech update"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "First up: a new phone battery prototype charges fully in under ten minutes.",
+          "persian": "اولین خبر: نمونه اولیه یک باتری موبایل جدید در کمتر از ده دقیقه کامل شارژ می‌شود.",
+          "ipa": "/ˈproʊtəˌtaɪp/",
+          "tip": "«prototype» نسخه آزمایشی اولیه است.",
+          "keyWords": [
+            "prototype"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Makers say it stays healthy after more than a thousand charge cycles.",
+          "persian": "سازندگان می‌گویند پس از بیش از هزار چرخه شارژ همچنان سالم می‌ماند.",
+          "ipa": "/ˈsaɪkəlz/",
+          "tip": "«charge cycle» یعنی یک بار پر و خالی شدن کامل.",
+          "keyWords": [
+            "charge cycles"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "In app news, live captioning now supports twelve additional languages offline.",
+          "persian": "در اخبار اپ‌ها، زیرنویس زنده اکنون دوازده زبان جدید را به صورت آفلاین پشتیبانی می‌کند.",
+          "ipa": "/ˈkæpʃənɪŋ/",
+          "tip": "«captioning» تبدیل زنده صدا به متن روی صفحه است.",
+          "keyWords": [
+            "live captioning",
+            "offline"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "That's a huge win for travelers navigating busy stations without roaming data.",
+          "persian": "این یک موفقیت بزرگ برای مسافرانی است که بدون اینترنت رومینگ در ایستگاه‌ها تردد می‌کنند.",
+          "ipa": "/ˈroʊmɪŋ/",
+          "tip": "«roaming» استفاده از سیم‌کارت در کشور دیگر است.",
+          "keyWords": [
+            "roaming data"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Meanwhile, major browsers are rolling out simpler one-tap privacy dashboards.",
+          "persian": "در همین حال، مرورگرهای بزرگ داشبوردهای ساده یک‌کلیکه حریم خصوصی را عرضه می‌کنند.",
+          "ipa": "/ˈprɑɪvəsi/",
+          "tip": "«rolling out» یعنی عرضه تدریجی به کاربران.",
+          "keyWords": [
+            "rolling out",
+            "privacy"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "And our quick tip today: restart your router once a month for smoother speeds.",
+          "persian": "و نکته سریع امروز: ماهی یک بار مودمتان را ریستارت کنید تا سرعت روان‌تر بماند.",
+          "ipa": "/ˈsmuːðər/",
+          "tip": "اضافه کردن یک ترفند عملی بخش خبر را کاربردی می‌کند.",
+          "keyWords": [
+            "quick tip"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Catch you tomorrow with more practical headlines from the tech world!",
+          "persian": "فردا با تیترهای کاربردی بیشتری از دنیای فناوری می‌بینمتان!",
+          "ipa": "/ˈpræktɪkəl/",
+          "tip": "پایان شاد و صمیمی.",
+          "keyWords": [
+            "practical headlines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_news_current_reacting_to_news",
+      "title": "Reacting to good and bad news",
+      "titlePersian": "واکنش طبیعی به خبرهای خوب و بد",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "News & Current Events",
+      "descriptionPersian": "عبارات همدلانه، شاد و واقعی تا پاسخ‌هایتان هیچ‌وقت خشک و تکراری نشود.",
+      "culturalTipPersian": "در انگلیسی واکنش سریع و کوتاه احساسی به اندازه خود خبر مهم است!",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "That's incredible news—I'm so happy for you!",
+          "persian": "چه خبر فوق‌العاده‌ای؛ خیلی برایت خوشحالم!",
+          "ipa": "/ɪnˈkrɛdəbəl/",
+          "tip": "واکنش گرم برای خبرهای بزرگ و خوب.",
+          "keyWords": [
+            "incredible news"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "You must be over the moon right now!",
+          "persian": "الان حتماً از خوشحالی روی ابرها هستی!",
+          "ipa": "/ˈoʊvər ðə muːn/",
+          "tip": "«over the moon» یعنی بی‌نهایت خوشحال.",
+          "keyWords": [
+            "over the moon"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "All your hard work finally paid off!",
+          "persian": "بالاخره همه زحمت‌هایت جواب داد!",
+          "ipa": "/peɪd ɒf/",
+          "tip": "«pay off» یعنی نتیجه دادن تلاش.",
+          "keyWords": [
+            "paid off"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Oh no, I'm really sorry to hear that.",
+          "persian": "اوه نه، واقعاً از شنیدنش متأسفم.",
+          "ipa": "/ˈsɔːri tə hɪr/",
+          "tip": "واکنش ساده و همدلانه برای خبر بد.",
+          "keyWords": [
+            "sorry to hear"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That must be really tough—I'm here if you need to talk.",
+          "persian": "حتماً خیلی سخت بوده؛ اگر خواستی حرف بزنی کنارت هستم.",
+          "ipa": "/tʌf/",
+          "tip": "در «tough» ترکیب «gh» صدای /f/ می‌دهد.",
+          "keyWords": [
+            "really tough"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Wait, are you serious? I didn't see that coming!",
+          "persian": "صبر کن، جدی می‌گی؟ اصلاً انتظارش را نداشتم!",
+          "ipa": "/ˈsɪriəs/",
+          "tip": "واکنش طبیعی به خبر غافلگیرکننده.",
+          "keyWords": [
+            "serious"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "What a relief—I'm glad everyone is safe.",
+          "persian": "چه خیال‌راحتی؛ خوشحالم همه در امان هستند.",
+          "ipa": "/rɪˈliːf/",
+          "tip": "بعد از یک نگرانی یا حادثه.",
+          "keyWords": [
+            "relief"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Fingers crossed everything works out smoothly!",
+          "persian": "امیدوارم همه‌چیز به خوبی و نرمی پیش برود!",
+          "ipa": "/ˈfɪŋɡərz krɔːst/",
+          "tip": "آرزوی موفقیت و خوش‌شانسی.",
+          "keyWords": [
+            "Fingers crossed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_culture_and_traditions_comparing_customs",
+      "title": "Comparing customs",
+      "titlePersian": "مقایسه آداب و رسوم",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Culture & Traditions",
+      "descriptionPersian": "گفت‌وگویی صمیمی درباره تفاوت‌های فرهنگی در مهمانی، سلام و احوال‌پرسی و آداب معاشرت.",
+      "culturalTipPersian": "هنگام مقایسه فرهنگ‌ها از عبارت‌هایی مثل «tend to» و «it's considered polite» استفاده کنید تا لحنتان محترمانه و طبیعی باشد.",
+      "lines": [
+        {
+          "speaker": "Maya",
+          "english": "Is it true that people in your country always take their shoes off indoors?",
+          "persian": "آیا درست است که مردم کشور شما همیشه داخل خانه کفش‌هایشان را درمی‌آورند؟",
+          "ipa": "/ˈʃuːz ɒf ɪnˈdɔːz/",
+          "tip": "در لهجه بریتانیایی «off» و «indoors» با مصوت گرد ادا می‌شوند.",
+          "keyWords": [
+            "take their shoes off",
+            "indoors"
+          ]
+        },
+        {
+          "speaker": "Ali",
+          "english": "Yes, almost everywhere! It keeps the carpets clean and feels more respectful.",
+          "persian": "بله، تقریباً همه‌جا! این کار فرش‌ها را تمیز نگه می‌دارد و محترمانه‌تر به نظر می‌رسد.",
+          "ipa": "/rɪˈspɛktfʊl/",
+          "tip": "تکیه روی هجای دوم «re-SPECT-ful» قرار دارد.",
+          "keyWords": [
+            "carpets clean",
+            "respectful"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "In Britain, people sometimes leave them on unless the host asks.",
+          "persian": "در بریتانیا، مردم گاهی کفش را نگه می‌دارند مگر اینکه میزبان درخواست کند.",
+          "ipa": "/ənˈlɛs ðə həʊst/",
+          "tip": "«unless» یعنی «مگر اینکه» و بعد از آن فعل مثبت می‌آید.",
+          "keyWords": [
+            "unless",
+            "host asks"
+          ]
+        },
+        {
+          "speaker": "Ali",
+          "english": "What about arriving on time for dinner? Is being a bit late okay?",
+          "persian": "درباره به‌موقع رسیدن برای شام چطور؟ کمی دیر رسیدن اشکالی ندارد؟",
+          "ipa": "/əˈraɪvɪŋ ɒn taɪm/",
+          "tip": "«on time» یعنی دقیقاً سر ساعت مشخص.",
+          "keyWords": [
+            "on time",
+            "bit late"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "About ten minutes late is considered polite so the host isn't rushed.",
+          "persian": "حدود ده دقیقه تأخیر مودبانه به حساب می‌آید تا میزبان تحت فشار نباشد.",
+          "ipa": "/kənˈsɪdəd pəˈlaɪt/",
+          "tip": "ساختار «is considered + صفت» برای بیان هنجارهای اجتماعی عالی است.",
+          "keyWords": [
+            "considered polite",
+            "rushed"
+          ]
+        },
+        {
+          "speaker": "Ali",
+          "english": "Oh, that's similar to us! Bringing sweets or tea is also very common.",
+          "persian": "اوه، این شبیه ماست! آوردن شیرینی یا چای هم خیلی رایج است.",
+          "ipa": "/ˈsɪmɪlə tə/",
+          "tip": "حرف اضافه «similar» همیشه «to» است.",
+          "keyWords": [
+            "similar to",
+            "very common"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "I love learning these little differences before visiting somewhere new.",
+          "persian": "دوست دارم قبل از سفر به یک جای جدید این تفاوت‌های کوچک را یاد بگیرم.",
+          "ipa": "/ˈdɪfrənsɪz/",
+          "tip": "کلمه «differences» معمولاً سه‌هجایی خوانده می‌شود.",
+          "keyWords": [
+            "little differences",
+            "somewhere new"
+          ]
+        },
+        {
+          "speaker": "Ali",
+          "english": "Same here—it makes every conversation with locals much warmer.",
+          "persian": "من هم همین‌طور؛ باعث می‌شود هر گفت‌وگو با مردم محلی خیلی گرم‌تر شود.",
+          "ipa": "/ˈləʊkəlz/",
+          "tip": "«locals» یعنی ساکنان بومی یک منطقه.",
+          "keyWords": [
+            "locals",
+            "much warmer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_culture_and_traditions_a_tradition_interview",
+      "title": "A tradition interview",
+      "titlePersian": "مصاحبه درباره یک رسم قدیمی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Culture & Traditions",
+      "descriptionPersian": "مصاحبه‌ای جذاب با یک مهمان درباره ریشه و معنای یک سنت خانوادگی که نسل به نسل منتقل شده است.",
+      "culturalTipPersian": "در مصاحبه‌های فرهنگی، عبارت «passed down through generations» بسیار طبیعی و پرکاربرد است.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "english": "Welcome to the show! Tell us about a tradition your family treasures.",
+          "persian": "به برنامه خوش آمدید! از یک رسم که خانواده‌تان برایتان ارزشمند است بگویید.",
+          "ipa": "/ˈtrɛʒərz/",
+          "tip": "فعل «treasure» یعنی بسیار گرامی و ارزشمند دانستن.",
+          "keyWords": [
+            "tradition",
+            "treasures"
+          ]
+        },
+        {
+          "speaker": "Elena",
+          "english": "Every autumn, we gather to bake bread using my grandmother's wooden bowl.",
+          "persian": "هر پاییز دور هم جمع می‌شویم تا با کاسه چوبی مادربزرگم نان بپزیم.",
+          "ipa": "/ˈɔːtəm/",
+          "tip": "حرف «n» در پایان «autumn» تلفظ نمی‌شود.",
+          "keyWords": [
+            "gather",
+            "wooden bowl"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "How long has that recipe been passed down in your family?",
+          "persian": "این دستور پخت چند وقت است که در خانواده شما نسل به نسل منتقل شده؟",
+          "ipa": "/pæst daʊn/",
+          "tip": "فعل عبارتی «pass down» یعنی به نسل بعدی منتقل کردن.",
+          "keyWords": [
+            "passed down",
+            "recipe"
+          ]
+        },
+        {
+          "speaker": "Elena",
+          "english": "For over a century! Nobody writes it down—we just learn by watching.",
+          "persian": "بیش از یک قرن! هیچ‌کس آن را نمی‌نویسد، فقط با تماشا کردن یاد می‌گیریم.",
+          "ipa": "/ˈsɛntʃəri/",
+          "tip": "«century» یعنی صد سال یا یک قرن.",
+          "keyWords": [
+            "over a century",
+            "watching"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "What does the gathering mean to the younger kids today?",
+          "persian": "این دورهمی امروز برای بچه‌های کوچک‌تر چه معنایی دارد؟",
+          "ipa": "/ˈɡæðərɪŋ/",
+          "tip": "تلفظ «th» در «gathering» نرم و صدادار /ð/ است.",
+          "keyWords": [
+            "gathering",
+            "younger kids"
+          ]
+        },
+        {
+          "speaker": "Elena",
+          "english": "It connects them to our roots and slows everyone down for one afternoon.",
+          "persian": "آن‌ها را به ریشه‌هایمان وصل می‌کند و برای یک بعدازظهر سرعت زندگی همه را کم می‌کند.",
+          "ipa": "/ruːts/",
+          "tip": "«roots» اینجا به معنای ریشه‌های خانوادگی و فرهنگی است.",
+          "keyWords": [
+            "roots",
+            "slows everyone down"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Do you think you'll ever change part of the tradition?",
+          "persian": "فکر می‌کنید روزی بخشی از این رسم را تغییر دهید؟",
+          "ipa": "/ˈɛvər tʃeɪndʒ/",
+          "tip": "پرسش باز برای ادامه مصاحبه.",
+          "keyWords": [
+            "change part",
+            "tradition"
+          ]
+        },
+        {
+          "speaker": "Elena",
+          "english": "Maybe add new spices, but the heart of it—being together—stays the same.",
+          "persian": "شاید ادویه‌های جدید اضافه کنیم، اما قلب ماجرا یعنی کنار هم بودن ثابت می‌ماند.",
+          "ipa": "/stɛɪz ðə seɪm/",
+          "tip": "تضاد زیبای تغییر جزئی در کنار ثابت ماندن اصل.",
+          "keyWords": [
+            "spices",
+            "stays the same"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_culture_and_traditions_describing_a_celebration",
+      "title": "Describing a celebration",
+      "titlePersian": "توصیف یک جشن و مراسم",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Culture & Traditions",
+      "descriptionPersian": "بیان حال‌وهوا، غذاها، لباس‌ها و حس‌وحال یک جشن ملی یا خانوادگی به زبان ساده و پرجزئیات.",
+      "culturalTipPersian": "برای زنده کردن توصیفتان از حواس مختلف (رنگ، بو، صدا) مثل «scent of», «bright lanterns» و «fills the air» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Sam",
+          "english": "What's your favorite celebration of the whole year?",
+          "persian": "جشن محبوبت در کل سال کدام است؟",
+          "ipa": "/ˌsɛlɪˈbreɪʃən/",
+          "tip": "تکیه اصلی روی هجای سوم «ce-le-BRA-tion» است.",
+          "keyWords": [
+            "favorite celebration",
+            "whole year"
+          ]
+        },
+        {
+          "speaker": "Nadia",
+          "english": "Definitely our spring new year! Everything feels fresh and hopeful.",
+          "persian": "قطعاً سال نو بهاری ما! همه‌چیز تازه و امیدوارکننده حس می‌شود.",
+          "ipa": "/ˈdɛfɪnətli/",
+          "tip": "در گفتار سریع بریتانیایی معمولاً سه‌هجایی شنیده می‌شود.",
+          "keyWords": [
+            "spring new year",
+            "hopeful"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "How do people usually decorate their homes for it?",
+          "persian": "مردم معمولاً خانه‌هایشان را برای آن چطور تزئین می‌کنند؟",
+          "ipa": "/ˈdɛkəreɪt/",
+          "tip": "فعل «decorate» یعنی تزئین کردن.",
+          "keyWords": [
+            "decorate",
+            "their homes"
+          ]
+        },
+        {
+          "speaker": "Nadia",
+          "english": "We set a colorful table with flowers, painted eggs, and fresh herbs.",
+          "persian": "یک میز رنگارنگ با گل، تخم‌مرغ‌های رنگ‌شده و سبزی تازه می‌چینیم.",
+          "ipa": "/ˈkʌləfʊl/",
+          "tip": "در انگلیسی بریتانیایی حرف «h» در «herbs» تلفظ می‌شود (/hɜːbz/) ولی در آمریکایی بی‌صدا است.",
+          "keyWords": [
+            "colorful table",
+            "fresh herbs"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "That sounds lovely! Are there special dishes everyone looks forward to?",
+          "persian": "خیلی دوست‌داشتنی به نظر می‌رسد! غذاهای خاصی هست که همه منتظرش باشند؟",
+          "ipa": "/lʊks ˈfɔːwəd tuː/",
+          "tip": "بعد از «look forward to» اسم یا فعل با «ing» می‌آید.",
+          "keyWords": [
+            "special dishes",
+            "looks forward to"
+          ]
+        },
+        {
+          "speaker": "Nadia",
+          "english": "Oh yes, herbed rice with fish—the aroma fills the whole neighborhood.",
+          "persian": "اوه بله، سبزی‌پلو با ماهی؛ عطرش کل محله را پر می‌کند.",
+          "ipa": "/əˈrəʊmə/",
+          "tip": "«aroma» برای بوی خوش غذا و قهوه به کار می‌رود.",
+          "keyWords": [
+            "aroma",
+            "neighborhood"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Do families visit each other for days?",
+          "persian": "آیا خانواده‌ها چند روز به دیدن هم می‌روند؟",
+          "ipa": "/ˈvɪzɪt iːtʃ ˈʌðə/",
+          "tip": "«each other» یعنی همدیگر.",
+          "keyWords": [
+            "visit each other",
+            "for days"
+          ]
+        },
+        {
+          "speaker": "Nadia",
+          "english": "Yes, almost two weeks of tea, laughter, and catching up with relatives.",
+          "persian": "بله، تقریباً دو هفته چای، خنده و گپ زدن با اقوام.",
+          "ipa": "/ˈrɛlətɪvz/",
+          "tip": "«relatives» یعنی خویشاوندان و فامیل.",
+          "keyWords": [
+            "laughter",
+            "relatives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_culture_and_traditions_a_festival_i_love",
+      "title": "A festival I love",
+      "titlePersian": "جشنواره‌ای که دوست دارم",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Culture & Traditions",
+      "descriptionPersian": "صحبت ساده و پرانرژی درباره یک جشنواره موسیقی، فانوس یا خیابان که تجربه به‌یادماندنی ساخته است.",
+      "culturalTipPersian": "از صفت‌های قوی مثل «unforgettable» و «lively» به‌جای تکرار «very good» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Every summer, my town hosts a lively lantern festival by the river.",
+          "persian": "هر تابستان شهر ما یک جشنواره فانوس پرشور کنار رودخانه برگزار می‌کند.",
+          "ipa": "/ˈlæntən/",
+          "tip": "«lantern» یعنی فانوس یا چراغ تزئینی.",
+          "keyWords": [
+            "lively",
+            "lantern festival"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Thousands of families walk down with paper lights as the sun sets.",
+          "persian": "با غروب خورشید هزاران خانواده با چراغ‌های کاغذی پایین می‌آیند.",
+          "ipa": "/ˈθaʊzəndz/",
+          "tip": "«as the sun sets» تصویرسازی ساده و زیبایی است.",
+          "keyWords": [
+            "paper lights",
+            "sun sets"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Local bands play acoustic music on wooden stages along the water.",
+          "persian": "گروه‌های محلی موسیقی آکوستیک را روی سکوهای چوبی کنار آب اجرا می‌کنند.",
+          "ipa": "/əˈkuːstɪk/",
+          "tip": "«acoustic» یعنی بدون آمپلی‌فایر برقی سنگین و طبیعی.",
+          "keyWords": [
+            "local bands",
+            "wooden stages"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The smell of grilled corn and sweet pastries is absolutely amazing.",
+          "persian": "بوی ذرت کبابی و شیرینی‌های تازه واقعاً فوق‌العاده است.",
+          "ipa": "/ˈpeɪstriz/",
+          "tip": "«pastries» یعنی انواع شیرینی و پیراشکی.",
+          "keyWords": [
+            "grilled corn",
+            "pastries"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "What I love most is seeing strangers smile and share seats together.",
+          "persian": "چیزی که بیشتر از همه دوست دارم دیدن لبخند غریبه‌ها و شریک شدن صندلی‌هاست.",
+          "ipa": "/ˈstreɪndʒəz/",
+          "tip": "«What I love most is...» شروعی عالی برای تأکید در مکالمه است.",
+          "keyWords": [
+            "strangers smile",
+            "share seats"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "At nine o'clock, everyone releases their floating lantern at the same time.",
+          "persian": "ساعت نه همه فانوس‌های شناورشان را همزمان رها می‌کنند.",
+          "ipa": "/rɪˈliːsɪz/",
+          "tip": "فعل «release» یعنی رها کردن.",
+          "keyWords": [
+            "floating lantern",
+            "same time"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The dark river suddenly looks like a sky full of moving stars.",
+          "persian": "رودخانه تاریک ناگهان شبیه آسمانی پر از ستاره‌های متحرک می‌شود.",
+          "ipa": "/ˈmuːvɪŋ stɑːz/",
+          "tip": "تشبیه ساده که توصیف را بسیار زنده می‌کند.",
+          "keyWords": [
+            "dark river",
+            "moving stars"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It's a free, peaceful night I look forward to every single year.",
+          "persian": "شبی رایگان و آرامش‌بخش است که هر سال منتظرش هستم.",
+          "ipa": "/ˈpiːsfʊl/",
+          "tip": "در «peaceful» مصوت کشیده /iː/ ادا می‌شود و حرف «e» پایانی «peace» بی‌صدا است.",
+          "keyWords": [
+            "peaceful night",
+            "every single year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_culture_and_traditions_culture_phrases",
+      "title": "Useful culture phrases",
+      "titlePersian": "عبارات کاربردی درباره فرهنگ",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Culture & Traditions",
+      "descriptionPersian": "هشت عبارت آماده و محترمانه برای پرسیدن درباره آداب محلی و جلوگیری از سوءتفاهم فرهنگی.",
+      "culturalTipPersian": "وقتی در کشور جدیدی هستید، جملات کوتاه و فروتنانه مثل «I didn't want to commit a faux pas» یا «What's the custom here?» خیلی به کار می‌آیند.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "When in Rome, do as the Romans do.",
+          "persian": "خواهی نشوی رسوا، هم‌رنگ جماعت شو.",
+          "ipa": "/wɛn ɪn rəʊm/",
+          "tip": "ضرب‌المثل معروف درباره احترام به آداب و رسوم محلی.",
+          "keyWords": [
+            "When in Rome",
+            "Romans do"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Is there any local etiquette I should know about beforehand?",
+          "persian": "آیا آداب معاشرت محلی خاصی هست که باید از قبل بدانم؟",
+          "ipa": "/ˈɛtɪkɛt/",
+          "tip": "«etiquette» یعنی آداب معاشرت و رفتار مودبانه.",
+          "keyWords": [
+            "local etiquette",
+            "beforehand"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'd love to learn more about the meaning behind this custom.",
+          "persian": "خیلی دوست دارم درباره معنای پشت این رسم بیشتر بدانم.",
+          "ipa": "/ˈmiːnɪŋ bɪˈhaɪnd/",
+          "tip": "لحن کنجکاو و محترمانه برای شروع گفت‌وگو.",
+          "keyWords": [
+            "meaning behind",
+            "this custom"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Please tell me if I accidentally do something impolite.",
+          "persian": "لطفاً اگر اشتباهی کار نامودبانه‌ای کردم به من بگویید.",
+          "ipa": "/ˌɪmpəˈlaɪt/",
+          "tip": "«impolite» یعنی بی‌ادب یا نامناسب.",
+          "keyWords": [
+            "accidentally",
+            "impolite"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It's a deeply rooted tradition that brings the community together.",
+          "persian": "این یک سنت ریشه‌دار است که جامعه را دور هم جمع می‌کند.",
+          "ipa": "/ˈdiːpli ˈruːtɪd/",
+          "tip": "«deeply rooted» یعنی عمیقاً ریشه‌دار.",
+          "keyWords": [
+            "deeply rooted",
+            "community"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That must be a huge part of your cultural identity.",
+          "persian": "این حتماً بخش بزرگی از هویت فرهنگی شماست.",
+          "ipa": "/ˈkʌltʃərəl aɪˈdɛntɪti/",
+          "tip": "ترکیب رسمی و زیبا برای نشان دادن درک عمیق.",
+          "keyWords": [
+            "cultural identity",
+            "huge part"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We try to keep the spirit of the holiday alive.",
+          "persian": "سعی می‌کنیم روح و حال‌وهوای این عید را زنده نگه داریم.",
+          "ipa": "/kiːp ðə ˈspɪrɪt/",
+          "tip": "«keep ... alive» یعنی زنده و پایدار نگه داشتن.",
+          "keyWords": [
+            "spirit",
+            "alive"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Different cultures see time and hospitality very differently.",
+          "persian": "فرهنگ‌های مختلف زمان و مهمان‌نوازی را بسیار متفاوت می‌بینند.",
+          "ipa": "/ˌhɒspɪˈtæləti/",
+          "tip": "تکیه روی «TAL» در «hos-pi-TAL-i-ty» قرار دارد.",
+          "keyWords": [
+            "hospitality",
+            "differently"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_environment_discussing_recycling",
+      "title": "Discussing recycling",
+      "titlePersian": "گفت‌وگو درباره بازیافت",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Environment",
+      "descriptionPersian": "مکالمه روزمره درباره تفکیک زباله، ظرف‌های قابل بازیافت و کاهش مصرف پلاستیک در خانه.",
+      "culturalTipPersian": "فعل‌های «rinse out»، «sort» و «cut down on» هسته اصلی مکالمات محیط‌زیستی روزمره هستند.",
+      "lines": [
+        {
+          "speaker": "Tom",
+          "english": "Wait—does this takeaway coffee cup go in the recycling bin?",
+          "persian": "صبر کن؛ این لیوان قهوه بیرون‌بر در سطل بازیافت می‌رود؟",
+          "ipa": "/ˈteɪkəweɪ/",
+          "tip": "در بریتانیا «takeaway» و در آمریکا «takeout» رایج‌تر است.",
+          "keyWords": [
+            "takeaway",
+            "recycling bin"
+          ]
+        },
+        {
+          "speaker": "Sara",
+          "english": "Usually not! Most paper cups have a thin plastic lining inside.",
+          "persian": "معمولاً نه! بیشتر لیوان‌های کاغذی لایه پلاستیکی نازکی داخلشان دارند.",
+          "ipa": "/ˈlaɪnɪŋ/",
+          "tip": "«lining» یعنی آستر یا لایه داخلی.",
+          "keyWords": [
+            "plastic lining",
+            "paper cups"
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "english": "I had no idea. No wonder people get confused about sorting.",
+          "persian": "اصلاً نمی‌دانستم. عجیب نیست که مردم موقع تفکیک سردرگم می‌شوند.",
+          "ipa": "/ˈsɔːtɪŋ/",
+          "tip": "«no wonder» یعنی جای تعجب نیست که.",
+          "keyWords": [
+            "no wonder",
+            "sorting"
+          ]
+        },
+        {
+          "speaker": "Sara",
+          "english": "Yeah, the easiest rule is to rinse out glass jars and metal tins first.",
+          "persian": "آره، ساده‌ترین قانون این است که اول شیشه‌ها و قوطی‌های فلزی را آبکشی کنیم.",
+          "ipa": "/rɪns aʊt/",
+          "tip": "«rinse out» یعنی با آب شستن و تمیز کردن داخل ظرف.",
+          "keyWords": [
+            "rinse out",
+            "metal tins"
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "english": "What about greasy pizza boxes? Those go in the general waste, right?",
+          "persian": "درباره جعبه چرب پیتزا چطور؟ آن می‌رود در زباله معمولی، درسته؟",
+          "ipa": "/ˈɡriːsi/",
+          "tip": "«greasy» یعنی چرب و آغشته به روغن.",
+          "keyWords": [
+            "greasy",
+            "general waste"
+          ]
+        },
+        {
+          "speaker": "Sara",
+          "english": "Exactly. Oil ruins the paper fibers during the recycling process.",
+          "persian": "دقیقاً. روغن الیاف کاغذ را در فرآیند بازیافت خراب می‌کند.",
+          "ipa": "/ˈfaɪbəz/",
+          "tip": "در املای آمریکایی «fibers» و بریتانیایی «fibres» نوشته می‌شود.",
+          "keyWords": [
+            "paper fibers",
+            "process"
+          ]
+        },
+        {
+          "speaker": "Tom",
+          "english": "I should probably start bringing my own reusable mug to work.",
+          "persian": "احتمالاً باید آوردن ماگ چندبارمصرف خودم به محل کار را شروع کنم.",
+          "ipa": "/riːˈjuːzəbəl/",
+          "tip": "پیشوند «re-» معنای دوباره می‌دهد.",
+          "keyWords": [
+            "reusable mug",
+            "to work"
+          ]
+        },
+        {
+          "speaker": "Sara",
+          "english": "That tiny habit cuts down on dozens of cups every single month.",
+          "persian": "همین عادت کوچک مصرف ده‌ها لیوان را هر ماه کم می‌کند.",
+          "ipa": "/kʌts daʊn ɒn/",
+          "tip": "«cut down on» یعنی کاهش دادن مصرف یک چیز.",
+          "keyWords": [
+            "cuts down on",
+            "dozens"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_environment_an_eco_expert_interview",
+      "title": "An eco expert interview",
+      "titlePersian": "مصاحبه با یک کارشناس محیط‌زیست",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Environment",
+      "descriptionPersian": "گفت‌وگویی تخصصی اما روان با یک پژوهشگر درباره راهکارهای عملی شهرها برای کاهش آلودگی و انرژی پاک.",
+      "culturalTipPersian": "در سطح B2 سعی کنید علت و نتیجه را با عبارت‌هایی مثل «the biggest shift happens when...» و «in the long run» بیان کنید.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "english": "Dr. Patel, what small city policy delivers the fastest environmental win?",
+          "persian": "دکتر پاتل، کدام سیاست کوچک شهری سریع‌ترین نتیجه زیست‌محیطی را می‌دهد؟",
+          "ipa": "/ˈpɒləsi/",
+          "tip": "«policy» یعنی خط‌مشی یا قانون اجرایی.",
+          "keyWords": [
+            "city policy",
+            "fastest"
+          ]
+        },
+        {
+          "speaker": "Expert",
+          "english": "Making cycling and public transit reliable changes habits surprisingly fast.",
+          "persian": "مطمئن کردن دوچرخه‌سواری و حمل‌ونقل عمومی عادت‌ها را به‌طرز شگفت‌آوری سریع عوض می‌کند.",
+          "ipa": "/rɪˈlaɪəbəl/",
+          "tip": "تکیه روی «LI» در «re-LI-a-ble» است.",
+          "keyWords": [
+            "public transit",
+            "reliable"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Many citizens worry green upgrades will raise their monthly bills.",
+          "persian": "بسیاری از شهروندان نگران‌اند که به‌روزرسانی‌های سبز قبض ماهانه‌شان را بالا ببرد.",
+          "ipa": "/ˈʌpɡreɪdz/",
+          "tip": "«upgrades» یعنی بهینه‌سازی و ارتقا.",
+          "keyWords": [
+            "green upgrades",
+            "monthly bills"
+          ]
+        },
+        {
+          "speaker": "Expert",
+          "english": "Upfront costs exist, yet better insulation lowers energy bills in the long run.",
+          "persian": "هزینه‌های اولیه وجود دارد، اما عایق‌بندی بهتر در بلندمدت قبض انرژی را پایین می‌آورد.",
+          "ipa": "/ˌɪnsjʊˈleɪʃən/",
+          "tip": "«in the long run» یعنی در بلندمدت.",
+          "keyWords": [
+            "insulation",
+            "in the long run"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Are individuals still making a difference when huge factories pollute more?",
+          "persian": "وقتی کارخانه‌های بزرگ بیشتر آلوده می‌کنند، آیا افراد هنوز تأثیر دارند؟",
+          "ipa": "/ˌɪndɪˈvɪdʒʊəlz/",
+          "tip": "پرسش چالشی رایج در بحث‌های محیط‌زیستی.",
+          "keyWords": [
+            "making a difference",
+            "pollute"
+          ]
+        },
+        {
+          "speaker": "Expert",
+          "english": "Both matter—consumer demand pushes companies toward cleaner packaging.",
+          "persian": "هر دو مهم‌اند؛ تقاضای مصرف‌کننده شرکت‌ها را به سمت بسته‌بندی پاک‌تر سوق می‌دهد.",
+          "ipa": "/ˈpækɪdʒɪŋ/",
+          "tip": "«demand pushes...» ترکیب طبیعی و دقیق اقتصادی-محیطی.",
+          "keyWords": [
+            "consumer demand",
+            "packaging"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "What gives you hope for the next decade?",
+          "persian": "چه چیزی برای دهه آینده به شما امید می‌دهد؟",
+          "ipa": "/ˈdɛkeɪd/",
+          "tip": "«decade» یعنی ده سال.",
+          "keyWords": [
+            "gives you hope",
+            "next decade"
+          ]
+        },
+        {
+          "speaker": "Expert",
+          "english": "Solar power is cheaper than ever, and young engineers are solving storage.",
+          "persian": "انرژی خورشیدی از همیشه ارزان‌تر است و مهندسان جوان مشکل ذخیره‌سازی را حل می‌کنند.",
+          "ipa": "/ˈstɔːrɪdʒ/",
+          "tip": "«storage» به ذخیره‌سازی انرژی در باتری‌ها اشاره دارد.",
+          "keyWords": [
+            "solar power",
+            "storage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_environment_green_idioms",
+      "title": "Green idioms",
+      "titlePersian": "اصطلاحات سبز و محیط‌زیستی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Environment",
+      "descriptionPersian": "هشت اصطلاح و عبارت رایج که در اخبار، محل کار و مکالمات درباره طبیعت و سبک زندگی پایدار به کار می‌روند.",
+      "culturalTipPersian": "بسیاری از اصطلاحات محیط‌زیستی مثل «carbon footprint» و «go green» امروزه در زبان عمومی هم همه‌جا شنیده می‌شوند.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "More restaurants are deciding to go green this year.",
+          "persian": "رستوران‌های بیشتری امسال تصمیم می‌گیرند دوستدار محیط‌زیست شوند.",
+          "ipa": "/ɡəʊ ɡriːn/",
+          "tip": "«go green» یعنی روی آوردن به شیوه‌های سازگار با طبیعت.",
+          "keyWords": [
+            "go green",
+            "this year"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Taking the train helps shrink your carbon footprint.",
+          "persian": "سوار شدن به قطار به کاهش ردپای کربن شما کمک می‌کند.",
+          "ipa": "/ˈkɑːbən ˈfʊtprɪnt/",
+          "tip": "«carbon footprint» میزان گاز گلخانه‌ای تولیدشده توسط فرد یا فعالیت است.",
+          "keyWords": [
+            "carbon footprint",
+            "train"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Don't forget to unplug chargers—every little bit helps.",
+          "persian": "فراموش نکن شارژرها را از برق بکشی؛ هر قدم کوچکی کمک می‌کند.",
+          "ipa": "/ˌʌnˈplʌɡ/",
+          "tip": "«unplug» یعنی دوشاخه را از پریز کشیدن.",
+          "keyWords": [
+            "unplug",
+            "every little bit"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We're switching to energy-saving bulbs across the whole office.",
+          "persian": "در کل دفتر داریم به لامپ‌های کم‌مصرف تغییر می‌دهیم.",
+          "ipa": "/ˈɛnədʒi ˈseɪvɪŋ/",
+          "tip": "صفت ترکیبی با خط تیره قبل از اسم می‌آید.",
+          "keyWords": [
+            "energy-saving",
+            "whole office"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That's just a drop in the ocean compared to industrial waste.",
+          "persian": "آن در مقایسه با زباله‌های صنعتی فقط قطره‌ای در دریاست.",
+          "ipa": "/ə drɒp ɪn ði ˈəʊʃən/",
+          "tip": "اصطلاحی برای مقدار بسیار ناچیز در برابر مشکل بزرگ.",
+          "keyWords": [
+            "drop in the ocean",
+            "industrial"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's rethink single-use plastics at our next event.",
+          "persian": "بیایید در رویداد بعدی‌مان درباره پلاستیک‌های یک‌بارمصرف تجدیدنظر کنیم.",
+          "ipa": "/ˌsɪŋɡəlˈjuːs/",
+          "tip": "«single-use» یعنی یک‌بارمصرف.",
+          "keyWords": [
+            "single-use",
+            "next event"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Repairing old items gives them a second life.",
+          "persian": "تعمیر وسایل قدیمی به آن‌ها یک زندگی دوم می‌دهد.",
+          "ipa": "/ə ˈsɛkənd laɪf/",
+          "tip": "عبارت مثبت برای ترویج تعمیر به‌جای دور انداختن.",
+          "keyWords": [
+            "repairing",
+            "second life"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We all need to do our part for future generations.",
+          "persian": "همه ما باید سهم خودمان را برای نسل‌های آینده انجام دهیم.",
+          "ipa": "/ˈfjuːtʃə ˌdʒɛnəˈreɪʃənz/",
+          "tip": "«do our part» یعنی سهم خود را ادا کردن.",
+          "keyWords": [
+            "do our part",
+            "future generations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_environment_why_i_care",
+      "title": "Why I care about nature",
+      "titlePersian": "چرا به طبیعت اهمیت می‌دهم",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Environment",
+      "descriptionPersian": "توضیح ساده و صادقانه درباره انگیزه شخصی برای محافظت از پارک‌ها، رودخانه‌ها و حیوانات محلی.",
+      "culturalTipPersian": "گفتن خاطره شخصی کوتاه («When I was a kid...») پیامتان را بسیار اثرگذارتر از آمار خشک می‌کند.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I grew up near a quiet lake where my dad taught me to fish.",
+          "persian": "کنار یک دریاچه آرام بزرگ شدم، جایی که پدرم به من ماهیگیری یاد داد.",
+          "ipa": "/kwaɪət leɪk/",
+          "tip": "به تفاوت «quiet» (آرام) و «quite» (کاملاً) دقت کنید.",
+          "keyWords": [
+            "quiet lake",
+            "grew up"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The water was so clear you could see tiny pebbles below.",
+          "persian": "آب آن‌قدر شفاف بود که سنگ‌ریزه‌های کوچک کف را می‌شد دید.",
+          "ipa": "/ˈpɛbəlz/",
+          "tip": "«pebbles» یعنی سنگ‌ریزه‌های صاف کنار آب.",
+          "keyWords": [
+            "so clear",
+            "pebbles"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Last summer, I went back and noticed plastic bottles along the shore.",
+          "persian": "تابستان گذشته برگشتم و بطری‌های پلاستیکی را کنار ساحل دیدم.",
+          "ipa": "/ʃɔːr/",
+          "tip": "«shore» یعنی ساحل دریاچه یا دریا.",
+          "keyWords": [
+            "plastic bottles",
+            "shore"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It honestly broke my heart to see that peaceful place messy.",
+          "persian": "صادقانه قلبم شکست وقتی آن جای آرام را شلخته و کثیف دیدم.",
+          "ipa": "/broʊk maɪ hɑːrt/",
+          "tip": "«broke my heart» برای ابراز ناراحتی عمیق.",
+          "keyWords": [
+            "broke my heart",
+            "messy"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "So my friends and I started a monthly weekend cleanup group.",
+          "persian": "برای همین من و دوستانم یک گروه ماهانه پاکسازی آخر هفته راه انداختیم.",
+          "ipa": "/ˈkliːnʌp/",
+          "tip": "«cleanup» اسم مرکب برای عملیات پاکسازی است.",
+          "keyWords": [
+            "cleanup group",
+            "monthly"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Now about twenty neighbors show up with gloves and trash bags.",
+          "persian": "الان حدود بیست همسایه با دستکش و کیسه زباله می‌آیند.",
+          "ipa": "/ʃoʊ ʌp/",
+          "tip": "«show up» یعنی حاضر شدن در یک قرار یا جمع.",
+          "keyWords": [
+            "show up",
+            "gloves"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Even a small effort feels great when you work side by side.",
+          "persian": "حتی یک تلاش کوچک وقتی دوشادوش هم کار می‌کنید حس عالی می‌دهد.",
+          "ipa": "/saɪd baɪ saɪd/",
+          "tip": "«side by side» یعنی شانه به شانه.",
+          "keyWords": [
+            "small effort",
+            "side by side"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I want kids today to enjoy that same clean water tomorrow.",
+          "persian": "می‌خواهم بچه‌های امروز فردا هم از همان آب تمیز لذت ببرند.",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "tip": "جمله پایانی الهام‌بخش و ساده.",
+          "keyWords": [
+            "clean water",
+            "tomorrow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_environment_climate_update",
+      "title": "Short climate update",
+      "titlePersian": "گزارش کوتاه آب‌وهوا و محیط‌زیست",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Environment",
+      "descriptionPersian": "سبک روان و خبری برای خلاصه کردن تغییرات فصلی، موج گرما و اقدامات محلی شهرها.",
+      "culturalTipPersian": "در گزارش خبری از فعل‌های زمان حال کامل («have seen», «has reached») برای ارتباط گذشته نزدیک با امروز استفاده می‌شود.",
+      "lines": [
+        {
+          "speaker": "Reporter",
+          "english": "Good afternoon. Here is your weekly climate and energy briefing.",
+          "persian": "عصر بخیر. این گزارش هفتگی آب‌وهوا و انرژی شماست.",
+          "ipa": "/ˈbriːfɪŋ/",
+          "tip": "«briefing» یعنی گزارش کوتاه و خلاصه.",
+          "keyWords": [
+            "briefing",
+            "weekly"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Several coastal cities have planted thousands of shade trees this season.",
+          "persian": "چند شهر ساحلی در این فصل هزاران درخت سایه‌دار کاشته‌اند.",
+          "ipa": "/ˈkəʊstəl/",
+          "tip": "«coastal» یعنی ساحلی و نزدیک دریا.",
+          "keyWords": [
+            "coastal cities",
+            "shade trees"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Planners say greener streets can cool busy pavements noticeably by noon.",
+          "persian": "برنامه‌ریزان می‌گویند خیابان‌های سبزتر می‌توانند پیاده‌روهای شلوغ را تا ظهر به‌طور محسوسی خنک کنند.",
+          "ipa": "/ˈpeɪvmənts/",
+          "tip": "در بریتانیایی «pavement» همان پیاده‌رو است (در آمریکا sidewalk).",
+          "keyWords": [
+            "greener streets",
+            "pavements"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Meanwhile, wind farms offshore produced record electricity overnight.",
+          "persian": "در همین حال، مزارع بادی فراساحلی در طول شب برق بی‌سابقه‌ای تولید کردند.",
+          "ipa": "/ˈɒfʃɔː/",
+          "tip": "«offshore» یعنی داخل دریا و دور از ساحل.",
+          "keyWords": [
+            "wind farms",
+            "offshore"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "However, forecasters warn rainfall remains below average in southern farms.",
+          "persian": "با این حال، هواشناسان هشدار می‌دهند بارندگی در مزارع جنوبی زیر میانگین است.",
+          "ipa": "/ˈfɔːkɑːstəz/",
+          "tip": "«forecasters» یعنی پیش‌بینی‌کنندگان آب‌وهوا.",
+          "keyWords": [
+            "forecasters",
+            "below average"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Water agencies are urging residents to fix leaky taps right away.",
+          "persian": "سازمان‌های آب از ساکنان می‌خواهند شیرهای چکه‌کن را فوراً تعمیر کنند.",
+          "ipa": "/ˈliːki tæps/",
+          "tip": "«leaky tap» یعنی شیر آبی که چکه می‌کند.",
+          "keyWords": [
+            "leaky taps",
+            "right away"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "Community tool libraries are also expanding to reduce waste.",
+          "persian": "کتابخانه‌های ابزار محلی هم برای کاهش ضایعات در حال گسترش هستند.",
+          "ipa": "/ɪkˈspændɪŋ/",
+          "tip": "مکان‌هایی که مردم ابزار را قرض می‌گیرند به‌جای خریدن.",
+          "keyWords": [
+            "tool libraries",
+            "reduce waste"
+          ]
+        },
+        {
+          "speaker": "Reporter",
+          "english": "We'll return next Tuesday with more practical updates from your region.",
+          "persian": "سه‌شنبه آینده با گزارش‌های کاربردی بیشتر از منطقه شما برمی‌گردیم.",
+          "ipa": "/ˈpræktɪkəl/",
+          "tip": "پایان رسمی و حرفه‌ای.",
+          "keyWords": [
+            "practical updates",
+            "region"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_movies_and_media_recommending_a_film",
+      "title": "Recommending a film",
+      "titlePersian": "پیشنهاد دادن یک فیلم خوب",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Movies & Media",
+      "descriptionPersian": "مکالمه دوستانه درباره معرفی یک فیلم دیدنی، ژانر و بازیگرانش بدون لو دادن پایان داستان.",
+      "culturalTipPersian": "وقتی نمی‌خواهید پایان فیلم را لو بدهید، بگویید «I won't spoil the ending!» یا «no spoilers!».",
+      "lines": [
+        {
+          "speaker": "Ben",
+          "english": "Have you watched anything good on streaming lately?",
+          "persian": "جدیداً چیز خوبی در سرویس‌های پخش آنلاین دیده‌ای؟",
+          "ipa": "/ˈstriːmɪŋ/",
+          "tip": "«streaming» یعنی تماشای آنلاین فیلم و سریال.",
+          "keyWords": [
+            "streaming",
+            "lately"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "Yes! I saw a brilliant mystery film last night called Quiet Harbor.",
+          "persian": "بله! دیشب یک فیلم معمایی عالی به اسم بندر خاموش دیدم.",
+          "ipa": "/ˈmɪstəri/",
+          "tip": "در تلفظ روان «mystery» سه‌هجایی نیست و /ˈmɪs.tə.ri/ یا /ˈmɪs.tri/ خوانده می‌شود.",
+          "keyWords": [
+            "mystery film",
+            "brilliant"
+          ]
+        },
+        {
+          "speaker": "Ben",
+          "english": "Oh, I've heard the title! What's it roughly about?",
+          "persian": "اوه، اسمش را شنیده‌ام! تقریباً درباره چیه؟",
+          "ipa": "/ˈrʌfli/",
+          "tip": "«roughly» یعنی حدوداً یا به‌طور خلاصه.",
+          "keyWords": [
+            "title",
+            "roughly about"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "A lighthouse keeper discovers a missing boat's old logbook after a storm.",
+          "persian": "یک نگهبان فانوس دریایی بعد از طوفان دفترچه قدیمی یک قایق گم‌شده را پیدا می‌کند.",
+          "ipa": "/ˈlaɪthaʊs/",
+          "tip": "کلمه مرکب «lighthouse» با تکیه روی هجای اول.",
+          "keyWords": [
+            "lighthouse",
+            "logbook"
+          ]
+        },
+        {
+          "speaker": "Ben",
+          "english": "Sounds right up my street! Is the pacing slow or exciting?",
+          "persian": "دقیقاً سلیقه من است! ریتمش کنده یا هیجان‌انگیز؟",
+          "ipa": "/ˈpeɪsɪŋ/",
+          "tip": "«right up my street» اصطلاح بریتانیایی برای «کاملاً مطابق سلیقه‌ام».",
+          "keyWords": [
+            "right up my street",
+            "pacing"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "It starts calm, then keeps you guessing until the very last scene.",
+          "persian": "آرام شروع می‌شود و بعد تا آخرین صحنه تو را در حال حدس زدن نگه می‌دارد.",
+          "ipa": "/ˈɡɛsɪŋ/",
+          "tip": "«keeps you guessing» یعنی اجازه نمی‌دهد داستان را زود حدس بزنی.",
+          "keyWords": [
+            "keeps you guessing",
+            "last scene"
+          ]
+        },
+        {
+          "speaker": "Ben",
+          "english": "Please don't tell me the twist—I hate spoilers!",
+          "persian": "لطفاً پیچش داستانی را نگو؛ از اسپویل کردن متنفرم!",
+          "ipa": "/ˈspɔɪləz/",
+          "tip": "«spoilers» یعنی لو دادن ماجرای فیلم.",
+          "keyWords": [
+            "twist",
+            "spoilers"
+          ]
+        },
+        {
+          "speaker": "Lina",
+          "english": "My lips are sealed! Grab some popcorn and enjoy it tonight.",
+          "persian": "دهانم قفل است! کمی پاپ‌کورن بردار و امشب لذتش را ببر.",
+          "ipa": "/siːld/",
+          "tip": "«my lips are sealed» یعنی هیچ‌چیز لو نمی‌دهم.",
+          "keyWords": [
+            "lips are sealed",
+            "popcorn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_movies_and_media_a_red_carpet_interview",
+      "title": "A red carpet interview",
+      "titlePersian": "مصاحبه کوتاه روی فرش قرمز",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Movies & Media",
+      "descriptionPersian": "گفت‌وگویی پرهیجان با یک بازیگر یا کارگردان درباره نقش جدید، چالش‌های فیلمبرداری و واکنش تماشاگران.",
+      "culturalTipPersian": "واژه‌های «cast» (بازیگران)، «on set» (سر صحنه) و «premiere» (اکران اول) امضای دنیای سینما هستند.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "english": "Welcome to the premiere! How are you feeling stepping out tonight?",
+          "persian": "به اکران اول خوش آمدید! امشب از آمدن به اینجا چه حسی دارید؟",
+          "ipa": "/prɪˈmɪr/",
+          "tip": "«premiere» یعنی نمایش افتتاحیه فیلم.",
+          "keyWords": [
+            "premiere",
+            "tonight"
+          ]
+        },
+        {
+          "speaker": "Actor",
+          "english": "Honestly, overwhelmed in the best way—the energy here is electric.",
+          "persian": "صادقانه به بهترین شکل غرق احساساتم؛ انرژی اینجا واقعاً فوق‌العاده است.",
+          "ipa": "/ˌoʊvərˈwɛlmd/",
+          "tip": "«electric» در توصیف فضا یعنی بسیار پرهیجان.",
+          "keyWords": [
+            "overwhelmed",
+            "electric"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "What drew you to this character when you first read the script?",
+          "persian": "وقتی اولین بار فیلمنامه را خواندید چه چیزی شما را جذب این شخصیت کرد؟",
+          "ipa": "/skrɪpt/",
+          "tip": "«script» یعنی فیلمنامه.",
+          "keyWords": [
+            "character",
+            "script"
+          ]
+        },
+        {
+          "speaker": "Actor",
+          "english": "She's flawed, funny, and fiercely loyal to her younger brother.",
+          "persian": "او بی‌نقص نیست، بامزه است و با تمام وجود به برادر کوچکش وفادار است.",
+          "ipa": "/ˈfɪrsli/",
+          "tip": "«flawed» یعنی دارای نقص انسانی و واقعی.",
+          "keyWords": [
+            "flawed",
+            "loyal"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "Was there a scene that challenged you the most on set?",
+          "persian": "صحنه‌ای بود که سر فیلمبرداری بیشتر از همه به چالشتان بکشد؟",
+          "ipa": "/ɒn sɛt/",
+          "tip": "«on set» یعنی سر صحنه فیلمبرداری.",
+          "keyWords": [
+            "challenged",
+            "on set"
+          ]
+        },
+        {
+          "speaker": "Actor",
+          "english": "Definitely the rooftop dialogue in freezing rain—we did twelve takes!",
+          "persian": "قطعاً گفت‌وگوی روی پشت‌بام زیر باران یخ؛ دوازده برداشت گرفتیم!",
+          "ipa": "/twɛlv teɪks/",
+          "tip": "«take» در سینما یعنی هر بار ضبط یک صحنه.",
+          "keyWords": [
+            "rooftop",
+            "twelve takes"
+          ]
+        },
+        {
+          "speaker": "Host",
+          "english": "And what do you hope audiences take away from the theater?",
+          "persian": "و امیدوارید تماشاگران با چه حسی سالن را ترک کنند؟",
+          "ipa": "/ˈɔːdiənsɪz/",
+          "tip": "«take away» یعنی برداشتی که در ذهن می‌ماند.",
+          "keyWords": [
+            "audiences",
+            "take away"
+          ]
+        },
+        {
+          "speaker": "Actor",
+          "english": "Just a reminder to call the people they love a little more often.",
+          "persian": "فقط یادآوری اینکه کمی بیشتر به عزیزانی که دوستشان دارند زنگ بزنند.",
+          "ipa": "/rɪˈmaɪndər/",
+          "tip": "پاسخ کوتاه و دلنشین برای پایان مصاحبه.",
+          "keyWords": [
+            "reminder",
+            "more often"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_movies_and_media_movie_idioms",
+      "title": "Movie idioms",
+      "titlePersian": "اصطلاحات سینمایی و رسانه‌ای",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Movies & Media",
+      "descriptionPersian": "هشت اصطلاح الهام‌گرفته از سینما که در زندگی روزمره و جلسات کاری هم خیلی پرکاربردند.",
+      "culturalTipPersian": "با یادگیری این اصطلاحات هم منظور دیگران را بهتر می‌فهمید و هم صحبتتان طبیعی‌تر می‌شود.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "That young supporting actor completely stole the show.",
+          "persian": "آن بازیگر نقش مکمل جوان کاملاً توجه همه را به خودش جلب کرد.",
+          "ipa": "/stoʊl ðə ʃoʊ/",
+          "tip": "«steal the show» یعنی درخشش و دزدیدن تمام توجه.",
+          "keyWords": [
+            "stole the show",
+            "actor"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Wait for the plot twist halfway through the second episode.",
+          "persian": "منتظر پیچش داستانی وسط قسمت دوم باش.",
+          "ipa": "/plɒt twɪst/",
+          "tip": "«plot twist» یعنی تغییر غیرمنتظره در مسیر داستان.",
+          "keyWords": [
+            "plot twist",
+            "episode"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'll give you the full story later—no cliffhangers!",
+          "persian": "بعداً کل داستان را برایت می‌گویم؛ بدون تعلیق نصفه‌کاره!",
+          "ipa": "/ˈklɪfhæŋər/",
+          "tip": "«cliffhanger» پایانی است که بیننده را منتظر قسمت بعد می‌گذارد.",
+          "keyWords": [
+            "cliffhangers",
+            "full story"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "A lot happens behind the scenes before launch day.",
+          "persian": "قبل از روز عرضه اتفاقات زیادی پشت صحنه می‌افتد.",
+          "ipa": "/bɪˈhaɪnd ðə siːnz/",
+          "tip": "«behind the scenes» هم برای فیلم و هم برای کارهای تیمی.",
+          "keyWords": [
+            "behind the scenes",
+            "launch day"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That sequel didn't live up to the hype at all.",
+          "persian": "آن دنباله اصلاً به اندازه سر و صدایی که راه افتاده بود خوب نبود.",
+          "ipa": "/haɪp/",
+          "tip": "«live up to the hype» یعنی برآورده کردن انتظارات بالا.",
+          "keyWords": [
+            "sequel",
+            "live up to the hype"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Our manager keeps us in the spotlight when projects succeed.",
+          "persian": "مدیرمان وقتی پروژه‌ها موفق می‌شوند ما را در مرکز توجه قرار می‌دهد.",
+          "ipa": "/ˈspɒtlaɪt/",
+          "tip": "«in the spotlight» یعنی زیر نورافکن و در معرض توجه.",
+          "keyWords": [
+            "spotlight",
+            "succeed"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's wrap up this meeting—it's a wrap for today!",
+          "persian": "بیایید این جلسه را جمع کنیم؛ برای امروز تمام است!",
+          "ipa": "/ɪts ə ræp/",
+          "tip": "عبارت کلاسیک سینما وقتی فیلمبرداری تمام می‌شود.",
+          "keyWords": [
+            "wrap up",
+            "it's a wrap"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The soundtrack gave me instant goosebumps.",
+          "persian": "موسیقی متن فوراً مو به تنم سیخ کرد.",
+          "ipa": "/ˈɡuːsbʌmps/",
+          "tip": "«goosebumps» یعنی سیخ شدن موی دست از هیجان یا احساس.",
+          "keyWords": [
+            "soundtrack",
+            "goosebumps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_movies_and_media_a_film_that_moved_me",
+      "title": "A film that moved me",
+      "titlePersian": "فیلمی که مرا تحت تأثیر قرار داد",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Movies & Media",
+      "descriptionPersian": "روایت احساسی و محترمانه از فیلمی که نگاه شما را به زندگی یا دوستی عوض کرد.",
+      "culturalTipPersian": "فعل «move someone» اینجا به معنای «تحت تأثیر احساسی قرار دادن» است نه جابه‌جا شدن.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I'll never forget watching an old drama about a quiet piano teacher.",
+          "persian": "هیچ‌وقت تماشای یک درام قدیمی درباره معلم پیانوی آرام را فراموش نمی‌کنم.",
+          "ipa": "/ˈdrɑːmə/",
+          "tip": "شروع داستانی و مستقیم.",
+          "keyWords": [
+            "piano teacher",
+            "never forget"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It had no flashy effects, just honest conversations and warm lighting.",
+          "persian": "هیچ جلوه ویژه زرق‌وبرق‌داری نداشت، فقط گفت‌وگوهای صادقانه و نورپردازی گرم.",
+          "ipa": "/ˈflæʃi/",
+          "tip": "«flashy» یعنی پرزرق‌وبرق و نمایشی.",
+          "keyWords": [
+            "flashy effects",
+            "warm lighting"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The cinematography felt like flipping through a family photo album.",
+          "persian": "فیلمبرداری‌اش شبیه ورق زدن یک آلبوم عکس خانوادگی بود.",
+          "ipa": "/ˌsɪnəməˈtɒɡrəfi/",
+          "tip": "«cinematography» یعنی هنر تصویربرداری و کادربندی در سینما.",
+          "keyWords": [
+            "cinematography",
+            "photo album"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I found myself smiling during quiet pauses without saying a word.",
+          "persian": "خودم را دیدم که در سکوت‌های آرام فیلم بی‌هیچ حرفی لبخند می‌زنم.",
+          "ipa": "/ˈpɔːzɪz/",
+          "tip": "توصیف ظریف از ریتم آرام فیلم.",
+          "keyWords": [
+            "quiet pauses",
+            "smiling"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "By the final letter scene, half the cinema was quietly sniffling.",
+          "persian": "در صحنه نامه پایانی، نصف سالن آرام فین‌فین می‌کردند.",
+          "ipa": "/ˈsnɪflɪŋ/",
+          "tip": "«sniffling» نشانه گریه آرام از سر احساسات.",
+          "keyWords": [
+            "final letter",
+            "sniffling"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "What really stayed with me was its message about second chances.",
+          "persian": "چیزی که واقعاً در ذهنم ماند پیامش درباره فرصت‌های دوباره بود.",
+          "ipa": "/ˈsɛkənd ˈtʃɑːnsɪz/",
+          "tip": "«stayed with me» برای اثر عمیق یک اثر هنری.",
+          "keyWords": [
+            "stayed with me",
+            "second chances"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Even after years, I recommend it whenever a friend feels stuck.",
+          "persian": "حتی بعد از سال‌ها، هر وقت دوستی احساس گیر افتادن کند پیشنهادش می‌دهم.",
+          "ipa": "/fiːlz stʌk/",
+          "tip": "«feel stuck» یعنی احساس درجا زدن یا بی‌انگیزگی.",
+          "keyWords": [
+            "recommend it",
+            "feels stuck"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Good cinema doesn't shout—it simply stays beside you long after.",
+          "persian": "سینمای خوب داد نمی‌زند؛ فقط مدت‌ها بعد از تمام شدن کنارت می‌ماند.",
+          "ipa": "/bɪˈsaɪd juː/",
+          "tip": "جمله پایانی شاعرانه و اثرگذار.",
+          "keyWords": [
+            "Good cinema",
+            "beside you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_movies_and_media_opinion_phrases",
+      "title": "Media & review phrases",
+      "titlePersian": "عبارات نقد و نظر درباره فیلم و رسانه",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Movies & Media",
+      "descriptionPersian": "عبارات دقیق برای نقد مودبانه و حرفه‌ای فیلم، کتاب، پادکست و سریال.",
+      "culturalTipPersian": "در انگلیسی به جای گفتن «bad movie»، ترکیب‌هایی مثل «it fell a bit flat» یا «not really my cup of tea» بسیار شیک‌ترند.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "The first half is gripping, though the ending feels rushed.",
+          "persian": "نیمه اولش نفس‌گیر است، هرچند پایانش عجله‌ای به نظر می‌رسد.",
+          "ipa": "/ˈɡrɪpɪŋ/",
+          "tip": "«gripping» یعنی کاملاً میخکوب‌کننده و جذاب.",
+          "keyWords": [
+            "gripping",
+            "feels rushed"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Honestly, the story fell a bit flat after episode three.",
+          "persian": "صادقانه، داستان بعد از قسمت سوم کمی بی‌رمق شد.",
+          "ipa": "/fɛl ə bɪt flæt/",
+          "tip": "«fall flat» یعنی تأثیر مورد انتظار را نداشتن.",
+          "keyWords": [
+            "fell a bit flat",
+            "episode"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It's definitely worth watching on the big screen.",
+          "persian": "قطعاً ارزش تماشا روی پرده بزرگ سینما را دارد.",
+          "ipa": "/wɜːθ ˈwɒtʃɪŋ/",
+          "tip": "بعد از «worth» فعل به شکل «-ing» می‌آید.",
+          "keyWords": [
+            "worth watching",
+            "big screen"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The acting carries the whole film from start to finish.",
+          "persian": "بازیگری کل فیلم را از ابتدا تا انتها روی دوش می‌کشد.",
+          "ipa": "/ˈkæriz/",
+          "tip": "تعریف عالی از بازیگران.",
+          "keyWords": [
+            "carries the whole film",
+            "start to finish"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "To be fair, it's just not my cup of tea.",
+          "persian": "اگر بخواهم منصف باشم، فقط مطابق سلیقه من نیست.",
+          "ipa": "/kʌp əv tiː/",
+          "tip": "عبارت محترمانه برای نپسندیدن یک اثر.",
+          "keyWords": [
+            "To be fair",
+            "cup of tea"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The dialogue sounds super natural and witty.",
+          "persian": "دیالوگ‌ها فوق‌العاده طبیعی و هوشمندانه و بامزه به نظر می‌رسند.",
+          "ipa": "/ˈwɪti/",
+          "tip": "«witty» یعنی تیزبین و خوش‌سخن.",
+          "keyWords": [
+            "super natural",
+            "witty"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It sparked a great debate among all my friends.",
+          "persian": "بحث خیلی خوبی میان همه دوستانم به راه انداخت.",
+          "ipa": "/spɑːkt/",
+          "tip": "«spark a debate» یعنی جرقه‌زدن و شروع یک بحث جذاب.",
+          "keyWords": [
+            "sparked",
+            "great debate"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'd give it a solid four out of five stars.",
+          "persian": "یک چهار از پنج ستاره محکم به آن می‌دهم.",
+          "ipa": "/ˈsɒlɪd/",
+          "tip": "«solid» یعنی قابل‌قبول و محکم.",
+          "keyWords": [
+            "solid",
+            "five stars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_education_choosing_a_course",
+      "title": "Choosing a course",
+      "titlePersian": "انتخاب یک دوره آموزشی",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Education",
+      "descriptionPersian": "گفت‌وگو با مشاور آموزشی درباره انتخاب کلاس آنلاین، حجم تمرین‌ها، گواهی پایان دوره و زمان‌بندی.",
+      "culturalTipPersian": "با عبارت «Does it fit around...?» درباره هماهنگ شدن برنامه کلاس با کار یا دانشگاه بپرسید.",
+      "lines": [
+        {
+          "speaker": "Student",
+          "english": "Hi, I'm trying to choose between the evening design course and the weekend one.",
+          "persian": "سلام، دارم بین دوره طراحی شبانه و دوره آخر هفته انتخاب می‌کنم.",
+          "ipa": "/ˈiːvnɪŋ/",
+          "tip": "«between A and B» ساختار پایه مقایسه دوتایی.",
+          "keyWords": [
+            "evening",
+            "weekend"
+          ]
+        },
+        {
+          "speaker": "Advisor",
+          "english": "The content is identical—the only difference is the weekly schedule.",
+          "persian": "محتوا کاملاً یکسان است؛ تنها تفاوت در برنامه هفتگی است.",
+          "ipa": "/aɪˈdɛntɪkəl/",
+          "tip": "«identical» یعنی دقیقاً مثل هم.",
+          "keyWords": [
+            "identical",
+            "schedule"
+          ]
+        },
+        {
+          "speaker": "Student",
+          "english": "How many hours of homework should I expect each week?",
+          "persian": "هفته‌ای حدود چند ساعت تکلیف باید انتظار داشته باشم؟",
+          "ipa": "/ɪkˈspɛkt/",
+          "tip": "پرسش هوشمندانه قبل از ثبت‌نام.",
+          "keyWords": [
+            "hours of homework",
+            "expect"
+          ]
+        },
+        {
+          "speaker": "Advisor",
+          "english": "Usually around three hours, plus optional feedback sessions online.",
+          "persian": "معمولاً حدود سه ساعت، به‌علاوه جلسات اختیاری بازخورد آنلاین.",
+          "ipa": "/ˈɒpʃənəl/",
+          "tip": "«optional» یعنی اختیاری و غیراجباری.",
+          "keyWords": [
+            "optional",
+            "feedback"
+          ]
+        },
+        {
+          "speaker": "Student",
+          "english": "That sounds manageable. Do I get a certificate at the end?",
+          "persian": "قابل مدیریت به نظر می‌رسد. در پایان مدرک می‌گیرم؟",
+          "ipa": "/ˈmænɪdʒəbəl/",
+          "tip": "«manageable» یعنی در حد توان و قابل انجام.",
+          "keyWords": [
+            "manageable",
+            "certificate"
+          ]
+        },
+        {
+          "speaker": "Advisor",
+          "english": "Yes, once you complete your final portfolio project.",
+          "persian": "بله، به محض اینکه پروژه نمونه‌کار پایانی‌تان را تمام کنید.",
+          "ipa": "/pɔːtˈfəʊliəʊ/",
+          "tip": "«portfolio» یعنی مجموعه نمونه‌کارهای حرفه‌ای.",
+          "keyWords": [
+            "final portfolio",
+            "complete"
+          ]
+        },
+        {
+          "speaker": "Student",
+          "english": "Can I switch sessions later if my work shift changes?",
+          "persian": "اگر شیفت کاری‌ام عوض شود می‌توانم بعداً کلاس را جابه‌جا کنم؟",
+          "ipa": "/swɪtʃ/",
+          "tip": "«switch» یعنی عوض کردن یا جابه‌جا شدن.",
+          "keyWords": [
+            "switch sessions",
+            "work shift"
+          ]
+        },
+        {
+          "speaker": "Advisor",
+          "english": "Of course—just email us a week ahead and we'll move your seat.",
+          "persian": "حتماً؛ فقط یک هفته قبل ایمیل بزنید و ما جایتان را تغییر می‌دهیم.",
+          "ipa": "/əˈhɛd/",
+          "tip": "«a week ahead» یعنی یک هفته زودتر.",
+          "keyWords": [
+            "week ahead",
+            "move your seat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_education_a_group_study_session",
+      "title": "A group study session",
+      "titlePersian": "جلسه مطالعه گروهی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Education",
+      "descriptionPersian": "همکاری و تقسیم‌بندی درس‌ها میان هم‌کلاسی‌ها برای آمادگی امتحان بدون اتلاف وقت.",
+      "culturalTipPersian": "از جملات مشارکتی مثل «Let's quiz each other» و «Walk me through...» در مطالعه گروهی استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Maya",
+          "english": "Thanks for meeting up! Should we start with chapter four or the practice test?",
+          "persian": "ممنون که آمدید! با فصل چهارم شروع کنیم یا آزمون تمرینی؟",
+          "ipa": "/ˈtʃæptər/",
+          "tip": "شروع ساختاریافته مانع هدر رفتن زمان گروه می‌شود.",
+          "keyWords": [
+            "chapter four",
+            "practice test"
+          ]
+        },
+        {
+          "speaker": "Omar",
+          "english": "Let's skim chapter four for twenty minutes, then quiz each other.",
+          "persian": "بیایید بیست دقیقه فصل چهارم را مرور سریع کنیم، بعد از هم سؤال بپرسیم.",
+          "ipa": "/skɪm/",
+          "tip": "«skim» یعنی خواندن سریع برای گرفتن ایده اصلی.",
+          "keyWords": [
+            "skim",
+            "quiz each other"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Smart plan. I'm still hazy on the difference between these two formulas.",
+          "persian": "برنامه خوبی است. هنوز درباره تفاوت این دو فرمول کمی مبهمم.",
+          "ipa": "/ˈheɪzi/",
+          "tip": "«hazy on» یعنی هنوز کاملاً مسلط نبودن روی یک نکته.",
+          "keyWords": [
+            "hazy on",
+            "formulas"
+          ]
+        },
+        {
+          "speaker": "Omar",
+          "english": "Want me to walk you through an example step by step?",
+          "persian": "می‌خواهی یک مثال را قدم‌به‌قدم برایت توضیح بدهم؟",
+          "ipa": "/wɔːk juː θruː/",
+          "tip": "«walk someone through» یعنی آرام و مرحله‌ای توضیح دادن.",
+          "keyWords": [
+            "walk you through",
+            "step by step"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Yes, please! Wait—so the top number always goes up first?",
+          "persian": "بله لطفاً! صبر کن؛ پس عدد بالایی همیشه اول زیاد می‌شود؟",
+          "ipa": "/ˈɔːlweɪz/",
+          "tip": "تکرار کردن با زبان خودت بهترین روش یادگیری است.",
+          "keyWords": [
+            "top number",
+            "goes up"
+          ]
+        },
+        {
+          "speaker": "Omar",
+          "english": "Spot on! Now try explaining it back in your own words.",
+          "persian": "دقیقاً درست! حالا سعی کن با کلمات خودت دوباره توضیحش دهی.",
+          "ipa": "/spɒt ɒn/",
+          "tip": "«spot on» یعنی دقیقاً درست و به‌جا.",
+          "keyWords": [
+            "Spot on",
+            "own words"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Okay, that finally clicked! Coffee break before the timed quiz?",
+          "persian": "خب بالاخره جا افتاد! قبل از آزمون زمان‌دار یک استراحت قهوه داشته باشیم؟",
+          "ipa": "/klɪkt/",
+          "tip": "«it clicked» یعنی ناگهان کاملاً فهمیدم!",
+          "keyWords": [
+            "finally clicked",
+            "coffee break"
+          ]
+        },
+        {
+          "speaker": "Omar",
+          "english": "Ten minutes sharp—then phones face down on the table.",
+          "persian": "دقیقاً ده دقیقه؛ بعد گوشی‌ها رو به پایین روی میز.",
+          "ipa": "/fɛɪs daʊn/",
+          "tip": "«ten minutes sharp» یعنی رأس ده دقیقه.",
+          "keyWords": [
+            "sharp",
+            "face down"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_education_describing_my_school",
+      "title": "Describing my school",
+      "titlePersian": "توصیف مدرسه و محیط دانشگاه",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Education",
+      "descriptionPersian": "توصیف ساده ساختمان، کتابخانه، معلم‌ها و حس خوب یادگیری در مدرسه یا دانشگاهتان.",
+      "culturalTipPersian": "از حرف اضافه «on campus» برای داخل محوطه دانشگاه استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "My favorite place on campus is the bright third-floor library.",
+          "persian": "جای محبوب من در محوطه دانشگاه کتابخانه روشن طبقه سوم است.",
+          "ipa": "/ˈkæmpəs/",
+          "tip": "«campus» یعنی محوطه و ساختمان‌های دانشگاه.",
+          "keyWords": [
+            "on campus",
+            "library"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Tall windows look right over a courtyard full of lemon trees.",
+          "persian": "پنجره‌های بلند دقیقاً رو به حیاطی پر از درخت لیمو باز می‌شوند.",
+          "ipa": "/ˈkɔːtjɑːd/",
+          "tip": "«courtyard» یعنی حیاط داخلی محصور.",
+          "keyWords": [
+            "tall windows",
+            "courtyard"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Most classes stay small, so everyone gets a chance to speak up.",
+          "persian": "بیشتر کلاس‌ها کوچک می‌مانند تا همه فرصت نظر دادن داشته باشند.",
+          "ipa": "/spiːk ʌp/",
+          "tip": "«speak up» هم یعنی بلندتر حرف زدن و هم جسارت ابراز نظر.",
+          "keyWords": [
+            "small",
+            "speak up"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Our history teacher loves turning dry dates into lively debates.",
+          "persian": "معلم تاریخ ما عاشق تبدیل کردن تاریخ‌های خشک به بحث‌های پرشور است.",
+          "ipa": "/dɪˈbeɪts/",
+          "tip": "«dry» برای موضوعات آموزشی یعنی کسل‌کننده و بی‌روح.",
+          "keyWords": [
+            "history teacher",
+            "lively debates"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Between lectures, students grab warm sandwiches from the little café.",
+          "persian": "بین کلاس‌ها، دانشجوها از کافه کوچک ساندویچ گرم می‌گیرند.",
+          "ipa": "/ˈlɛktʃəz/",
+          "tip": "«lecture» یعنی درس‌گفتار یا کلاس دانشگاهی.",
+          "keyWords": [
+            "lectures",
+            "little café"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The labs are well equipped, though the Wi-Fi drops near the stairs.",
+          "persian": "آزمایشگاه‌ها مجهزند، هرچند وای‌فای نزدیک پله‌ها قطع می‌شود.",
+          "ipa": "/ɪˈkwɪpt/",
+          "tip": "«well equipped» یعنی دارای امکانات کامل.",
+          "keyWords": [
+            "well equipped",
+            "Wi-Fi drops"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "What makes it special is how supportive the older students are.",
+          "persian": "چیزی که خاصش می‌کند این است که دانشجوهای سال‌بالایی چقدر حمایتگرند.",
+          "ipa": "/səˈpɔːtɪv/",
+          "tip": "«supportive» یعنی حامی و کمک‌کننده.",
+          "keyWords": [
+            "supportive",
+            "older students"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It feels less like a building and more like a curious community.",
+          "persian": "کمتر شبیه یک ساختمان و بیشتر شبیه یک جامعه کنجکاو حس می‌شود.",
+          "ipa": "/ˈkjʊəriəs/",
+          "tip": "توصیف گرم و ماندگار برای پایان.",
+          "keyWords": [
+            "less like",
+            "community"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_education_a_subject_i_love",
+      "title": "A subject I love",
+      "titlePersian": "درس و موضوعی که عاشقش هستم",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Education",
+      "descriptionPersian": "صحبت صمیمی درباره اینکه چرا یک رشته یا موضوع درسی شما را مجذوب می‌کند و چطور یادگیری را ادامه می‌دهید.",
+      "culturalTipPersian": "به‌جای گفتن فقط «I like biology»، بگویید «I'm fascinated by...» یا «What hooks me is...».",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I've always been fascinated by geography and how maps tell stories.",
+          "persian": "همیشه مجذوب جغرافیا و اینکه نقشه‌ها چطور داستان تعریف می‌کنند بوده‌ام.",
+          "ipa": "/ˈfæsəneɪtɪd/",
+          "tip": "بعد از «fascinated» حرف اضافه «by» می‌آید.",
+          "keyWords": [
+            "fascinated by",
+            "geography"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Even a simple river explains why whole cities grew right there.",
+          "persian": "حتی یک رودخانه ساده توضیح می‌دهد چرا شهرهای کامل دقیقاً همان‌جا شکل گرفتند.",
+          "ipa": "/ˈrɪvər/",
+          "tip": "توضیح ملموس و جذاب.",
+          "keyWords": [
+            "simple river",
+            "cities grew"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "At first, I thought it was only memorizing boring capital names.",
+          "persian": "اول فکر می‌کردم فقط حفظ کردن اسم پایتخت‌های خسته‌کننده است.",
+          "ipa": "/ˈmɛməraɪzɪŋ/",
+          "tip": "«memorize» یعنی حفظ کردن از بر.",
+          "keyWords": [
+            "memorizing",
+            "capital names"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Then one teacher brought weather charts and old trade routes to class.",
+          "persian": "بعد یک معلم نقشه‌های آب‌وهوا و مسیرهای تجاری قدیمی را به کلاس آورد.",
+          "ipa": "/treɪd ruːts/",
+          "tip": "«trade routes» یعنی مسیرهای دادوستد و تجارت.",
+          "keyWords": [
+            "weather charts",
+            "trade routes"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Suddenly every chapter felt like solving a real-world puzzle.",
+          "persian": "ناگهان هر فصل شبیه حل کردن یک معمای دنیای واقعی شد.",
+          "ipa": "/ˈpʌzəl/",
+          "tip": "تصویرسازی ساده و انگیزه‌بخش.",
+          "keyWords": [
+            "every chapter",
+            "puzzle"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Now whenever I travel, I notice hills, bridges, and soil colors.",
+          "persian": "حالا هر وقت سفر می‌کنم، متوجه تپه‌ها، پل‌ها و رنگ خاک می‌شوم.",
+          "ipa": "/sɔɪl/",
+          "tip": "«soil» یعنی خاک زمین.",
+          "keyWords": [
+            "notice hills",
+            "soil colors"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "On weekends, I watch short map documentaries just for fun.",
+          "persian": "آخر هفته‌ها فقط برای سرگرمی مستندهای کوتاه نقشه می‌بینم.",
+          "ipa": "/ˌdɒkjʊˈmɛntəriz/",
+          "tip": "«just for fun» یعنی فقط برای لذت و سرگرمی.",
+          "keyWords": [
+            "documentaries",
+            "just for fun"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The best subjects change how you look at the street outside.",
+          "persian": "بهترین درس‌ها طرز نگاهت به خیابان بیرون را عوض می‌کنند.",
+          "ipa": "/ˈaʊtsaɪd/",
+          "tip": "پایان بسیار خوش‌ساخت.",
+          "keyWords": [
+            "best subjects",
+            "street outside"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_education_study_phrases",
+      "title": "Essential study phrases",
+      "titlePersian": "عبارات ضروری برای درس و یادگیری",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Education",
+      "descriptionPersian": "هشت عبارت پرکاربرد در کلاس، کتابخانه و گروه‌های مطالعه برای صحبت روان درباره پیشرفت درسی.",
+      "culturalTipPersian": "از «brush up on» برای مرور دوباره مهارتی که قبلاً بلد بودید استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I need to brush up on my grammar before Friday's exam.",
+          "persian": "باید قبل از امتحان جمعه گرامرم را یک مرور تازه کنم.",
+          "ipa": "/brʌʃ ʌp ɒn/",
+          "tip": "«brush up on» یعنی بازآموزی سریع یک مهارت قدیمی.",
+          "keyWords": [
+            "brush up on",
+            "exam"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It helps to break big assignments into tiny daily goals.",
+          "persian": "کمک می‌کند تکالیف بزرگ را به هدف‌های کوچک روزانه بشکنید.",
+          "ipa": "/əˈsaɪnmənts/",
+          "tip": "«break into» یعنی تقسیم کردن به بخش‌های کوچک.",
+          "keyWords": [
+            "break big",
+            "daily goals"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Sorry, I'm falling a bit behind on the reading list.",
+          "persian": "ببخشید، کمی از فهرست مطالعه عقب افتاده‌ام.",
+          "ipa": "/ˈfɔːlɪŋ bɪˈhaɪnd/",
+          "tip": "«fall behind» یعنی عقب ماندن از برنامه.",
+          "keyWords": [
+            "falling a bit behind",
+            "reading list"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Let's cram? No, steady practice sticks much better.",
+          "persian": "شب‌امتحانی بخوانیم؟ نه، تمرین مداوم خیلی بهتر در ذهن می‌ماند.",
+          "ipa": "/kræm/",
+          "tip": "«cram» یعنی مطالعه فشرده و عجله‌ای شب امتحان.",
+          "keyWords": [
+            "cram",
+            "steady practice"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I got full marks after rewriting my notes neatly.",
+          "persian": "بعد از بازنویسی مرتب جزوه‌هایم نمره کامل گرفتم.",
+          "ipa": "/fʊl mɑːks/",
+          "tip": "در بریتانیا «marks» و در آمریکا «grade» یا «score» رایج‌تر است.",
+          "keyWords": [
+            "full marks",
+            "notes"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Could you double-check if I cited that source correctly?",
+          "persian": "می‌توانی دوباره چک کنی که آن منبع را درست ارجاع داده‌ام یا نه؟",
+          "ipa": "/ˈsaɪtɪd/",
+          "tip": "«cite a source» یعنی ارجاع علمی دادن به منبع.",
+          "keyWords": [
+            "double-check",
+            "cited"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Active recall beats highlighting the whole textbook.",
+          "persian": "به یادآوری فعال بهتر از هایلایت کردن کل کتاب درسی است.",
+          "ipa": "/ˈriːkɔːl/",
+          "tip": "روش علمی مرور از حافظه.",
+          "keyWords": [
+            "active recall",
+            "highlighting"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Hands-on practice teaches twice as fast as just watching.",
+          "persian": "تمرین عملی دو برابر سریع‌تر از فقط تماشا کردن یاد می‌دهد.",
+          "ipa": "/hændz ɒn/",
+          "tip": "«hands-on» یعنی عملی و تجربی.",
+          "keyWords": [
+            "hands-on",
+            "twice as fast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_a_funny_story",
+      "title": "A funny story",
+      "titlePersian": "تعریف کردن یک خاطره خنده‌دار",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Storytelling",
+      "descriptionPersian": "روایت یک اتفاق خنده‌دار و غیرمنتظره روزمره با زمان‌بندی خوب و واکنش طبیعی.",
+      "culturalTipPersian": "در داستان‌گویی خنده‌دار، برای جلب توجه از زمان حال ساده برای اوج ماجرا استفاده کنید (مثلاً «Suddenly, the dog sits right down...»).",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Wait till you hear what happened to me at the bakery this morning!",
+          "persian": "صبر کن بشنوی امروز صبح در نانوایی چه اتفاقی برایم افتاد!",
+          "ipa": "/ˈbeɪkəri/",
+          "tip": "جمله شروع عالی برای گرفتن توجه شنونده.",
+          "keyWords": [
+            "what happened",
+            "bakery"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I was half asleep, holding my phone and a brand-new umbrella.",
+          "persian": "نیمه‌خواب بودم و گوشی و یک چتر نو در دستم داشتم.",
+          "ipa": "/hæf əˈsliːp/",
+          "tip": "«half asleep» یعنی خواب‌آلود.",
+          "keyWords": [
+            "half asleep",
+            "umbrella"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I tried to tap my umbrella on the card reader instead of my card!",
+          "persian": "به‌جای کارتم سعی کردم چترم را روی دستگاه کارتخوان بزنم!",
+          "ipa": "/ˈriːdər/",
+          "tip": "اوج طنز ساده و قابل لمس.",
+          "keyWords": [
+            "card reader",
+            "instead of"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "The cashier just stared politely and asked if it took contactless rain.",
+          "persian": "صندوقدار فقط مودبانه نگاه کرد و پرسید آیا باران بی‌تماس قبول می‌کند.",
+          "ipa": "/ˈkɑːntæktləs/",
+          "tip": "شوخی هوشمندانه با پرداخت «contactless».",
+          "keyWords": [
+            "cashier",
+            "contactless"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "My face turned bright red, and then I burst out laughing.",
+          "persian": "صورتم کاملاً قرمز شد و بعد زدم زیر خنده.",
+          "ipa": "/bɜːrst aʊt/",
+          "tip": "«burst out laughing» یعنی ناگهان زدن زیر خنده.",
+          "keyWords": [
+            "bright red",
+            "burst out laughing"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Even the sleepy guy behind me clapped and offered me a napkin.",
+          "persian": "حتی مرد خواب‌آلود پشت سرم دست زد و بهم دستمال تعارف کرد.",
+          "ipa": "/ˈnæpkɪn/",
+          "tip": "جزئیات کوچک داستان را واقعی‌تر می‌کنند.",
+          "keyWords": [
+            "clapped",
+            "napkin"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Honestly, it was way better than drinking a double espresso.",
+          "persian": "صادقانه خیلی بهتر از نوشیدن یک اسپرسوی دبل بود.",
+          "ipa": "/ɛˈsprɛsoʊ/",
+          "tip": "مقایسه بامزه برای جمع‌بندی.",
+          "keyWords": [
+            "way better",
+            "espresso"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I guess I'm not allowed to shop before nine a.m. anymore!",
+          "persian": "فکر کنم دیگر اجازه ندارم قبل از ساعت نه صبح خرید کنم!",
+          "ipa": "/əˈlaʊd/",
+          "tip": "پایان سبک و به‌یادماندنی.",
+          "keyWords": [
+            "allowed",
+            "anymore"
+          ]
+        }
+      ]
+    }
+  ]
+}

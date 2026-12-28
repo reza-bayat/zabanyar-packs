@@ -1,0 +1,2470 @@
+{
+    "packId": "shadowing_b1_collection",
+    "titleEnglish": "Shadowing Collection — Level B1",
+    "titlePersian": "مجموعه سایه‌خوانی سطح B1 (۲۶ درس متوسط و شغلی)",
+    "deckName": "سایه‌خوانی سطح B1",
+    "deckDescription": "۲۶ درس مصاحبه شغلی و مکالمه حرفه‌ای سطح B1 با لهجه‌های آمریکایی و بریتانیایی",
+    "version": 1,
+    "cards": [],
+    "stories": [],
+    "shadowingLessons": [
+        {
+            "id": "builtin_coffee_shop_coffee_shop_job_interview",
+            "title": "Coffee shop job interview",
+            "titlePersian": "مصاحبه شغلی برای کار در کافی‌شاپ",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Coffee Shop",
+            "descriptionPersian": "پاسخ حرفه‌ای به سؤالات درباره تجربه باریستا، کار در ساعات شلوغی و برخورد با مشتری ناراضی.",
+            "culturalTipPersian": "در مصاحبه‌های خدماتی، اشاره به آرام ماندن تحت فشار («stay calm under pressure») و روحیه تیمی امتیاز بالایی دارد.",
+            "lines": [
+                {
+                    "speaker": "Manager",
+                    "english": "Thanks for coming in today. Tell me about your café experience.",
+                    "persian": "ممنون که امروز آمدید. از تجربه کاریتان در کافه بگویید.",
+                    "ipa": "/tɛl mi əˈbaʊt jər kæˈfeɪ ɪkˈspɪriəns/",
+                    "tip": "تکیه «experience» روی هجای دوم است.",
+                    "keyWords": [
+                        "experience"
+                    ]
+                },
+                {
+                    "speaker": "Applicant",
+                    "english": "I worked as a barista for a year and handled the espresso bar.",
+                    "persian": "یک سال به‌عنوان باریستا کار کردم و بخش اسپرسو دست من بود.",
+                    "ipa": "/aɪ wɜːrkt æz ə bəˈriːstə fər ə jɪr/",
+                    "tip": "«handled» یعنی مسئولیت مدیریت داشتم.",
+                    "keyWords": [
+                        "barista",
+                        "handled"
+                    ]
+                },
+                {
+                    "speaker": "Manager",
+                    "english": "How do you stay organized during the morning rush?",
+                    "persian": "در شلوغی صبح چطور نظم خودتان را حفظ می‌کنید؟",
+                    "ipa": "/haʊ də ju steɪ ˈɔːrɡənaɪzd ˈdjʊrɪŋ ðə ˈmɔːrnɪŋ rʌʃ/",
+                    "tip": "«morning rush» ساعت اوج سفارش‌های صبحگاهی است.",
+                    "keyWords": [
+                        "morning rush"
+                    ]
+                },
+                {
+                    "speaker": "Applicant",
+                    "english": "I prioritize orders clearly and communicate well with my team.",
+                    "persian": "سفارش‌ها را دقیق اولویت‌بندی می‌کنم و خوب با تیم هماهنگ می‌شوم.",
+                    "ipa": "/aɪ praɪˈɔːrətaɪz ˈɔːrdərz ˈklɪrli/",
+                    "tip": "«prioritize» یعنی اولویت‌بندی کردن.",
+                    "keyWords": [
+                        "prioritize"
+                    ]
+                },
+                {
+                    "speaker": "Manager",
+                    "english": "What would you do if a customer was unhappy with their drink?",
+                    "persian": "اگر مشتری از نوشیدنی‌اش ناراضی بود چه می‌کردید؟",
+                    "ipa": "/ɪf ə ˈkʌstəmər wəz ʌnˈhæpi/",
+                    "tip": "پرسش کلاسیک رفتاری در مصاحبه‌ها.",
+                    "keyWords": [
+                        "unhappy"
+                    ]
+                },
+                {
+                    "speaker": "Applicant",
+                    "english": "I would listen politely, apologize, and remake it right away.",
+                    "persian": "مودبانه گوش می‌دادم، عذرخواهی می‌کردم و فوراً دوباره درستش می‌کردم.",
+                    "ipa": "/aɪ wʊd ˈlɪsən pəˈlaɪtli, əˈpɑːlədʒaɪz/",
+                    "tip": "ترکیب گوش دادن، عذرخواهی و اقدام سریع.",
+                    "keyWords": [
+                        "apologize",
+                        "remake"
+                    ]
+                },
+                {
+                    "speaker": "Manager",
+                    "english": "Are you available to work early weekend shifts?",
+                    "persian": "آیا برای شیفت‌های صبح آخر هفته در دسترس هستید؟",
+                    "ipa": "/ər ju əˈveɪləbəl tə wɜːrk ˈɜːrli ˈwiːkɛnd ʃɪfts/",
+                    "tip": "«shifts» یعنی نوبت‌های کاری.",
+                    "keyWords": [
+                        "shifts"
+                    ]
+                },
+                {
+                    "speaker": "Applicant",
+                    "english": "Yes, my schedule is flexible, and I enjoy early mornings.",
+                    "persian": "بله، برنامه‌ام انعطاف‌پذیر است و از صبح‌های زود لذت می‌برم.",
+                    "ipa": "/maɪ ˈskɛdʒuːl ɪz ˈflɛksəbəl/",
+                    "tip": "«flexible» ویژگی کلیدی برای کار شیفتی است.",
+                    "keyWords": [
+                        "flexible"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_daily_routine_week_plan_interview",
+            "title": "Weekly routine in an interview",
+            "titlePersian": "توضیح برنامه‌ریزی هفتگی و مدیریت زمان در مصاحبه",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "Daily Routine",
+            "descriptionPersian": "تشریح اینکه چطور هفته کاری خود را زمان‌بندی، اولویت‌بندی و با زندگی شخصی متعادل می‌کنید.",
+            "culturalTipPersian": "«work-life balance» مفهومی بسیار مهم در فرهنگ کاری بین‌المللی است.",
+            "lines": [
+                {
+                    "speaker": "Interviewer",
+                    "english": "How do you usually plan your week to meet deadlines?",
+                    "persian": "معمولاً هفته‌تان را چطور می‌چینید که به مهلت‌ها برسید؟",
+                    "ipa": "/haʊ duː juː ˈjuːʒuəli plæn jɔː wiːk tə miːt ˈdɛdlaɪnz/",
+                    "tip": "«meet deadlines» یعنی به موقع تحویل دادن.",
+                    "keyWords": [
+                        "meet deadlines"
+                    ]
+                },
+                {
+                    "speaker": "Candidate",
+                    "english": "Every Monday morning, I review my main tasks and set priorities.",
+                    "persian": "هر دوشنبه صبح، وظایف اصلی را مرور و اولویت‌بندی می‌کنم.",
+                    "ipa": "/aɪ rɪˈvjuː maɪ meɪn tɑːsks ənd sɛt praɪˈɒrɪtiz/",
+                    "tip": "«set priorities» بسیار حرفه‌ای است.",
+                    "keyWords": [
+                        "priorities"
+                    ]
+                },
+                {
+                    "speaker": "Interviewer",
+                    "english": "How do you handle unexpected changes during the week?",
+                    "persian": "تغییرات غیرمنتظره در طول هفته را چطور مدیریت می‌کنید؟",
+                    "ipa": "/ˈhændəl ˌʌnɪkˈspɛktɪd ˈtʃeɪndʒɪz/",
+                    "tip": "«unexpected» یعنی پیش‌بینی‌نشده.",
+                    "keyWords": [
+                        "unexpected"
+                    ]
+                },
+                {
+                    "speaker": "Candidate",
+                    "english": "I keep small buffer blocks open so urgent work fits in.",
+                    "persian": "زمان‌های ذخیره کوچک نگه می‌دارم تا کارهای فوری جا شوند.",
+                    "ipa": "/aɪ kiːp smɔːl ˈbʌfə blɒks ˈəʊpən/",
+                    "tip": "«buffer» یعنی حاشیه امن زمانی.",
+                    "keyWords": [
+                        "buffer",
+                        "urgent"
+                    ]
+                },
+                {
+                    "speaker": "Interviewer",
+                    "english": "Do you prefer working on one task or multitasking?",
+                    "persian": "ترجیح می‌دهید روی یک کار تمرکز کنید یا چند کار همزمان؟",
+                    "ipa": "/wʌn tɑːsk ɔː ˈmʌltitɑːskɪŋ/",
+                    "tip": "«multitasking» یعنی انجام همزمان چند کار.",
+                    "keyWords": [
+                        "multitasking"
+                    ]
+                },
+                {
+                    "speaker": "Candidate",
+                    "english": "Deep focus on one priority at a time gives me better quality.",
+                    "persian": "تمرکز عمیق روی یک اولویت در هر زمان کیفیت بهتری می‌دهد.",
+                    "ipa": "/diːp ˈfəʊkəs ɒn wʌn praɪˈɒrɪti/",
+                    "tip": "«Deep focus» عبارتی بسیار محبوب در مدیریت زمان.",
+                    "keyWords": [
+                        "Deep focus"
+                    ]
+                },
+                {
+                    "speaker": "Interviewer",
+                    "english": "And how do you recharge after a busy week?",
+                    "persian": "و بعد از یک هفته شلوغ چطور انرژی می‌گیرید؟",
+                    "ipa": "/haʊ duː juː ˌriːˈtʃɑːdʒ/",
+                    "tip": "«recharge» به معنی بازیابی انرژی است.",
+                    "keyWords": [
+                        "recharge"
+                    ]
+                },
+                {
+                    "speaker": "Candidate",
+                    "english": "I exercise, spend time outdoors, and keep good work-life balance.",
+                    "persian": "ورزش می‌کنم، در طبیعت وقت می‌گذرانم و تعادل کار و زندگی را حفظ می‌کنم.",
+                    "ipa": "/wɜːk laɪf ˈbæləns/",
+                    "tip": "«work-life balance» پایان بسیار خوبی دارد.",
+                    "keyWords": [
+                        "work-life balance"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_hotel_restaurant_hr_taking_an_order",
+            "title": "Hospitality: Taking an order",
+            "titlePersian": "هتل و رستوران: گرفتن حرفه‌ای سفارش میز",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "Hotel & Restaurant",
+            "descriptionPersian": "گرفتن سفارش کامل مهمان با پیشنهاد پیش‌غذا، بررسی نحوه پخت و تأیید نهایی.",
+            "culturalTipPersian": "عبارت «How would you like your steak cooked?» سؤال کلاسیک برای استیک (rare, medium, well-done) است.",
+            "lines": [
+                {
+                    "speaker": "Server",
+                    "english": "Good evening! May I start you off with drinks or starters?",
+                    "persian": "عصر بخیر! با نوشیدنی یا پیش‌غذا شروع کنیم؟",
+                    "ipa": "/meɪ aɪ stɑːt juː ɒf wɪð drɪŋks/",
+                    "tip": "«May I start you off» بسیار مؤدبانه و حرفه‌ای است.",
+                    "keyWords": [
+                        "starters"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "Two sparkling waters, and we are ready for our mains.",
+                    "persian": "دو آب گازدار، و برای غذاهای اصلی هم آماده‌ایم.",
+                    "ipa": "/ˈspɑːklɪŋ ˈwɔːtəz/",
+                    "tip": "«mains» کوتاه‌شده main courses است.",
+                    "keyWords": [
+                        "sparkling water",
+                        "mains"
+                    ]
+                },
+                {
+                    "speaker": "Server",
+                    "english": "Wonderful. What can I prepare for you?",
+                    "persian": "عالی. چی برایتان آماده کنم؟",
+                    "ipa": "/wɒt kæn aɪ prɪˈpeə fə juː/",
+                    "tip": "لحن آرام و باوقار.",
+                    "keyWords": [
+                        "prepare"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "I will have the grilled steak with roasted vegetables.",
+                    "persian": "من استیک گریل با سبزیجات تنوری می‌خواهم.",
+                    "ipa": "/ɡrɪld steɪk wɪð ˈrəʊstɪd ˈvɛdʒtəbəlz/",
+                    "tip": "«steak» با /eɪ/ خوانده می‌شود.",
+                    "keyWords": [
+                        "grilled steak"
+                    ]
+                },
+                {
+                    "speaker": "Server",
+                    "english": "Certainly. How would you like your steak cooked?",
+                    "persian": "حتماً. استیکتان را چطور پخته‌شده دوست دارید؟",
+                    "ipa": "/haʊ wʊd juː laɪk jɔː steɪk kʊkt/",
+                    "tip": "پاسخ‌ها: rare, medium, medium-well, well-done.",
+                    "keyWords": [
+                        "steak cooked"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "Medium, please, with peppercorn sauce on the side.",
+                    "persian": "مدیوم لطفاً، با سس فلفل جدا.",
+                    "ipa": "/ˈmiːdiəm, pliːz, wɪð ˈpɛpəkɔːn sɔːs/",
+                    "tip": "«on the side» یعنی در ظرف جدا.",
+                    "keyWords": [
+                        "Medium"
+                    ]
+                },
+                {
+                    "speaker": "Server",
+                    "english": "And just to double-check, any dietary restrictions at the table?",
+                    "persian": "و برای اطمینان، هیچ محدودیت غذایی سر میز هست؟",
+                    "ipa": "/ˈdaɪətəri rɪˈstrɪkʃənz/",
+                    "tip": "«double-check» یعنی یک بار دیگر تأیید کردن.",
+                    "keyWords": [
+                        "dietary restrictions"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "None at all, thank you. Everything sounds delicious.",
+                    "persian": "هیچ‌کدام، ممنون. همه چیز خوشمزه به نظر می‌رسد.",
+                    "ipa": "/nʌn æt ɔːl, θæŋk juː/",
+                    "tip": "«None at all» پاسخ کوتاه و واضح.",
+                    "keyWords": [
+                        "None at all"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_hotel_restaurant_hr_welcoming_guests",
+            "title": "Hospitality: Welcoming guests",
+            "titlePersian": "هتل و رستوران: استقبال گرم از مهمانان",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Hotel & Restaurant",
+            "descriptionPersian": "استقبال با لبخند، بررسی رزرو، راهنمایی به میز یا اعلام زمان انتظار کوتاه.",
+            "culturalTipPersian": "«right this way» و «feel free to» به مهمان حس احترام و راحتی می‌دهند.",
+            "lines": [
+                {
+                    "speaker": "Host",
+                    "english": "Good evening and welcome to Harbor Grill! Do you have a reservation?",
+                    "persian": "عصر بخیر و خوش آمدید به هاربور گریل! رزرو دارید؟",
+                    "ipa": "/du ju hæv ə ˌrɛzərˈveɪʃən/",
+                    "tip": "لحن گرم در لحظه ورود بسیار مهم است.",
+                    "keyWords": [
+                        "reservation"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "Yes, under the name Kamran, for four people at seven.",
+                    "persian": "بله، به نام کامران، برای چهار نفر ساعت هفت.",
+                    "ipa": "/ˈʌndər ðə neɪm/",
+                    "tip": "«under the name» عبارت استاندارد اعلام رزرو.",
+                    "keyWords": [
+                        "under the name"
+                    ]
+                },
+                {
+                    "speaker": "Host",
+                    "english": "Wonderful, I see your booking right here. Thank you for waiting.",
+                    "persian": "عالی، رزروتان اینجاست. ممنون که منتظر ماندید.",
+                    "ipa": "/ˈbʊkɪŋ raɪt hɪr/",
+                    "tip": "«booking» مترادف رایج reservation است.",
+                    "keyWords": [
+                        "booking"
+                    ]
+                },
+                {
+                    "speaker": "Host",
+                    "english": "Would you prefer a booth inside or a table on the patio?",
+                    "persian": "یک میز کاناپه‌دار داخل را ترجیح می‌دهید یا میز در تراس؟",
+                    "ipa": "/ə buːθ ɪnˈsaɪd ɔːr ə ˈteɪbəl ɑːn ðə ˈpætioʊ/",
+                    "tip": "«booth» میزهای دیواری راحت و «patio» فضای باز است.",
+                    "keyWords": [
+                        "booth",
+                        "patio"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "On the patio, please, since the evening is so mild.",
+                    "persian": "در تراس لطفاً، چون هوای عصر خیلی مطبوع است.",
+                    "ipa": "/sɪns ði ˈiːvnɪŋ ɪz soʊ maɪld/",
+                    "tip": "«mild» یعنی معتدل و دلپذیر.",
+                    "keyWords": [
+                        "mild"
+                    ]
+                },
+                {
+                    "speaker": "Host",
+                    "english": "Great choice. May I take your coats before we head out?",
+                    "persian": "انتخاب عالی. اجازه هست قبل از رفتن بیرون پالتوهایتان را بگیرم؟",
+                    "ipa": "/meɪ aɪ teɪk jər koʊts/",
+                    "tip": "خدمت کلاسیک در رستوران‌های حرفه‌ای.",
+                    "keyWords": [
+                        "take your coats"
+                    ]
+                },
+                {
+                    "speaker": "Host",
+                    "english": "Please follow me right this way. Here are your menus.",
+                    "persian": "لطفاً از این طرف دنبالم بیایید. این هم منوهای شما.",
+                    "ipa": "/raɪt ðɪs weɪ/",
+                    "tip": "تکیه ملایم و رفتار حرفه‌ای.",
+                    "keyWords": [
+                        "right this way"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "Thank you, this view is fantastic!",
+                    "persian": "ممنونم، این منظره فوق‌العاده است!",
+                    "ipa": "/ðɪs vjuː ɪz fænˈtæstɪk/",
+                    "tip": "پاسخ صمیمی مهمان.",
+                    "keyWords": [
+                        "fantastic"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_hotel_restaurant_hr_front_desk_check_in",
+            "title": "Hotel: Front desk check-in",
+            "titlePersian": "هتل: پذیرش و تحویل اتاق (Check-in)",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Hotel & Restaurant",
+            "descriptionPersian": "درخواست پاسپورت و کارت ضمانت، توضیح ساعت صبحانه و تحویل کارت اتاق.",
+            "culturalTipPersian": "«incidentals» هزینه‌های جانبی احتمالی مثل مینی‌بار یا سفارش داخل اتاق است.",
+            "lines": [
+                {
+                    "speaker": "Receptionist",
+                    "english": "Welcome to Grandview Hotel! Are you checking in today?",
+                    "persian": "به هتل گرندویو خوش آمدید! امروز پذیرش می‌شوید؟",
+                    "ipa": "/ər ju ˈtʃɛkɪŋ ɪn təˈdeɪ/",
+                    "tip": "«checking in» یعنی ورود و ثبت‌نام هتل.",
+                    "keyWords": [
+                        "checking in"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "Yes, I booked a double room for three nights.",
+                    "persian": "بله، یک اتاق دونفره برای سه شب رزرو کردم.",
+                    "ipa": "/aɪ bʊkt ə ˈdʌbəl ruːm/",
+                    "tip": "«double room» یعنی اتاق دو نفره.",
+                    "keyWords": [
+                        "double room"
+                    ]
+                },
+                {
+                    "speaker": "Receptionist",
+                    "english": "Could I see your passport and a card for incidentals?",
+                    "persian": "می‌توانم گذرنامه و یک کارت برای هزینه‌های جانبی ببینم؟",
+                    "ipa": "/ə kɑːrd fər ˌɪnsɪˈdɛntəlz/",
+                    "tip": "واژه تخصصی مهم پذیرش هتل.",
+                    "keyWords": [
+                        "incidentals"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "Sure, here you go. Is breakfast included in my stay?",
+                    "persian": "حتماً بفرمایید. آیا صبحانه روی اقامتم حساب شده؟",
+                    "ipa": "/ɪz ˈbrɛkfəst ɪnˈkluːdɪd/",
+                    "tip": "«included» یعنی مشمول هزینه اتاق.",
+                    "keyWords": [
+                        "included"
+                    ]
+                },
+                {
+                    "speaker": "Receptionist",
+                    "english": "Yes, breakfast is served from seven to ten on the second floor.",
+                    "persian": "بله، صبحانه از ساعت هفت تا ده در طبقه دوم سرو می‌شود.",
+                    "ipa": "/ˈbrɛkfəst ɪz sɜːrvd/",
+                    "tip": "ساعات را شمرده و واضح بگویید.",
+                    "keyWords": [
+                        "served"
+                    ]
+                },
+                {
+                    "speaker": "Receptionist",
+                    "english": "Here are your key cards for room five-oh-eight.",
+                    "persian": "این هم کارت‌های اتاق ۵۰۸ شما.",
+                    "ipa": "/ruːm faɪv oʊ eɪt/",
+                    "tip": "در شماره اتاق‌ها، صفر اغلب «oh» خوانده می‌شود.",
+                    "keyWords": [
+                        "key cards"
+                    ]
+                },
+                {
+                    "speaker": "Guest",
+                    "english": "What time is check-out on Thursday?",
+                    "persian": "ساعت تحویل اتاق در پنجشنبه چه زمانی است؟",
+                    "ipa": "/wʌt taɪm ɪz ˈtʃɛkaʊt/",
+                    "tip": "«check-out» یعنی تسویه و خروج.",
+                    "keyWords": [
+                        "check-out"
+                    ]
+                },
+                {
+                    "speaker": "Receptionist",
+                    "english": "Check-out is at eleven a.m. Please enjoy your stay!",
+                    "persian": "تحویل اتاق ساعت یازده صبح است. اقامت خوبی داشته باشید!",
+                    "ipa": "/ɪnˈdʒɔɪ jər steɪ/",
+                    "tip": "جمله پایانی استاندارد هتل‌ها.",
+                    "keyWords": [
+                        "enjoy your stay"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_hotel_restaurant_hr_useful_service_phrases",
+            "title": "Hospitality: Useful service phrases",
+            "titlePersian": "هتل و رستوران: عبارات کلیدی خدمات مهمان",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Phrases",
+            "topic": "Hotel & Restaurant",
+            "descriptionPersian": "جملات طلایی مهمان‌نوازی برای درخواست لحظه‌ای صبر، رفع مشکل و بدرقه محترمانه.",
+            "culturalTipPersian": "عبارت «My pleasure» جایگزین بسیار شیک‌تر و گرم‌تر از «You're welcome» در صنعت مهمان‌داری است.",
+            "lines": [
+                {
+                    "speaker": "Staff",
+                    "english": "I will be right with you—thank you for your patience.",
+                    "persian": "همین الان در خدمتم؛ ممنون از شکیبایی شما.",
+                    "ipa": "/θæŋk juː fə jɔː ˈpeɪʃəns/",
+                    "tip": "«patience» با صدای /ʃ/ وسط تلفظ می‌شود.",
+                    "keyWords": [
+                        "patience"
+                    ]
+                },
+                {
+                    "speaker": "Staff",
+                    "english": "Please let me know if there is anything else I can assist with.",
+                    "persian": "لطفاً اگر کار دیگری هست که بتوانم کمک کنم بفرمایید.",
+                    "ipa": "/əˈsɪst wɪð/",
+                    "tip": "«assist» مترادف رسمی‌تر help است.",
+                    "keyWords": [
+                        "assist"
+                    ]
+                },
+                {
+                    "speaker": "Staff",
+                    "english": "I sincerely apologise for the inconvenience.",
+                    "persian": "بابت این مزاحمت صمیمانه عذرخواهی می‌کنم.",
+                    "ipa": "/ˌɪnkənˈviːniəns/",
+                    "tip": "عبارت رسمی برای حل شکایات مهمان.",
+                    "keyWords": [
+                        "inconvenience"
+                    ]
+                },
+                {
+                    "speaker": "Staff",
+                    "english": "Would you like me to call a taxi for you?",
+                    "persian": "آیا مایلید برایتان تاکسی خبر کنم؟",
+                    "ipa": "/wʊd juː laɪk miː tə kɔːl ə ˈtæksi/",
+                    "tip": "پیشنهاد خدمت فعال به مهمان.",
+                    "keyWords": [
+                        "call a taxi"
+                    ]
+                },
+                {
+                    "speaker": "Staff",
+                    "english": "Housekeeping will refresh your room shortly.",
+                    "persian": "بخش خانه‌داری به‌زودی اتاقتان را مرتب می‌کند.",
+                    "ipa": "/ˈhaʊskiːpɪŋ/",
+                    "tip": "«housekeeping» واحد نظافت و خدمات اتاق هتل است.",
+                    "keyWords": [
+                        "Housekeeping"
+                    ]
+                },
+                {
+                    "speaker": "Staff",
+                    "english": "The elevators are located just past reception.",
+                    "persian": "آسانسورها دقیقاً بعد از پذیرش قرار دارند.",
+                    "ipa": "/lɒˈkeɪtɪd/",
+                    "tip": "«located» لحن حرفه‌ای می‌دهد.",
+                    "keyWords": [
+                        "located"
+                    ]
+                },
+                {
+                    "speaker": "Staff",
+                    "english": "My pleasure! We hope to welcome you back soon.",
+                    "persian": "باعث افتخار است! امیدواریم به‌زودی دوباره میزبان شما باشیم.",
+                    "ipa": "/maɪ ˈplɛʒə/",
+                    "tip": "«My pleasure» امضای یک برخورد حرفه‌ای.",
+                    "keyWords": [
+                        "My pleasure"
+                    ]
+                },
+                {
+                    "speaker": "Staff",
+                    "english": "Safe travels and have a wonderful evening!",
+                    "persian": "سفر بخیر و عصر فوق‌العاده‌ای داشته باشید!",
+                    "ipa": "/seɪf ˈtrævəlz/",
+                    "tip": "بدرقه گرم و به یاد ماندنی.",
+                    "keyWords": [
+                        "Safe travels"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_it_software_it_daily_stand_up",
+            "title": "IT: Daily stand-up meeting",
+            "titlePersian": "فناوری اطلاعات: جلسه روزانه استندآپ",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "IT & Software",
+            "descriptionPersian": "گزارش سریع کارهای دیروز، برنامه امروز و اعلام مانع یا بلاکر در تیم نرم‌افزار.",
+            "culturalTipPersian": "ساختار استاندارد استندآپ سه جمله کوتاه است: دیروز چه کردم، امروز چه می‌کنم، آیا بلاکری دارم؟",
+            "lines": [
+                {
+                    "speaker": "Scrum Master",
+                    "english": "Good morning team! Who would like to start our stand-up?",
+                    "persian": "صبح بخیر تیم! چه کسی دوست دارد استندآپ را شروع کند؟",
+                    "ipa": "/stɑːrt ˈaʊər ˈstændʌp/",
+                    "tip": "جلسه کوتاه ۱۵ دقیقه‌ای روزانه تیم.",
+                    "keyWords": [
+                        "stand-up"
+                    ]
+                },
+                {
+                    "speaker": "Developer",
+                    "english": "I can go first. Yesterday, I finished the login screen redesign.",
+                    "persian": "من اول می‌گویم. دیروز بازطراحی صفحه ورود را تمام کردم.",
+                    "ipa": "/ˈlɔːɡɪn skriːn ˌriːdɪˈzaɪn/",
+                    "tip": "گزارش کوتاه و دقیق دستاورد دیروز.",
+                    "keyWords": [
+                        "redesign"
+                    ]
+                },
+                {
+                    "speaker": "Developer",
+                    "english": "I also opened a pull request for code review.",
+                    "persian": "یک درخواست Pull Request هم برای بررسی کد باز کردم.",
+                    "ipa": "/pʊl rɪˈkwɛst/",
+                    "tip": "«code review» بازبینی کد توسط همکاران.",
+                    "keyWords": [
+                        "pull request",
+                        "code review"
+                    ]
+                },
+                {
+                    "speaker": "Developer",
+                    "english": "Today, I will connect the profile screen to the new API.",
+                    "persian": "امروز صفحه پروفایل را به API جدید متصل می‌کنم.",
+                    "ipa": "/kəˈnɛkt ðə ˈproʊfaɪl skriːn/",
+                    "tip": "«connect to» برای اتصال بخش‌ها به سرور.",
+                    "keyWords": [
+                        "API"
+                    ]
+                },
+                {
+                    "speaker": "Scrum Master",
+                    "english": "Great progress. Do you have any blockers right now?",
+                    "persian": "پیشرفت عالی. الان مانع یا بلاکری دارید؟",
+                    "ipa": "/ˈɛni ˈblɑːkərz/",
+                    "tip": "«blocker» یعنی مشکلی که مانع ادامه کار است.",
+                    "keyWords": [
+                        "blockers"
+                    ]
+                },
+                {
+                    "speaker": "Developer",
+                    "english": "Yes, I am waiting on test credentials from the backend team.",
+                    "persian": "بله، منتظر دسترسی تست از تیم بک‌اند هستم.",
+                    "ipa": "/tɛst krəˈdɛnʃəlz/",
+                    "tip": "«credentials» شامل نام کاربری یا توکن تست است.",
+                    "keyWords": [
+                        "credentials"
+                    ]
+                },
+                {
+                    "speaker": "Tech Lead",
+                    "english": "I will send those to you right after this call.",
+                    "persian": "بلافاصله بعد از این جلسه آن‌ها را برایت می‌فرستم.",
+                    "ipa": "/raɪt ˈæftər ðɪs kɔːl/",
+                    "tip": "رفع سریع مانع در تیم.",
+                    "keyWords": [
+                        "right after"
+                    ]
+                },
+                {
+                    "speaker": "Developer",
+                    "english": "Thanks! Besides that, everything is on track for Friday.",
+                    "persian": "ممنون! غیر از آن، همه چیز طبق برنامه برای جمعه پیش می‌رود.",
+                    "ipa": "/ˈɛvriθɪŋ ɪz ɑːn træk/",
+                    "tip": "«on track» یعنی طبق زمان‌بندی جلو می‌رود.",
+                    "keyWords": [
+                        "on track"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_it_software_it_introducing_your_role",
+            "title": "IT: Introducing your role",
+            "titlePersian": "فناوری اطلاعات: معرفی نقش شغلی در تیم",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "IT & Software",
+            "descriptionPersian": "معرفی تخصصی شغل، ابزارها و همکاری با طراحان و مدیر محصول در جلسه معارفه.",
+            "culturalTipPersian": "«I focus on...» و «I work closely with...» بهترین افعال برای توضیح دادن حوزه مسئولیت شما در تیم هستند.",
+            "lines": [
+                {
+                    "speaker": "Manager",
+                    "english": "Welcome aboard! Please introduce yourself to the group.",
+                    "persian": "خوش آمدید! لطفاً خودتان را به گروه معرفی کنید.",
+                    "ipa": "/ˈwɛlkəm əˈbɔːrd/",
+                    "tip": "«Welcome aboard» یعنی به تیم خوش آمدید.",
+                    "keyWords": [
+                        "Welcome aboard"
+                    ]
+                },
+                {
+                    "speaker": "New Hire",
+                    "english": "Hi everyone, I am Reza, the new Android developer.",
+                    "persian": "سلام همگی، من رضا هستم، برنامه‌نویس جدید اندروید.",
+                    "ipa": "/ˈændrɔɪd dɪˈvɛləpər/",
+                    "tip": "تکیه «developer» روی هجای دوم است.",
+                    "keyWords": [
+                        "developer"
+                    ]
+                },
+                {
+                    "speaker": "New Hire",
+                    "english": "I focus on building smooth mobile interfaces in Kotlin.",
+                    "persian": "تمرکزم روی ساخت رابط‌های کاربری روان موبایل با کاتلین است.",
+                    "ipa": "/aɪ ˈfoʊkəs ɑːn ˈbɪldɪŋ/",
+                    "tip": "«focus on» برای بیان تخصص اصلی.",
+                    "keyWords": [
+                        "focus on",
+                        "interfaces"
+                    ]
+                },
+                {
+                    "speaker": "Colleague",
+                    "english": "Nice to meet you! Which teams will you collaborate with?",
+                    "persian": "خوشبختم! با کدام تیم‌ها همکاری خواهید داشت؟",
+                    "ipa": "/kəˈlæbəreɪt wɪð/",
+                    "tip": "«collaborate» یعنی همکاری مشترک حرفه‌ای.",
+                    "keyWords": [
+                        "collaborate"
+                    ]
+                },
+                {
+                    "speaker": "New Hire",
+                    "english": "I work closely with product managers and UX designers.",
+                    "persian": "همکاری نزدیک با مدیران محصول و طراحان تجربه کاربری دارم.",
+                    "ipa": "/wɜːrk ˈkloʊsli wɪð/",
+                    "tip": "«work closely with» ترکیب ثابت رزومه و جلسات.",
+                    "keyWords": [
+                        "work closely"
+                    ]
+                },
+                {
+                    "speaker": "Colleague",
+                    "english": "Have you already had a chance to set up your dev environment?",
+                    "persian": "فرصت کرده‌اید محیط توسعه خودتان را راه‌اندازی کنید؟",
+                    "ipa": "/sɛt ʌp jər dɛv ɪnˈvaɪrənmənt/",
+                    "tip": "«set up» یعنی نصب و پیکربندی اولیه.",
+                    "keyWords": [
+                        "environment"
+                    ]
+                },
+                {
+                    "speaker": "New Hire",
+                    "english": "Almost! I just need access to the design files.",
+                    "persian": "تقریباً! فقط نیاز به دسترسی به فایل‌های طراحی دارم.",
+                    "ipa": "/ˈæksɛs tə ðə dɪˈzaɪn faɪlz/",
+                    "tip": "«access to» همیشه با حرف اضافه to می‌آید.",
+                    "keyWords": [
+                        "access to"
+                    ]
+                },
+                {
+                    "speaker": "Colleague",
+                    "english": "I will share the link right away. Excited to work together!",
+                    "persian": "همین الان لینک را می‌فرستم. خوشحالم که همکار شدیم!",
+                    "ipa": "/ɪkˈsaɪtɪd tə wɜːrk təˈɡɛðər/",
+                    "tip": "پایان گرم و تیمی.",
+                    "keyWords": [
+                        "work together"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_it_software_it_reporting_a_bug",
+            "title": "IT: Reporting a bug clearly",
+            "titlePersian": "فناوری اطلاعات: گزارش دقیق یک باگ فنی",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "IT & Software",
+            "descriptionPersian": "توضیح مراحل بازتولید خطا، نتیجه مورد انتظار و تعیین اولویت اصلاح باگ.",
+            "culturalTipPersian": "«reproduce the bug» به معنی تکرار دوباره خطا است تا برنامه‌نویس دقیقاً علت آن را پیدا کند.",
+            "lines": [
+                {
+                    "speaker": "QA",
+                    "english": "Hey, I found a critical bug in the checkout flow.",
+                    "persian": "سلام، یک باگ حساس در فرآیند پرداخت پیدا کردم.",
+                    "ipa": "/ə ˈkrɪtɪkəl bʌɡ/",
+                    "tip": "«critical» یعنی بحرانی و دارای اولویت بالا.",
+                    "keyWords": [
+                        "critical bug"
+                    ]
+                },
+                {
+                    "speaker": "Dev",
+                    "english": "Thanks for flagging it. Can you reproduce it consistently?",
+                    "persian": "ممنون که اطلاع دادی. همیشه قابل تکرار است؟",
+                    "ipa": "/ˌriːprəˈdjuːs ɪt kənˈsɪstəntli/",
+                    "tip": "«flagging it» یعنی هشدار یا گزارش دادن.",
+                    "keyWords": [
+                        "reproduce"
+                    ]
+                },
+                {
+                    "speaker": "QA",
+                    "english": "Yes, every time a user taps Pay with an empty coupon field.",
+                    "persian": "بله، هر بار کاربر با کادر کد تخفیف خالی دکمه پرداخت را می‌زند.",
+                    "ipa": "/tæps peɪ/",
+                    "tip": "بیان دقیق شرط بروز خطا.",
+                    "keyWords": [
+                        "coupon field"
+                    ]
+                },
+                {
+                    "speaker": "Dev",
+                    "english": "What happens—does the app crash or freeze?",
+                    "persian": "چه اتفاقی می‌افتد؛ برنامه کرش می‌کند یا قفل می‌شود؟",
+                    "ipa": "/kræʃ ɔː friːz/",
+                    "tip": "تفاوت crash (بسته شدن) و freeze (قفل شدن).",
+                    "keyWords": [
+                        "crash",
+                        "freeze"
+                    ]
+                },
+                {
+                    "speaker": "QA",
+                    "english": "It crashes right back to the home screen.",
+                    "persian": "فوراً کرش می‌کند و به صفحه اصلی برمی‌گردد.",
+                    "ipa": "/ˈkræʃɪz raɪt bæk/",
+                    "tip": "توصیف کوتاه و گویا.",
+                    "keyWords": [
+                        "home screen"
+                    ]
+                },
+                {
+                    "speaker": "Dev",
+                    "english": "Got it. It sounds like a missing validation check.",
+                    "persian": "متوجه شدم. به نظر می‌رسد اعتبارسنجی ورودی جا افتاده.",
+                    "ipa": "/ˌvælɪˈdeɪʃən tʃɛk/",
+                    "tip": "«validation» یعنی بررسی صحت ورودی.",
+                    "keyWords": [
+                        "validation"
+                    ]
+                },
+                {
+                    "speaker": "QA",
+                    "english": "I attached the logs and a screen recording to the ticket.",
+                    "persian": "لاگ‌ها و ویدیوی صفحه را به تیکت پیوست کردم.",
+                    "ipa": "/ətætʃt ðə lɒɡz/",
+                    "tip": "«ticket» یعنی وظیفه یا گزارش ثبت‌شده در جیرا.",
+                    "keyWords": [
+                        "logs",
+                        "ticket"
+                    ]
+                },
+                {
+                    "speaker": "Dev",
+                    "english": "Awesome, I will push a hotfix before the release tonight.",
+                    "persian": "عالی، قبل از انتشار امشب یک اصلاح فوری می‌زنم.",
+                    "ipa": "/pʊʃ ə ˈhɒtfɪks/",
+                    "tip": "«hotfix» اصلاح سریع باگ مهم است.",
+                    "keyWords": [
+                        "hotfix"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_it_software_it_useful_meeting_phrases",
+            "title": "IT: Useful meeting phrases",
+            "titlePersian": "فناوری اطلاعات: عبارات ضروری جلسات آنلاین",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Phrases",
+            "topic": "IT & Software",
+            "descriptionPersian": "جملات کلیدی برای اشتراک صفحه، قطع بودن میکروفون، پرسیدن سؤال و جمع‌بندی جلسه.",
+            "culturalTipPersian": "«take this offline» در جلسات به معنی «ادامه این بحث جزئی را بعد از جلسه دونفری انجام بدهیم» است.",
+            "lines": [
+                {
+                    "speaker": "Speaker",
+                    "english": "Can everyone see my screen clearly?",
+                    "persian": "آیا همه صفحه من را واضح می‌بینند؟",
+                    "ipa": "/siː maɪ skriːn ˈklɪrli/",
+                    "tip": "رایج‌ترین جمله شروع جلسات آنلاین.",
+                    "keyWords": [
+                        "see my screen"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Sorry, I think you are still on mute.",
+                    "persian": "ببخشید، فکر کنم میکروفونتان هنوز بسته است.",
+                    "ipa": "/stɪl ɑːn mjuːt/",
+                    "tip": "«on mute» یعنی بی‌صدا.",
+                    "keyWords": [
+                        "on mute"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Could you repeat the last part? Your audio cut out.",
+                    "persian": "می‌شود بخش آخر را تکرار کنید؟ صدایتان قطع شد.",
+                    "ipa": "/ˈɔːdioʊ kʌt aʊt/",
+                    "tip": "«cut out» یعنی قطع و وصل شدن صدا.",
+                    "keyWords": [
+                        "cut out"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Let's take that topic offline to save time.",
+                    "persian": "بیا برای صرفه‌جویی در وقت، آن موضوع را بعداً جدا بررسی کنیم.",
+                    "ipa": "/teɪk ðæt ˈtɑːpɪk ˈɔːflaɪn/",
+                    "tip": "اصطلاح کلیدی مدیریت جلسات.",
+                    "keyWords": [
+                        "offline"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "I will drop the summary link in the chat.",
+                    "persian": "لینک خلاصه را داخل چت می‌گذارم.",
+                    "ipa": "/drɑːp ðə ˈsʌməri lɪŋk/",
+                    "tip": "«drop in the chat» بسیار رایج است.",
+                    "keyWords": [
+                        "in the chat"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Let's quickly align on the next steps.",
+                    "persian": "بیا خیلی سریع درباره قدم‌های بعدی هم‌نظر شویم.",
+                    "ipa": "/əˈlaɪn ɑːn ðə nɛkst stɛps/",
+                    "tip": "«align on» یعنی هماهنگ شدن.",
+                    "keyWords": [
+                        "next steps"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "We are running out of time, so let's wrap up.",
+                    "persian": "وقتمون دارد تمام می‌شود، پس جمع‌بندی کنیم.",
+                    "ipa": "/rænɪŋ aʊt əv taɪm, ræp ʌp/",
+                    "tip": "«wrap up» یعنی جمع‌بندی پایانی.",
+                    "keyWords": [
+                        "wrap up"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "I will follow up with an email later today.",
+                    "persian": "امروز دیرتر با یک ایمیل پیگیری می‌کنم.",
+                    "ipa": "/ˈfɑːloʊ ʌp wɪð ən ˈiːmeɪl/",
+                    "tip": "«follow up» یعنی پیگیری بعد از جلسه.",
+                    "keyWords": [
+                        "follow up"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_nursing_healthcare_nu_asking_about_pain",
+            "title": "Nursing: Asking about pain",
+            "titlePersian": "پرستاری و درمان: پرسیدن شدت و محل درد بیمار",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Nursing & Healthcare",
+            "descriptionPersian": "ارزیابی درد بیمار با مقیاس ۰ تا ۱۰، نوع درد (تیز یا مبهم) و زمان شروع آن.",
+            "culturalTipPersian": "در بیمارستان‌ها از «pain scale» (مقیاس ۰ تا ۱۰) استفاده می‌شود تا ارزیابی درد کاملاً دقیق باشد.",
+            "lines": [
+                {
+                    "speaker": "Nurse",
+                    "english": "Can you tell me where you feel the pain right now?",
+                    "persian": "می‌توانید بگویید الان دقیقاً کجا درد حس می‌کنید؟",
+                    "ipa": "/wɛr ju fiːl ðə peɪn/",
+                    "tip": "لحن آرام و همدلانه مهم‌ترین اصل است.",
+                    "keyWords": [
+                        "feel the pain"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "Mostly in my lower back, and down my left leg.",
+                    "persian": "بیشتر در کمرم و تا پایین پای چپم.",
+                    "ipa": "/ˈloʊər bæk/",
+                    "tip": "توصیف دقیق محل درد.",
+                    "keyWords": [
+                        "lower back"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "On a scale from zero to ten, how strong is the pain?",
+                    "persian": "در مقیاس صفر تا ده، شدت درد چقدر است؟",
+                    "ipa": "/ɑːn ə skeɪl frəm ˈzɪroʊ tə tɛn/",
+                    "tip": "سؤال استاندارد ارزیابی پرستاری.",
+                    "keyWords": [
+                        "scale from zero to ten"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "About a six when I sit, maybe an eight when I stand.",
+                    "persian": "وقتی می‌نشینم حدود شش، وقتی می‌ایستم شاید هشت.",
+                    "ipa": "/əˈbaʊt ə sɪks/",
+                    "tip": "مقایسه حالت نشستن و ایستادن.",
+                    "keyWords": [
+                        "when I stand"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Is it a sharp pain or a dull ache?",
+                    "persian": "درد تیز و برنده است یا درد مبهم و پیوسته؟",
+                    "ipa": "/ʃɑːrp peɪn ɔːr ə dʌl eɪk/",
+                    "tip": "«sharp» در برابر «dull ache».",
+                    "keyWords": [
+                        "sharp pain",
+                        "dull ache"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "It feels like a sharp pull when I move suddenly.",
+                    "persian": "وقتی ناگهان تکان می‌خورم مثل کشیدگی تیز است.",
+                    "ipa": "/ˈsʌdənli/",
+                    "tip": "«suddenly» یعنی ناگهانی.",
+                    "keyWords": [
+                        "suddenly"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "When did this pain start?",
+                    "persian": "این درد از چه زمانی شروع شد؟",
+                    "ipa": "/wɛn dɪd ðɪs peɪn stɑːrt/",
+                    "tip": "سؤال ضروری برای پرونده بیمار.",
+                    "keyWords": [
+                        "pain start"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "Yesterday afternoon after lifting a heavy box.",
+                    "persian": "دیروز بعدازظهر بعد از بلند کردن یک جعبه سنگین.",
+                    "ipa": "/ˈlɪftɪŋ ə ˈhɛvi bɑːks/",
+                    "tip": "«lifting» یعنی بلند کردن جسم.",
+                    "keyWords": [
+                        "heavy box"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_nursing_healthcare_nu_greeting_a_patient",
+            "title": "Nursing: Greeting a patient",
+            "titlePersian": "پرستاری و درمان: احوال‌پرسی و ایجاد آرامش در بیمار",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "Nursing & Healthcare",
+            "descriptionPersian": "معرفی خود به عنوان پرستار، تأیید هویت بیمار و توضیح ساده مراحل معاینه.",
+            "culturalTipPersian": "همیشه پیش از انجام هر اقدامی با جمله «Is it okay if I...?» از بیمار اجازه بگیرید تا حس امنیت ایجاد شود.",
+            "lines": [
+                {
+                    "speaker": "Nurse",
+                    "english": "Good morning! My name is Sara, and I will be looking after you today.",
+                    "persian": "صبح بخیر! من سارا هستم و امروز مراقب شما خواهم بود.",
+                    "ipa": "/ˈlʊkɪŋ ˈɑːftə juː/",
+                    "tip": "«looking after» یعنی مراقبت کردن.",
+                    "keyWords": [
+                        "looking after"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "Good morning, Sara. Nice to meet you.",
+                    "persian": "صبح بخیر سارا. از آشنایی با شما خوشحالم.",
+                    "ipa": "/naɪs tə miːt juː/",
+                    "tip": "پاسخ آرام بیمار.",
+                    "keyWords": [
+                        "Good morning"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Could you confirm your full name and date of birth for me?",
+                    "persian": "می‌توانید نام کامل و تاریخ تولدتان را تأیید کنید؟",
+                    "ipa": "/kənˈfɜːm jɔː fʊl neɪm/",
+                    "tip": "اقدام ضروری ایمنی بیمار.",
+                    "keyWords": [
+                        "confirm"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "Yes, David Miller, tenth of May, nineteen eighty.",
+                    "persian": "بله، دیوید میلر، دهم می هزار و نهصد و هشتاد.",
+                    "ipa": "/tɛnθ əv meɪ/",
+                    "tip": "واضح و شمرده.",
+                    "keyWords": [
+                        "date of birth"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Thank you. How did you sleep last night?",
+                    "persian": "ممنون. دیشب چطور خوابیدید؟",
+                    "ipa": "/haʊ dɪd juː sliːp/",
+                    "tip": "سؤال همدلانه شروع شیفت.",
+                    "keyWords": [
+                        "sleep"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "A bit better than yesterday, though I still feel tired.",
+                    "persian": "کمی بهتر از دیروز، هرچند هنوز احساس خستگی می‌کنم.",
+                    "ipa": "/stɪl fiːl ˈtaɪəd/",
+                    "tip": "«tired» یعنی خسته.",
+                    "keyWords": [
+                        "tired"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "That is encouraging. Is it okay if I check your temperature now?",
+                    "persian": "این امیدوارکننده است. اشکالی ندارد الان دمای بدنتان را بگیرم؟",
+                    "ipa": "/ɪnˈkʌrɪdʒɪŋ/",
+                    "tip": "«encouraging» یعنی امیدوارکننده.",
+                    "keyWords": [
+                        "temperature"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "Of course, please go ahead.",
+                    "persian": "البته، لطفاً بفرمایید.",
+                    "ipa": "/ɡəʊ əˈhɛd/",
+                    "tip": "لحن مطمئن و آرام.",
+                    "keyWords": [
+                        "go ahead"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_nursing_healthcare_nu_checking_vital_signs",
+            "title": "Nursing: Checking vital signs",
+            "titlePersian": "پرستاری و درمان: بررسی علائم حیاتی",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Nursing & Healthcare",
+            "descriptionPersian": "اندازه‌گیری فشار خون، ضربان قلب، اکسیژن خون و اعلام آرام نتایج به بیمار.",
+            "culturalTipPersian": "عبارت «vital signs» شامل فشار خون، نبض، تنفس، دما و اکسیژن خون است.",
+            "lines": [
+                {
+                    "speaker": "Nurse",
+                    "english": "I am going to check your vital signs now.",
+                    "persian": "الان می‌خواهم علائم حیاتی شما را بررسی کنم.",
+                    "ipa": "/ˈvaɪtəl saɪnz/",
+                    "tip": "«vital signs» اصطلاح پایه پزشکی.",
+                    "keyWords": [
+                        "vital signs"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Please roll up your left sleeve so I can take your blood pressure.",
+                    "persian": "لطفاً آستین چپتان را بالا بزنید تا فشار خونتان را بگیرم.",
+                    "ipa": "/ˈblʌd ˌprɛʃər/",
+                    "tip": "«roll up» یعنی آستین بالا زدن.",
+                    "keyWords": [
+                        "blood pressure"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "Sure. You might feel a quick squeeze, right?",
+                    "persian": "حتماً. یک فشار کوتاه حس می‌کنم، درسته؟",
+                    "ipa": "/ə kwɪk skwiːz/",
+                    "tip": "«squeeze» یعنی فشردگی بازوبند فشارسنج.",
+                    "keyWords": [
+                        "squeeze"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Yes, just relax your arm and breathe normally.",
+                    "persian": "بله، فقط دستتان را شل کنید و عادی نفس بکشید.",
+                    "ipa": "/briːð ˈnɔːrməli/",
+                    "tip": "فعل «breathe» با /ð/ واک‌دار پایان می‌یابد.",
+                    "keyWords": [
+                        "breathe normally"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Your blood pressure is one-twenty over eighty—very healthy.",
+                    "persian": "فشارتان ۱۲ روی ۸ است؛ بسیار سالم.",
+                    "ipa": "/wʌn ˈtwɛnti ˈoʊvər ˈeɪti/",
+                    "tip": "در انگلیسی برای خط کسری فشار از «over» استفاده می‌شود.",
+                    "keyWords": [
+                        "over eighty"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Now I will clip this small sensor to check your oxygen.",
+                    "persian": "حالا این حسگر کوچک را وصل می‌کنم تا اکسیژنتان را ببینم.",
+                    "ipa": "/ˈɑːksɪdʒən/",
+                    "tip": "«oxygen» یعنی اکسیژن خون.",
+                    "keyWords": [
+                        "oxygen"
+                    ]
+                },
+                {
+                    "speaker": "Patient",
+                    "english": "Everything looks normal?",
+                    "persian": "همه چیز طبیعی به نظر می‌رسد؟",
+                    "ipa": "/ˈnɔːrməl/",
+                    "tip": "آهنگ سؤال امیدوارانه.",
+                    "keyWords": [
+                        "normal"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Yes, pulse and oxygen are both right in the normal range.",
+                    "persian": "بله، نبض و اکسیژن هر دو کاملاً در محدوده طبیعی هستند.",
+                    "ipa": "/ˈnɔːrməl reɪndʒ/",
+                    "tip": "«normal range» یعنی بازه نرمال.",
+                    "keyWords": [
+                        "normal range"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_nursing_healthcare_nu_useful_bedside_phrases",
+            "title": "Nursing: Useful bedside phrases",
+            "titlePersian": "پرستاری و درمان: عبارات همدلانه بالین بیمار",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Phrases",
+            "topic": "Nursing & Healthcare",
+            "descriptionPersian": "عبارات آرامش‌بخش برای کمک به بلند شدن، صدا زدن پرستار و مصرف به‌موقع دارو.",
+            "culturalTipPersian": "«call bell» دکمه زنگ بالای تخت است تا بیمار هر زمان نیاز داشت پرستار را خبر کند.",
+            "lines": [
+                {
+                    "speaker": "Nurse",
+                    "english": "Please press the call bell if you need any help.",
+                    "persian": "اگر کمکی لازم داشتید لطفاً دکمه زنگ را فشار دهید.",
+                    "ipa": "/ðə kɔːl bɛl/",
+                    "tip": "مهم‌ترین جمله ایمنی در بخش بستری.",
+                    "keyWords": [
+                        "call bell"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Take your time—there is no need to rush.",
+                    "persian": "آرام باشید؛ اصلاً نیازی به عجله نیست.",
+                    "ipa": "/nəʊ niːd tə rʌʃ/",
+                    "tip": "آرامش‌بخش و حمایتی.",
+                    "keyWords": [
+                        "no need to rush"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Let me know right away if you feel dizzy.",
+                    "persian": "اگر احساس سرگیجه کردید فوراً به من بگویید.",
+                    "ipa": "/fiːl ˈdɪzi/",
+                    "tip": "«dizzy» یعنی دچار سرگیجه.",
+                    "keyWords": [
+                        "dizzy"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Here is a glass of water to help you swallow the tablet.",
+                    "persian": "این هم یک لیوان آب که راحت‌تر قرص را قورت دهید.",
+                    "ipa": "/ˈswɒləʊ ðə ˈtæblət/",
+                    "tip": "«swallow» یعنی قورت دادن.",
+                    "keyWords": [
+                        "swallow"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "Would you like an extra blanket to stay warm?",
+                    "persian": "یک پتوی اضافه می‌خواهید که گرم بمانید؟",
+                    "ipa": "/ˈɛkstrə ˈblæŋkɪt/",
+                    "tip": "«blanket» یعنی پتو.",
+                    "keyWords": [
+                        "blanket"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "I am going to adjust the bed slightly higher.",
+                    "persian": "تخت را کمی بالاتر تنظیم می‌کنم.",
+                    "ipa": "/əˈdʒʌst ðə bɛd/",
+                    "tip": "«adjust» یعنی تنظیم کردن.",
+                    "keyWords": [
+                        "adjust"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "The doctor will stop by to see you this afternoon.",
+                    "persian": "پزشک امروز بعدازظهر برای ویزیت شما سر می‌زند.",
+                    "ipa": "/stɒp baɪ/",
+                    "tip": "«stop by» یعنی سر زدن کوتاه.",
+                    "keyWords": [
+                        "stop by"
+                    ]
+                },
+                {
+                    "speaker": "Nurse",
+                    "english": "You are doing really well today—keep resting.",
+                    "persian": "امروز خیلی خوب پیش می‌روید؛ به استراحت ادامه دهید.",
+                    "ipa": "/kiːp ˈrɛstɪŋ/",
+                    "tip": "تقویت روحیه بیمار بسیار اثرگذار است.",
+                    "keyWords": [
+                        "resting"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_factory_manufacturing_fa_reporting_machine_problem",
+            "title": "Factory: Reporting a machine problem",
+            "titlePersian": "کارخانه و تولید: گزارش خرابی دستگاه",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Factory & Manufacturing",
+            "descriptionPersian": "اطلاع فوری به سرپرست درباره صدای غیرعادی دستگاه، توقف خط تولید و تماس با تیم تعمیرات.",
+            "culturalTipPersian": "«shut down the machine» یعنی خاموش کردن ایمن دستگاه قبل از هرگونه بررسی فنی.",
+            "lines": [
+                {
+                    "speaker": "Operator",
+                    "english": "Supervisor, machine number three is making a strange noise.",
+                    "persian": "سرپرست، دستگاه شماره سه صدای عجیبی می‌دهد.",
+                    "ipa": "/ə streɪndʒ nɔɪz/",
+                    "tip": "گزارش سریع و شفاف مشکل فنی.",
+                    "keyWords": [
+                        "strange noise"
+                    ]
+                },
+                {
+                    "speaker": "Supervisor",
+                    "english": "Good catch. Did you stop the line safely?",
+                    "persian": "خوب متوجه شدی. خط را به‌صورت ایمن متوقف کردی؟",
+                    "ipa": "/stɑːp ðə laɪn ˈseɪfli/",
+                    "tip": "ایمنی همیشه اولویت اول است.",
+                    "keyWords": [
+                        "stop the line"
+                    ]
+                },
+                {
+                    "speaker": "Operator",
+                    "english": "Yes, I pressed the emergency stop button right away.",
+                    "persian": "بله، فوراً دکمه توقف اضطراری را زدم.",
+                    "ipa": "/ɪˈmɜːrdʒənsi stɑːp/",
+                    "tip": "«emergency stop» دکمه ایمنی قرمز رنگ است.",
+                    "keyWords": [
+                        "emergency stop"
+                    ]
+                },
+                {
+                    "speaker": "Supervisor",
+                    "english": "Is there any warning light on the control panel?",
+                    "persian": "چراغ هشداری روی پنل کنترل روشن شده؟",
+                    "ipa": "/ˈwɔːrnɪŋ laɪt/",
+                    "tip": "«control panel» یعنی تابلو یا صفحه فرمان.",
+                    "keyWords": [
+                        "warning light"
+                    ]
+                },
+                {
+                    "speaker": "Operator",
+                    "english": "Yes, the motor overheating indicator is flashing red.",
+                    "persian": "بله، چراغ داغ شدن بیش از حد موتور قرمز چشمک می‌زند.",
+                    "ipa": "/ˌoʊvərˈhiːtɪŋ/",
+                    "tip": "«overheating» یعنی بیش‌ازحد داغ شدن.",
+                    "keyWords": [
+                        "overheating"
+                    ]
+                },
+                {
+                    "speaker": "Supervisor",
+                    "english": "Okay, I will call the maintenance team immediately.",
+                    "persian": "باشه، فوراً با تیم تعمیرات تماس می‌گیرم.",
+                    "ipa": "/ˈmeɪntənəns tiːm/",
+                    "tip": "تکیه «maintenance» روی هجای اول است.",
+                    "keyWords": [
+                        "maintenance"
+                    ]
+                },
+                {
+                    "speaker": "Operator",
+                    "english": "Should we move the boxes to line two for now?",
+                    "persian": "فعلاً جعبه‌ها را به خط دو منتقل کنیم؟",
+                    "ipa": "/laɪn tuː fər naʊ/",
+                    "tip": "پیشنهاد عملی برای جلوگیری از توقف کل تولید.",
+                    "keyWords": [
+                        "move the boxes"
+                    ]
+                },
+                {
+                    "speaker": "Supervisor",
+                    "english": "Yes, please keep everyone clear until it is inspected.",
+                    "persian": "بله، لطفاً تا زمان بازرسی همه را دور نگه دار.",
+                    "ipa": "/ɪnˈspɛktɪd/",
+                    "tip": "«inspected» یعنی بررسی فنی شدن.",
+                    "keyWords": [
+                        "inspected"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_factory_manufacturing_fa_safety_rules",
+            "title": "Factory: Safety rules briefing",
+            "titlePersian": "کارخانه و تولید: نکات و قوانین ایمنی",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "Factory & Manufacturing",
+            "descriptionPersian": "استفاده از تجهیزات حفاظت فردی (PPE) مثل کلاه ایمنی، عینک و دستکش در محیط کارگاه.",
+            "culturalTipPersian": "عبارت اختصاری «PPE» مخفف Personal Protective Equipment (تجهیزات ایمنی فردی) است.",
+            "lines": [
+                {
+                    "speaker": "Safety Officer",
+                    "english": "Before entering the shop floor, please put on your PPE.",
+                    "persian": "قبل از ورود به سالن تولید، لطفاً تجهیزات ایمنی را بپوشید.",
+                    "ipa": "/ˈɛntərɪŋ ðə ʃɒp flɔː/",
+                    "tip": "«shop floor» یعنی محوطه اصلی کارگاه تولید.",
+                    "keyWords": [
+                        "shop floor",
+                        "PPE"
+                    ]
+                },
+                {
+                    "speaker": "Worker",
+                    "english": "I have my safety boots and reflective vest on.",
+                    "persian": "کفش ایمنی و جلیقه شبرنگم را پوشیده‌ام.",
+                    "ipa": "/rɪˈflɛktɪv vɛst/",
+                    "tip": "«reflective vest» جلیقه دید بالا است.",
+                    "keyWords": [
+                        "safety boots"
+                    ]
+                },
+                {
+                    "speaker": "Safety Officer",
+                    "english": "Great, and remember your hard hat and protective glasses.",
+                    "persian": "عالی، و کلاه ایمنی و عینک محافظ یادتان نرود.",
+                    "ipa": "/hɑːd hæt/",
+                    "tip": "«hard hat» کلاه ایمنی کارگاهی.",
+                    "keyWords": [
+                        "hard hat"
+                    ]
+                },
+                {
+                    "speaker": "Worker",
+                    "english": "Where should I keep my bag and phone?",
+                    "persian": "کیف و گوشیم را کجا بگذارم؟",
+                    "ipa": "/kiːp maɪ bæɡ/",
+                    "tip": "سؤال مهم درباره قوانین کارگاه.",
+                    "keyWords": [
+                        "phone"
+                    ]
+                },
+                {
+                    "speaker": "Safety Officer",
+                    "english": "Inside the lockers near the changing area.",
+                    "persian": "داخل کمدهای کنار رختکن.",
+                    "ipa": "/ˈlɒkəz/",
+                    "tip": "«lockers» کمدهای قفل‌دار پرسنلی.",
+                    "keyWords": [
+                        "lockers"
+                    ]
+                },
+                {
+                    "speaker": "Safety Officer",
+                    "english": "Always stay inside the green walkways.",
+                    "persian": "همیشه داخل مسیرهای پیاده‌روی سبز حرکت کنید.",
+                    "ipa": "/ɡriːn ˈwɔːkweɪz/",
+                    "tip": "خطوط سبز مسیر ایمن افراد را مشخص می‌کنند.",
+                    "keyWords": [
+                        "walkways"
+                    ]
+                },
+                {
+                    "speaker": "Worker",
+                    "english": "Got it. What do we do if we see a spill?",
+                    "persian": "متوجه شدم. اگر ریزش مایعی دیدیم چه کنیم؟",
+                    "ipa": "/siː ə spɪl/",
+                    "tip": "«spill» یعنی ریختن روغن یا آب روی زمین.",
+                    "keyWords": [
+                        "spill"
+                    ]
+                },
+                {
+                    "speaker": "Safety Officer",
+                    "english": "Block off the area and report it straight away.",
+                    "persian": "محوطه را ببندید و فوراً گزارش دهید.",
+                    "ipa": "/blɒk ɒf ði ˈeəriə/",
+                    "tip": "پیشگیری از لیز خوردن و حادثه.",
+                    "keyWords": [
+                        "report it"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_factory_manufacturing_fa_quality_check",
+            "title": "Factory: Quality check",
+            "titlePersian": "کارخانه و تولید: کنترل کیفیت محصول",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Factory & Manufacturing",
+            "descriptionPersian": "بررسی نمونه تولیدی، جداسازی قطعات معیوب و ثبت گزارش کنترل کیفیت.",
+            "culturalTipPersian": "«defect» یعنی نقص در محصول و «batch» یعنی یک سری یا محموله هم‌زمان تولید شده.",
+            "lines": [
+                {
+                    "speaker": "Inspector",
+                    "english": "Let's inspect the latest batch before packaging.",
+                    "persian": "بیا جدیدترین سری تولید را قبل از بسته‌بندی بازرسی کنیم.",
+                    "ipa": "/ˈleɪtɪst bætʃ/",
+                    "tip": "«batch» واحد تولیدی هم‌زمان است.",
+                    "keyWords": [
+                        "batch"
+                    ]
+                },
+                {
+                    "speaker": "Worker",
+                    "english": "Sure, I pulled five random samples for testing.",
+                    "persian": "حتماً، پنج نمونه تصادفی برای تست جدا کردم.",
+                    "ipa": "/ˈrændəm ˈsæmpəlz/",
+                    "tip": "«random samples» یعنی نمونه‌گیری تصادفی.",
+                    "keyWords": [
+                        "samples"
+                    ]
+                },
+                {
+                    "speaker": "Inspector",
+                    "english": "Look closely at the edge—there is a small scratch here.",
+                    "persian": "به لبه خوب دقت کن؛ اینجا یک خط‌وخش کوچک هست.",
+                    "ipa": "/ə smɔːl skrætʃ/",
+                    "tip": "«scratch» یعنی خراشیدگی.",
+                    "keyWords": [
+                        "scratch"
+                    ]
+                },
+                {
+                    "speaker": "Worker",
+                    "english": "Oh, good eye! Let's check the other four units.",
+                    "persian": "اوه، دقت عالی! بیا چهار تای دیگر را هم بررسی کنیم.",
+                    "ipa": "/ˈʌðər fɔːr ˈjuːnɪts/",
+                    "tip": "«units» یعنی تعداد یا دستگاه‌های تولیدی.",
+                    "keyWords": [
+                        "units"
+                    ]
+                },
+                {
+                    "speaker": "Inspector",
+                    "english": "These three pass, but set the scratched one aside.",
+                    "persian": "این سه تا قبول‌اند، اما آن خط‌دار را بگذار کنار.",
+                    "ipa": "/sɛt əˈsaɪd/",
+                    "tip": "«set aside» یعنی جدا کنار گذاشتن.",
+                    "keyWords": [
+                        "set aside"
+                    ]
+                },
+                {
+                    "speaker": "Worker",
+                    "english": "Should I label it as defective?",
+                    "persian": "برچسب معیوب رویش بزنم؟",
+                    "ipa": "/dɪˈfɛktɪv/",
+                    "tip": "«defective» یعنی دارای نقص.",
+                    "keyWords": [
+                        "defective"
+                    ]
+                },
+                {
+                    "speaker": "Inspector",
+                    "english": "Yes, and log the serial number on the QA sheet.",
+                    "persian": "بله، و شماره سریال را در برگه کنترل کیفیت ثبت کن.",
+                    "ipa": "/ˈsɪriəl ˈnʌmbər/",
+                    "tip": "«log» یعنی ثبت کردن در گزارش.",
+                    "keyWords": [
+                        "serial number"
+                    ]
+                },
+                {
+                    "speaker": "Worker",
+                    "english": "Done! Now the clean batch can move to shipping.",
+                    "persian": "انجام شد! حالا سری سالم می‌تواند برود برای ارسال.",
+                    "ipa": "/muːv tə ˈʃɪpɪŋ/",
+                    "tip": "پایان تمیز و حرفه‌ای.",
+                    "keyWords": [
+                        "shipping"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_factory_manufacturing_fa_useful_shopfloor_phrases",
+            "title": "Factory: Useful shopfloor phrases",
+            "titlePersian": "کارخانه و تولید: عبارات کاربردی سالن تولید",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Phrases",
+            "topic": "Factory & Manufacturing",
+            "descriptionPersian": "جملات کوتاه و دقیق برای تحویل شیفت، کمبود مواد اولیه و رعایت استانداردها.",
+            "culturalTipPersian": "«handover» در کارگاه‌ها و بیمارستان‌ها به معنی تحویل منظم اطلاعات به شیفت بعدی است.",
+            "lines": [
+                {
+                    "speaker": "Speaker",
+                    "english": "We are running low on packing tape at station four.",
+                    "persian": "در ایستگاه چهار چسب بسته‌بندی رو به اتمام است.",
+                    "ipa": "/ˈrʌnɪŋ ləʊ ɒn/",
+                    "tip": "«running low on» یعنی کم آوردن.",
+                    "keyWords": [
+                        "running low on"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Please double-check the measurements before cutting.",
+                    "persian": "لطفاً قبل از برش اندازه‌ها را دوباره چک کنید.",
+                    "ipa": "/ˈmɛʒəmənts/",
+                    "tip": "«measurements» یعنی ابعاد و اندازه‌ها.",
+                    "keyWords": [
+                        "measurements"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Keep the exit doorway clear at all times.",
+                    "persian": "در خروج را همیشه باز و بدون مانع نگه دارید.",
+                    "ipa": "/ˈdɔːweɪ klɪə/",
+                    "tip": "قانون طلایی ایمنی آتش‌نشانی.",
+                    "keyWords": [
+                        "exit doorway"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Let's do a quick handover before the next shift arrives.",
+                    "persian": "قبل از رسیدن شیفت بعدی یک تحویل شیفت کوتاه انجام دهیم.",
+                    "ipa": "/ˈhændəʊvə/",
+                    "tip": "«handover» یعنی انتقال وضعیت کار.",
+                    "keyWords": [
+                        "handover"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "The new parts are scheduled to arrive at noon.",
+                    "persian": "قطعات جدید قرار است ظهر برسند.",
+                    "ipa": "/ˈʃɛdjuːld/",
+                    "tip": "در بریتانیایی «scheduled» با /ʃ/ شروع می‌شود.",
+                    "keyWords": [
+                        "scheduled"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Please wear gloves when handling sharp metal.",
+                    "persian": "هنگام کار با فلز تیز لطفاً دستکش بپوشید.",
+                    "ipa": "/ˈhændlɪŋ ʃɑːp/",
+                    "tip": "«handling» یعنی جابه‌جایی یا کار با ابزار.",
+                    "keyWords": [
+                        "gloves"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Report any damaged tools immediately.",
+                    "persian": "هر ابزار آسیب‌دیده‌ای را فوراً گزارش دهید.",
+                    "ipa": "/ˈdæmɪdʒd tuːlz/",
+                    "tip": "«damaged» یعنی آسیب‌دیده.",
+                    "keyWords": [
+                        "damaged tools"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Good teamwork today—everything finished on target.",
+                    "persian": "کار تیمی عالی بود امروز؛ همه چیز طبق هدف تمام شد.",
+                    "ipa": "/ɒn ˈtɑːɡɪt/",
+                    "tip": "«on target» یعنی مطابق برنامه تولید.",
+                    "keyWords": [
+                        "on target"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_sales_customer_service_sa_helping_a_customer_in_store",
+            "title": "Sales: Helping a customer in store",
+            "titlePersian": "فروش و پشتیبانی: راهنمایی مشتری در فروشگاه",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Sales & Customer Service",
+            "descriptionPersian": "درک نیاز مشتری، معرفی محصول مناسب و پیشنهاد مقایسه ویژگی‌ها بدون فشار فروشی.",
+            "culturalTipPersian": "به جای سؤالات بله/خیر مثل «Can I help you?» پرسیدن «What brings you in today?» مکالمه بازتری می‌سازد.",
+            "lines": [
+                {
+                    "speaker": "Associate",
+                    "english": "Hi there! What brings you into our store today?",
+                    "persian": "سلام! امروز دنبال چه محصولی به فروشگاه ما آمدید؟",
+                    "ipa": "/wʌt brɪŋz ju ˈɪntə/",
+                    "tip": "شروع گرم و حرفه‌ای در فروشندگی.",
+                    "keyWords": [
+                        "brings you in"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "I am looking for running shoes with good arch support.",
+                    "persian": "دنبال کفش دویدن با پشتیبانی مناسب کف پا هستم.",
+                    "ipa": "/ɑːrtʃ səˈpɔːrt/",
+                    "tip": "«arch support» ویژگی مهم کفش ورزشی.",
+                    "keyWords": [
+                        "running shoes"
+                    ]
+                },
+                {
+                    "speaker": "Associate",
+                    "english": "You are in the right place! Do you run on roads or trails?",
+                    "persian": "جای درستی آمدید! روی آسفالت می‌دوید یا مسیر طبیعت؟",
+                    "ipa": "/roʊdz ɔːr treɪlz/",
+                    "tip": "سؤال دقیق برای کشف نیاز مشتری.",
+                    "keyWords": [
+                        "trails"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "Mostly roads, about four times a week.",
+                    "persian": "بیشتر روی جاده، حدود چهار بار در هفته.",
+                    "ipa": "/ˈmoʊstli roʊdz/",
+                    "tip": "توضیح کوتاه عادت استفاده.",
+                    "keyWords": [
+                        "four times"
+                    ]
+                },
+                {
+                    "speaker": "Associate",
+                    "english": "In that case, I recommend these two lightweight models.",
+                    "persian": "در این صورت، این دو مدل سبک را پیشنهاد می‌کنم.",
+                    "ipa": "/ˈlaɪtweɪt ˈmɑːdəlz/",
+                    "tip": "«lightweight» یعنی کم‌وزن و سبک.",
+                    "keyWords": [
+                        "lightweight"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "Which one lasts longer?",
+                    "persian": "کدام یکی عمر بیشتری دارد؟",
+                    "ipa": "/læsts ˈlɔːŋɡər/",
+                    "tip": "«lasts longer» یعنی دوام بیشتری دارد.",
+                    "keyWords": [
+                        "lasts longer"
+                    ]
+                },
+                {
+                    "speaker": "Associate",
+                    "english": "The blue pair has thicker cushioning for extra durability.",
+                    "persian": "جفت آبی زیره نرم‌تری برای دوام بیشتر دارد.",
+                    "ipa": "/ˌdʊrəˈbɪləti/",
+                    "tip": "«durability» یعنی دوام و ماندگاری.",
+                    "keyWords": [
+                        "durability"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "Awesome, I will try the blue pair in size ten.",
+                    "persian": "عالی، جفت آبی را در سایز ده امتحان می‌کنم.",
+                    "ipa": "/saɪz tɛn/",
+                    "tip": "هدایت موفق مشتری به سمت تصمیم.",
+                    "keyWords": [
+                        "try"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_sales_customer_service_sa_giving_prices_and_offers",
+            "title": "Sales: Giving prices & offers",
+            "titlePersian": "فروش و پشتیبانی: اعلام قیمت و پیشنهاد ویژه",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "Sales & Customer Service",
+            "descriptionPersian": "معرفی شفاف تخفیف، بسته ترکیبی (bundle) و گارانتی بدون ایجاد حس فشار.",
+            "culturalTipPersian": "«buy one, get one half price» یکی از رایج‌ترین پیشنهادهای تبلیغاتی در فروشگاه‌های بریتانیاست.",
+            "lines": [
+                {
+                    "speaker": "Customer",
+                    "english": "Could you tell me how much this laptop bag costs?",
+                    "persian": "می‌توانید بگویید قیمت این کیف لپ‌تاپ چقدر است؟",
+                    "ipa": "/haʊ mʌtʃ ðɪs ˈlæptɒp bæɡ kɒsts/",
+                    "tip": "پرسیدن مستقیم قیمت.",
+                    "keyWords": [
+                        "costs"
+                    ]
+                },
+                {
+                    "speaker": "Associate",
+                    "english": "Normally it is sixty pounds, but it is twenty percent off today.",
+                    "persian": "معمولاً شصت پوند است، ولی امروز بیست درصد تخفیف دارد.",
+                    "ipa": "/ˈtwɛnti pəˈsɛnt ɒf/",
+                    "tip": "«percent off» یعنی درصد تخفیف.",
+                    "keyWords": [
+                        "percent off"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "Oh nice! So that brings it down to forty-eight pounds.",
+                    "persian": "اوه چه خوب! پس قیمتش می‌شود چهل و هشت پوند.",
+                    "ipa": "/brɪŋz ɪt daʊn tə/",
+                    "tip": "«brings it down to» یعنی کاهش می‌دهد به.",
+                    "keyWords": [
+                        "forty-eight"
+                    ]
+                },
+                {
+                    "speaker": "Associate",
+                    "english": "Exactly! We also have a bundle offer with a wireless mouse.",
+                    "persian": "دقیقاً! یک پیشنهاد ترکیبی همراه با ماوس بی‌سیم هم داریم.",
+                    "ipa": "/ˈbʌndəl ˈɒfə/",
+                    "tip": "«bundle offer» یعنی پکیج ترکیبی با تخفیف.",
+                    "keyWords": [
+                        "bundle offer"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "How much is the bundle together?",
+                    "persian": "بسته ترکیبی با هم چقدر می‌شود؟",
+                    "ipa": "/ˈbʌndəl təˈɡɛðə/",
+                    "tip": "بررسی ارزش خرید.",
+                    "keyWords": [
+                        "together"
+                    ]
+                },
+                {
+                    "speaker": "Associate",
+                    "english": "Only sixty-five pounds, which saves you fifteen pounds overall.",
+                    "persian": "فقط شصت و پنج پوند، که در مجموع پانزده پوند صرفه‌جویی می‌شود.",
+                    "ipa": "/seɪvz juː/",
+                    "tip": "ذکر مقدار دقیق صرفه‌جویی.",
+                    "keyWords": [
+                        "saves you"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "Does the promotion end tonight?",
+                    "persian": "آیا این پیشنهاد امشب تمام می‌شود؟",
+                    "ipa": "/prəˈməʊʃən/",
+                    "tip": "«promotion» یعنی کمپین فروش ویژه.",
+                    "keyWords": [
+                        "promotion"
+                    ]
+                },
+                {
+                    "speaker": "Associate",
+                    "english": "It runs until Sunday evening, so you have time to decide.",
+                    "persian": "تا یکشنبه عصر ادامه دارد، پس برای تصمیم‌گیری وقت دارید.",
+                    "ipa": "/taɪm tə dɪˈsaɪd/",
+                    "tip": "احترام به زمان تصمیم مشتری.",
+                    "keyWords": [
+                        "decide"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_sales_customer_service_sa_returns_and_exchanges",
+            "title": "Customer Service: Returns & exchanges",
+            "titlePersian": "پشتیبانی مشتری: مدیریت مرجوعی و تعویض",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Sales & Customer Service",
+            "descriptionPersian": "رسیدگی آرام به درخواست مشتری، ارائه گزینه‌های تعویض یا بازپرداخت و کسب رضایت نهایی.",
+            "culturalTipPersian": "«happy to help» و «straightforward» به مشتری اطمینان می‌دهد که فرآیند مرجوعی ساده است.",
+            "lines": [
+                {
+                    "speaker": "Agent",
+                    "english": "Hello! How can I assist you with your order today?",
+                    "persian": "سلام! امروز چطور می‌توانم در مورد سفارشتان کمک کنم؟",
+                    "ipa": "/əˈsɪst ju wɪð/",
+                    "tip": "شروع استاندارد خدمات مشتریان.",
+                    "keyWords": [
+                        "assist you"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "I received the wrong color lamp in my delivery.",
+                    "persian": "توی بسته‌ام رنگ اشتباهی چراغ را دریافت کردم.",
+                    "ipa": "/rɔːŋ ˈkʌlər/",
+                    "tip": "توضیح روشن مشکل.",
+                    "keyWords": [
+                        "wrong color"
+                    ]
+                },
+                {
+                    "speaker": "Agent",
+                    "english": "I am very sorry about that mix-up. Let me fix it right away.",
+                    "persian": "بابت این جابه‌جایی خیلی متأسفم. همین الان اصلاحش می‌کنم.",
+                    "ipa": "/ˈmɪksʌp/",
+                    "tip": "«mix-up» یعنی اشتباه یا جابه‌جایی.",
+                    "keyWords": [
+                        "mix-up"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "Thank you. Do I have to pay for return shipping?",
+                    "persian": "ممنون. آیا باید هزینه ارسال برگشتی را بدهم؟",
+                    "ipa": "/rɪˈtɜːrn ˈʃɪpɪŋ/",
+                    "tip": "سؤال رایج در خرید آنلاین.",
+                    "keyWords": [
+                        "return shipping"
+                    ]
+                },
+                {
+                    "speaker": "Agent",
+                    "english": "Not at all! I am emailing you a prepaid return label now.",
+                    "persian": "اصلاً! همین الان یک برچسب ارسال رایگان ایمیل می‌کنم.",
+                    "ipa": "/ˈpriːpeɪd ˈleɪbəl/",
+                    "tip": "«prepaid label» یعنی هزینه پست قبلاً پرداخت شده.",
+                    "keyWords": [
+                        "prepaid"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "Should I drop the box off at the post office?",
+                    "persian": "جعبه را تحویل اداره پست بدهم؟",
+                    "ipa": "/drɑːp ðə bɑːks ɔːf/",
+                    "tip": "«drop off» یعنی تحویل دادن بسته.",
+                    "keyWords": [
+                        "drop off"
+                    ]
+                },
+                {
+                    "speaker": "Agent",
+                    "english": "Yes, and the right lamp will ship out tomorrow morning.",
+                    "persian": "بله، و چراغ درست هم فردا صبح ارسال می‌شود.",
+                    "ipa": "/ʃɪp aʊt/",
+                    "tip": "«ship out» یعنی از انبار ارسال شدن.",
+                    "keyWords": [
+                        "ship out"
+                    ]
+                },
+                {
+                    "speaker": "Customer",
+                    "english": "That was so easy! Thank you for the great service.",
+                    "persian": "خیلی ساده و سریع بود! ممنون از خدمات عالیتان.",
+                    "ipa": "/ɡreɪt ˈsɜːrvɪs/",
+                    "tip": "خاتمه رضایت‌بخش.",
+                    "keyWords": [
+                        "great service"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_sales_customer_service_sa_useful_sales_phrases",
+            "title": "Sales: Useful service phrases",
+            "titlePersian": "فروش و پشتیبانی: عبارات کلیدی ارتباط با مشتری",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Phrases",
+            "topic": "Sales & Customer Service",
+            "descriptionPersian": "جملات مؤدبانه برای پیشنهاد جایگزین، بررسی موجودی انبار و تشکر از خرید.",
+            "culturalTipPersian": "«out of stock» یعنی ناموجود و «in stock» یعنی موجود در انبار.",
+            "lines": [
+                {
+                    "speaker": "Speaker",
+                    "english": "Let me check if we have more stock in the warehouse.",
+                    "persian": "بگذارید چک کنم در انبار موجودی بیشتری داریم یا نه.",
+                    "ipa": "/stɒk ɪn ðə ˈweəhaʊs/",
+                    "tip": "«stock» یعنی موجودی کالا.",
+                    "keyWords": [
+                        "stock"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "That model is currently out of stock, unfortunately.",
+                    "persian": "متأسفانه آن مدل الان ناموجود است.",
+                    "ipa": "/aʊt əv stɒk/",
+                    "tip": "بیان محترمانه اتمام موجودی.",
+                    "keyWords": [
+                        "out of stock"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "I can notify you by email as soon as it is back in.",
+                    "persian": "به‌محض اینکه دوباره موجود شد با ایمیل خبرتان می‌کنم.",
+                    "ipa": "/ˈnəʊtɪfaɪ juː/",
+                    "tip": "«notify» یعنی اطلاع‌رسانی کردن.",
+                    "keyWords": [
+                        "notify"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Take your time browsing, and call me if you need anything.",
+                    "persian": "راحت نگاه کنید و اگر چیزی لازم داشتید صدایم بزنید.",
+                    "ipa": "/ˈbraʊzɪŋ/",
+                    "tip": "«browsing» یعنی گشتن و دیدن اجناس.",
+                    "keyWords": [
+                        "browsing"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "This item comes with a two-year guarantee.",
+                    "persian": "این کالا دو سال ضمانت دارد.",
+                    "ipa": "/ˌɡærənˈtiː/",
+                    "tip": "«guarantee» یعنی ضمانت.",
+                    "keyWords": [
+                        "guarantee"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "I would be glad to compare both options for you.",
+                    "persian": "خوشحال می‌شوم هر دو گزینه را برایتان مقایسه کنم.",
+                    "ipa": "/kəmˈpeə bəʊθ ˈɒpʃənz/",
+                    "tip": "ایجاد حس اعتماد در مشتری.",
+                    "keyWords": [
+                        "compare"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "We truly appreciate your feedback and patience.",
+                    "persian": "واقعاً از بازخورد و صبوری شما سپاسگزاریم.",
+                    "ipa": "/əˈpriːʃieɪt/",
+                    "tip": "«appreciate» بسیار رسمی و گرم است.",
+                    "keyWords": [
+                        "appreciate"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Thank you for shopping with us today!",
+                    "persian": "ممنون که امروز از ما خرید کردید!",
+                    "ipa": "/ˈʃɒpɪŋ wɪð ʌs/",
+                    "tip": "خداحافظی حرفه‌ای فروشگاه.",
+                    "keyWords": [
+                        "Thank you"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_logistics_import_export_lo_asking_for_a_shipping_quote",
+            "title": "Logistics: Asking for a shipping quote",
+            "titlePersian": "لجستیک و بازرگانی: استعلام قیمت حمل بار",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Conversation",
+            "topic": "Logistics & Trade",
+            "descriptionPersian": "درخواست پیش‌فاکتور حمل هوایی یا دریایی بر اساس وزن، ابعاد و مقصد محموله.",
+            "culturalTipPersian": "«shipping quote» یعنی اعلام قیمت رسمی حمل پیش از بستن قرارداد.",
+            "lines": [
+                {
+                    "speaker": "Client",
+                    "english": "Hi, I would like to request a shipping quote for a pallet.",
+                    "persian": "سلام، می‌خواهم برای یک پالت بار استعلام قیمت حمل بگیرم.",
+                    "ipa": "/ə ˈʃɪpɪŋ kwoʊt/",
+                    "tip": "«quote» یعنی پیش‌فاکتور یا نرخ پیشنهادی.",
+                    "keyWords": [
+                        "shipping quote"
+                    ]
+                },
+                {
+                    "speaker": "Agent",
+                    "english": "Certainly! What are the origin and destination cities?",
+                    "persian": "حتماً! شهر مبدأ و مقصد کجا هستند؟",
+                    "ipa": "/ˈɔːrɪdʒɪn ənd ˌdɛstɪˈneɪʃən/",
+                    "tip": "دو واژه پایه در لجستیک.",
+                    "keyWords": [
+                        "origin",
+                        "destination"
+                    ]
+                },
+                {
+                    "speaker": "Client",
+                    "english": "From Istanbul to Hamburg, weighing about four hundred kilos.",
+                    "persian": "از استانبول به هامبورگ، به وزن حدود چهارصد کیلو.",
+                    "ipa": "/ˈweɪɪŋ/",
+                    "tip": "بیان دقیق وزن ناخالص بار.",
+                    "keyWords": [
+                        "kilos"
+                    ]
+                },
+                {
+                    "speaker": "Agent",
+                    "english": "Do you need air freight or sea freight?",
+                    "persian": "حمل هوایی لازم دارید یا حمل دریایی؟",
+                    "ipa": "/ɛr freɪt ɔːr siː freɪt/",
+                    "tip": "«freight» یعنی محموله یا حمل باری.",
+                    "keyWords": [
+                        "air freight",
+                        "sea freight"
+                    ]
+                },
+                {
+                    "speaker": "Client",
+                    "english": "Sea freight is fine if the transit time is under three weeks.",
+                    "persian": "حمل دریایی خوب است اگر زمان ترانزیت زیر سه هفته باشد.",
+                    "ipa": "/ˈtrænzɪt taɪm/",
+                    "tip": "«transit time» مدت زمان مسیر حمل.",
+                    "keyWords": [
+                        "transit time"
+                    ]
+                },
+                {
+                    "speaker": "Agent",
+                    "english": "Okay, we will also need the exact box dimensions.",
+                    "persian": "باشه، ابعاد دقیق جعبه‌ها را هم نیاز داریم.",
+                    "ipa": "/daɪˈmɛnʃənz/",
+                    "tip": "«dimensions» یعنی طول، عرض و ارتفاع.",
+                    "keyWords": [
+                        "dimensions"
+                    ]
+                },
+                {
+                    "speaker": "Client",
+                    "english": "Are customs clearance fees included in the quote?",
+                    "persian": "آیا هزینه‌های ترخیص گمرکی داخل پیش‌فاکتور هست؟",
+                    "ipa": "/ˈkʌstəmz ˈklɪrəns/",
+                    "tip": "«customs clearance» یعنی ترخیص کالا از گمرک.",
+                    "keyWords": [
+                        "customs clearance"
+                    ]
+                },
+                {
+                    "speaker": "Agent",
+                    "english": "I will send a full breakdown to your email by noon.",
+                    "persian": "تا ظهر جزئیات کامل هزینه‌ها را برایتان ایمیل می‌کنم.",
+                    "ipa": "/ˈbreɪkdaʊn/",
+                    "tip": "«breakdown» یعنی ریز هزینه‌ها.",
+                    "keyWords": [
+                        "breakdown"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_logistics_import_export_lo_tracking_a_shipment",
+            "title": "Logistics: Tracking a shipment",
+            "titlePersian": "لجستیک و بازرگانی: پیگیری وضعیت محموله",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "Logistics & Trade",
+            "descriptionPersian": "استعلام وضعیت کانتینر با شماره بارنامه، بررسی ترخیص گمرکی و زمان جدید رسیدن (ETA).",
+            "culturalTipPersian": "«ETA» مخفف Estimated Time of Arrival (زمان تقریبی رسیدن) است و در مکاتبات لجستیک همه‌جا هست.",
+            "lines": [
+                {
+                    "speaker": "Buyer",
+                    "english": "Good morning, I am calling for an update on shipment forty-two.",
+                    "persian": "صبح بخیر، برای دریافت وضعیت محموله ۴۲ تماس می‌گیرم.",
+                    "ipa": "/ˈʌpdeɪt ɒn ˈʃɪpmənt/",
+                    "tip": "«shipment» یعنی محموله ارسالی.",
+                    "keyWords": [
+                        "shipment"
+                    ]
+                },
+                {
+                    "speaker": "Coordinator",
+                    "english": "Let me pull up the tracking details with your bill of lading.",
+                    "persian": "بگذارید با شماره بارنامه‌تان جزئیات پیگیری را باز کنم.",
+                    "ipa": "/bɪl əv ˈleɪdɪŋ/",
+                    "tip": "«bill of lading» بارنامه رسمی حمل دریایی است.",
+                    "keyWords": [
+                        "bill of lading"
+                    ]
+                },
+                {
+                    "speaker": "Buyer",
+                    "english": "Thank you. Has it cleared customs yet?",
+                    "persian": "ممنون. هنوز از گمرک ترخیص شده؟",
+                    "ipa": "/klɪəd ˈkʌstəmz/",
+                    "tip": "«cleared customs» یعنی ترخیص شدن از گمرک.",
+                    "keyWords": [
+                        "cleared customs"
+                    ]
+                },
+                {
+                    "speaker": "Coordinator",
+                    "english": "It is currently awaiting final inspection at the port.",
+                    "persian": "در حال حاضر در بندر منتظر بازرسی نهایی است.",
+                    "ipa": "/əˈweɪtɪŋ ˈfaɪnəl ɪnˈspɛkʃən/",
+                    "tip": "«at the port» یعنی در بندر.",
+                    "keyWords": [
+                        "inspection",
+                        "port"
+                    ]
+                },
+                {
+                    "speaker": "Buyer",
+                    "english": "Will that affect our estimated time of arrival?",
+                    "persian": "آیا این موضوع روی زمان تقریبی رسیدن تأثیر می‌گذارد؟",
+                    "ipa": "/ˌɛstɪmeɪtɪd taɪm əv əˈraɪvəl/",
+                    "tip": "توضیح کامل ETA.",
+                    "keyWords": [
+                        "arrival"
+                    ]
+                },
+                {
+                    "speaker": "Coordinator",
+                    "english": "The updated ETA is now Thursday morning instead of Wednesday.",
+                    "persian": "زمان جدید رسیدن به جای چهارشنبه، پنجشنبه صبح است.",
+                    "ipa": "/ˌiː tiː ˈeɪ/",
+                    "tip": "کوتاه‌سازی رایج در حمل‌ونقل.",
+                    "keyWords": [
+                        "ETA"
+                    ]
+                },
+                {
+                    "speaker": "Buyer",
+                    "english": "Okay, please let the carrier know to book a dock slot.",
+                    "persian": "باشه، لطفاً به شرکت حمل بگویید نوبت تخلیه بار رزرو کند.",
+                    "ipa": "/dɒk slɒt/",
+                    "tip": "«dock slot» نوبت زمانی پهلو گرفتن کامیون در انبار.",
+                    "keyWords": [
+                        "carrier"
+                    ]
+                },
+                {
+                    "speaker": "Coordinator",
+                    "english": "Already done! I will confirm once the truck leaves the port.",
+                    "persian": "انجام شده! به‌محض خروج کامیون از بندر تأیید می‌کنم.",
+                    "ipa": "/liːvz ðə pɔːt/",
+                    "tip": "اطمینان‌بخشی و پیگیری فعال.",
+                    "keyWords": [
+                        "confirm"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_logistics_import_export_lo_useful_logistics_phrases",
+            "title": "Logistics: Useful trade phrases",
+            "titlePersian": "لجستیک و بازرگانی: عبارات کلیدی واردات و صادرات",
+            "level": "B1",
+            "accent": "🇺🇸 US",
+            "languageTag": "en-US",
+            "category": "Phrases",
+            "topic": "Logistics & Trade",
+            "descriptionPersian": "جملات پرکاربرد درباره فاکتور تجاری، لیست بسته‌بندی، کانتینر و تحویل در مقصد.",
+            "culturalTipPersian": "«packing list» و «commercial invoice» دو سند اصلی کنار هر محموله بین‌المللی هستند.",
+            "lines": [
+                {
+                    "speaker": "Speaker",
+                    "english": "Please attach the commercial invoice and packing list.",
+                    "persian": "لطفاً فاکتور تجاری و لیست بسته‌بندی را پیوست کنید.",
+                    "ipa": "/kəˈmɜːrʃəl ˈɪnvɔɪs/",
+                    "tip": "مدارک الزامی ترخیص کالا.",
+                    "keyWords": [
+                        "commercial invoice"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "The shipment is scheduled to depart on Friday.",
+                    "persian": "حرکت محموله برای جمعه برنامه‌ریزی شده است.",
+                    "ipa": "/dɪˈpɑːrt/",
+                    "tip": "«depart» یعنی حرکت کردن یا عزیمت.",
+                    "keyWords": [
+                        "depart"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Make sure every pallet is properly shrink-wrapped.",
+                    "persian": "مطمئن شوید هر پالت به‌درستی سلفون‌پیچ شده است.",
+                    "ipa": "/ˈʃrɪŋk ræpt/",
+                    "tip": "«shrink-wrapped» یعنی پلاستیک‌پیچ ایمن برای حمل.",
+                    "keyWords": [
+                        "pallet"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "All goods are insured against transit damage.",
+                    "persian": "تمام کالاها در برابر آسیب حین حمل بیمه هستند.",
+                    "ipa": "/ɪnˈʃʊrd/",
+                    "tip": "«insured» یعنی بیمه‌شده.",
+                    "keyWords": [
+                        "insured"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Could you confirm the delivery window with the warehouse?",
+                    "persian": "می‌توانید بازه زمانی تحویل را با انبار تأیید کنید؟",
+                    "ipa": "/dɪˈlɪvəri ˈwɪndoʊ/",
+                    "tip": "«delivery window» بازه ساعت تحویل.",
+                    "keyWords": [
+                        "delivery window"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "We expect a minor delay due to port congestion.",
+                    "persian": "به دلیل شلوغی بندر انتظار تأخیر جزئی داریم.",
+                    "ipa": "/pɔːrt kənˈdʒɛstʃən/",
+                    "tip": "«congestion» یعنی ازدحام و شلوغی.",
+                    "keyWords": [
+                        "congestion"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "Please send proof of delivery once signed.",
+                    "persian": "لطفاً بعد از امضا، رسید تحویل بار را بفرستید.",
+                    "ipa": "/pruːf əv dɪˈlɪvəri/",
+                    "tip": "در لجستیک به آن POD می‌گویند.",
+                    "keyWords": [
+                        "proof of delivery"
+                    ]
+                },
+                {
+                    "speaker": "Speaker",
+                    "english": "We appreciate your smooth coordination on this order.",
+                    "persian": "از هماهنگی روان شما در این سفارش سپاسگزاریم.",
+                    "ipa": "/koʊˌɔːrdəˈneɪʃən/",
+                    "tip": "«coordination» یعنی هماهنگی بین تیم‌ها.",
+                    "keyWords": [
+                        "coordination"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "builtin_career_logistics_import_export_lo_warehouse_receiving_goods",
+            "title": "Logistics: Receiving goods at warehouse",
+            "titlePersian": "لجستیک و بازرگانی: تحویل گرفتن بار در انبار",
+            "level": "B1",
+            "accent": "🇬🇧 UK",
+            "languageTag": "en-GB",
+            "category": "Conversation",
+            "topic": "Logistics & Trade",
+            "descriptionPersian": "شمردن کارتن‌ها، تطبیق با برگه سفارش، یادداشت آسیب احتمالی و تحویل به قفسه انبار.",
+            "culturalTipPersian": "قبل از امضای رسید تحویل («delivery note»)، همیشه تعداد کارتن‌ها و سلامت بسته‌بندی را چک کنید.",
+            "lines": [
+                {
+                    "speaker": "Driver",
+                    "english": "Morning! I have a delivery of twelve pallets for bay three.",
+                    "persian": "صبح بخیر! دوازده پالت بار برای رمپ شماره سه دارم.",
+                    "ipa": "/beɪ θriː/",
+                    "tip": "«bay» در انبار محل تخلیه کامیون است.",
+                    "keyWords": [
+                        "bay three"
+                    ]
+                },
+                {
+                    "speaker": "Clerk",
+                    "english": "Morning! Please back up gently and hand me the delivery note.",
+                    "persian": "صبح بخیر! لطفاً آرام دنده عقب بیایید و برگه تحویل را بدهید.",
+                    "ipa": "/dɪˈlɪvəri nəʊt/",
+                    "tip": "«delivery note» یعنی برگه تحویل کالا.",
+                    "keyWords": [
+                        "delivery note"
+                    ]
+                },
+                {
+                    "speaker": "Clerk",
+                    "english": "Let's check the carton count against the purchase order.",
+                    "persian": "بیا تعداد کارتن‌ها را با سفارش خرید مطابقت دهیم.",
+                    "ipa": "/ˈpɜːtʃəs ˈɔːdə/",
+                    "tip": "«purchase order» (PO) برگه اصلی سفارش.",
+                    "keyWords": [
+                        "purchase order"
+                    ]
+                },
+                {
+                    "speaker": "Driver",
+                    "english": "Sure, everything was sealed tightly at the depot.",
+                    "persian": "حتماً، همه چیز در انبار مبدأ محکم پلمپ شد.",
+                    "ipa": "/ˈdɛpəʊ/",
+                    "tip": "«depot» یعنی انبار مرکزی توزیع.",
+                    "keyWords": [
+                        "depot"
+                    ]
+                },
+                {
+                    "speaker": "Clerk",
+                    "english": "Hold on—one carton on the corner looks slightly crushed.",
+                    "persian": "صبر کن؛ یک کارتن گوشه‌اش کمی له شده به نظر می‌رسد.",
+                    "ipa": "/ˈslaɪtli krʌʃt/",
+                    "tip": "«crushed» یعنی له یا فشرده شده.",
+                    "keyWords": [
+                        "crushed"
+                    ]
+                },
+                {
+                    "speaker": "Driver",
+                    "english": "Good thing you spotted it. We should note it on the sheet.",
+                    "persian": "خوب شد دیدید. باید روی برگه یادداشتش کنیم.",
+                    "ipa": "/ˈspɒtɪd ɪt/",
+                    "tip": "ثبت ایراد قبل از امضای تحویل الزامی است.",
+                    "keyWords": [
+                        "note it"
+                    ]
+                },
+                {
+                    "speaker": "Clerk",
+                    "english": "Thanks, I will take a quick photo for our records too.",
+                    "persian": "ممنون، برای سوابقمان یک عکس سریع هم می‌گیرم.",
+                    "ipa": "/fər ˈaʊə ˈrɛkɔːdz/",
+                    "tip": "«for our records» برای ثبت در پرونده.",
+                    "keyWords": [
+                        "records"
+                    ]
+                },
+                {
+                    "speaker": "Clerk",
+                    "english": "All signed! You can leave the pallets in the receiving zone.",
+                    "persian": "امضا شد! می‌توانید پالت‌ها را در بخش دریافت بگذارید.",
+                    "ipa": "/rɪˈsiːvɪŋ zəʊn/",
+                    "tip": "«receiving zone» محوطه تخلیه و کنترل ورودی.",
+                    "keyWords": [
+                        "receiving zone"
+                    ]
+                }
+            ]
+        }
+    ]
+}

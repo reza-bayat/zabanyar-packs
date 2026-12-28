@@ -1,0 +1,4095 @@
+{
+  "packId": "shadowing_health_life_collection",
+  "titleEnglish": "Shadowing Pack: Health, Tech, Phone & Storytelling",
+  "titlePersian": "سایه‌خوانی سلامت، بانک، فناوری، تلفن و داستان‌گویی (۴۲ درس)",
+  "deckName": "سایه‌خوانی سلامت و مهارت‌های زندگی",
+  "deckDescription": "۴۲ درس کاربردی شامل پزشک و داروخانه، ورزش و عادت‌های سالم، بانک و بودجه‌بندی، فناوری و امنیت آنلاین، مکالمه تلفنی، داستان‌گویی و تلفظ پیشرفته.",
+  "version": 1,
+  "cards": [],
+  "stories": [],
+  "shadowingLessons": [
+    {
+      "id": "repo_health_doctor_at_the_doctor",
+      "title": "At the doctor's office",
+      "titlePersian": "مراجعه و معاینه در مطب پزشک",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "توضیح علائم بیماری، مدت شروع علائم، پاسخ به سؤال پزشک و دریافت نسخه.",
+      "culturalTipPersian": "در توضیح علائم همیشه دو چیز را بگویید: دقیقاً چه حسی دارید و از چه زمانی شروع شده است (since / for).",
+      "lines": [
+        {
+          "speaker": "Doctor",
+          "english": "Good morning! What brings you in today?",
+          "persian": "صبح بخیر! چه چیزی باعث شده امروز به مطب بیایید؟",
+          "ipa": "/wɑːt brɪŋz juː ɪn/",
+          "tip": "«What brings you in?» سؤال طبیعی پزشک برای شروع معاینه است.",
+          "keyWords": [
+            "What brings you in"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "I've had a sore throat and a mild fever since Tuesday night.",
+          "persian": "از سه‌شنبه شب گلودرد و تب خفیف داشته‌ام.",
+          "ipa": "/sɔːr θroʊt ənd maɪld ˈfiːvər/",
+          "tip": "در «throat» صدای /θ/ با زبان بین دندان‌ها ادا می‌شود.",
+          "keyWords": [
+            "sore throat",
+            "mild fever"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Have you been coughing or feeling unusually tired as well?",
+          "persian": "آیا سرفه هم داشته‌اید یا احساس خستگی غیرعادی می‌کنید؟",
+          "ipa": "/ˈkɔːfɪŋ ʌnˈjuːʒuəli/",
+          "tip": "ترکیب «gh» در «cough» صدای /f/ می‌دهد.",
+          "keyWords": [
+            "coughing",
+            "tired"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Yes, mostly a dry cough at night, which makes it hard to sleep.",
+          "persian": "بله، بیشتر سرفه خشک شبانه که خوابیدن را سخت کرده.",
+          "ipa": "/draɪ kɔːf/",
+          "tip": "«dry cough» سرفه بدون خلط است.",
+          "keyWords": [
+            "dry cough"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Let me listen to your chest and take a quick look at your throat.",
+          "persian": "اجازه بدهید صدای سینه‌تان را گوش بدهم و یک نگاه سریع به گلویتان بیندازم.",
+          "ipa": "/ˈlɪsən tə jʊr tʃɛst/",
+          "tip": "در «listen» حرف «t» ساکت است.",
+          "keyWords": [
+            "chest",
+            "throat"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Is it just a viral infection, or do I need antibiotics?",
+          "persian": "فقط یک عفونت ویروسی است یا به آنتی‌بیوتیک نیاز دارم؟",
+          "ipa": "/ˈvaɪrəl ɪnˈfɛkʃən/",
+          "tip": "آنتی‌بیوتیک فقط برای عفونت باکتریایی کاربرد دارد، نه ویروسی.",
+          "keyWords": [
+            "viral infection",
+            "antibiotics"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "It looks viral, so rest, warm fluids, and lozenges will help most.",
+          "persian": "به نظر ویروسی می‌رسد، پس استراحت، مایعات گرم و قرص مکیدنی بیشتر کمک می‌کند.",
+          "ipa": "/wɔːrm ˈfluːɪdz ˈlɑːzəndʒəz/",
+          "tip": "«lozenge» قرص مکیدنی مخصوص گلودرد است.",
+          "keyWords": [
+            "warm fluids",
+            "lozenges"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Thank you, doctor. I'll come back if the fever lasts past Friday.",
+          "persian": "ممنون آقای دکتر. اگر تب تا بعد از جمعه ادامه داشت برمی‌گردم.",
+          "ipa": "/læsts pæst/",
+          "tip": "«last» اینجا یعنی طول کشیدن و باقی ماندن.",
+          "keyWords": [
+            "fever lasts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_health_doctor_making_a_doctor_appointment",
+      "title": "Making a doctor's appointment",
+      "titlePersian": "گرفتن نوبت تلفنی از مطب پزشک",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "تماس با پذیرش کلینیک برای توضیح کوتاه نیاز و انتخاب روز و ساعت مناسب.",
+      "culturalTipPersian": "اگر برای بیمار قدیمی یا جدید نوبت می‌گیرید، از «new patient» یا «existing patient» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Receptionist",
+          "english": "Riverside Clinic, how can I help you today?",
+          "persian": "کلینیک ریورساید، امروز چطور می‌توانم کمکتان کنم؟",
+          "ipa": "/ˈklɪnɪk/",
+          "tip": "در تماس با کلینیک کوتاه و شفاف دلیل تماس را بگویید.",
+          "keyWords": [
+            "help you"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Hi, I'd like to book an appointment with Dr. Patel, please.",
+          "persian": "سلام، می‌خواهم با دکتر پاتل یک نوبت رزرو کنم، لطفاً.",
+          "ipa": "/bʊk ən əˈpɔɪntmənt/",
+          "tip": "«book an appointment» رایج‌ترین عبارت نوبت‌گیری است.",
+          "keyWords": [
+            "book an appointment"
+          ]
+        },
+        {
+          "speaker": "Receptionist",
+          "english": "Certainly. Are you a new patient or an existing patient?",
+          "persian": "حتماً. آیا بیمار جدید هستید یا قبلاً پرونده داشته‌اید؟",
+          "ipa": "/ɪɡˈzɪstɪŋ ˈpeɪʃənt/",
+          "tip": "«existing patient» یعنی قبلاً در آن کلینیک ویزیت شده‌اید.",
+          "keyWords": [
+            "new patient",
+            "existing patient"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I'm an existing patient—it's just for a routine checkup.",
+          "persian": "بیمار قبلی هستم؛ فقط برای یک چکاپ معمولی است.",
+          "ipa": "/ruːˈtiːn ˈtʃɛkʌp/",
+          "tip": "«checkup» معاینه کلی و دوره‌ای است.",
+          "keyWords": [
+            "routine checkup"
+          ]
+        },
+        {
+          "speaker": "Receptionist",
+          "english": "We have an opening this Thursday at ten-thirty or Friday at two.",
+          "persian": "پنجشنبه ساعت ۱۰:۳۰ یا جمعه ساعت دو یک وقت خالی داریم.",
+          "ipa": "/ˈoʊpənɪŋ/",
+          "tip": "«opening» یعنی وقت خالی در برنامه پزشک.",
+          "keyWords": [
+            "opening"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Thursday at ten-thirty works great for me.",
+          "persian": "پنجشنبه ساعت ۱۰:۳۰ برایم عالی است.",
+          "ipa": "/wɜːrks ɡreɪt/",
+          "tip": "«works for me» برای تأیید وقت بسیار طبیعی است.",
+          "keyWords": [
+            "works great"
+          ]
+        },
+        {
+          "speaker": "Receptionist",
+          "english": "Perfect. Could I confirm your full name and date of birth?",
+          "persian": "عالی. ممکن است نام کامل و تاریخ تولدتان را تأیید کنید؟",
+          "ipa": "/deɪt əv bɜːrθ/",
+          "tip": "برای یافتن پرونده پزشکی همیشه تاریخ تولد پرسیده می‌شود.",
+          "keyWords": [
+            "date of birth"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Of course—please send a text reminder if possible. Thanks!",
+          "persian": "حتماً؛ اگر ممکن است یک پیامک یادآوری هم بفرستید. ممنون!",
+          "ipa": "/tɛkst rɪˈmaɪndər/",
+          "tip": "«reminder» پیام یادآوری نوبت قبل از ویزیت است.",
+          "keyWords": [
+            "text reminder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_health_doctor_getting_test_results",
+      "title": "Getting medical test results",
+      "titlePersian": "دریافت و فهم نتیجه آزمایش پزشکی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "تماس با پزشک یا کلینیک برای شنیدن نتیجه آزمایش خون و پرسیدن درباره قدم بعدی.",
+      "culturalTipPersian": "در نتایج آزمایش، عبارت «within the normal range» یعنی همه شاخص‌ها در محدوده سالم و طبیعی هستند.",
+      "lines": [
+        {
+          "speaker": "Doctor",
+          "english": "Hello Maya, I've reviewed your blood test results from last week.",
+          "persian": "سلام مایا، نتیجه آزمایش خون هفته گذشته‌ات را بررسی کردم.",
+          "ipa": "/rɪˈvjuːd blʌd tɛst/",
+          "tip": "«review» یعنی مطالعه و بررسی دقیق.",
+          "keyWords": [
+            "reviewed",
+            "blood test"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Thank you for calling back! Is everything looking okay?",
+          "persian": "ممنون که تماس گرفتید! همه‌چیز خوب به نظر می‌رسد؟",
+          "ipa": "/ˈlʊkɪŋ əʊˈkeɪ/",
+          "tip": "لحن آرام و مستقیم نگرانی را کاهش می‌دهد.",
+          "keyWords": [
+            "calling back"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Most markers are well within the normal range, which is great news.",
+          "persian": "بیشتر شاخص‌ها کاملاً در محدوده طبیعی هستند که خبر خیلی خوبی است.",
+          "ipa": "/ˈnɔːməl reɪndʒ/",
+          "tip": "«within the normal range» اصطلاح استاندارد پزشکی است.",
+          "keyWords": [
+            "normal range"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Oh, what a relief! What about my vitamin D levels?",
+          "persian": "اوه، چه خیال‌راحتی! سطح ویتامین دی من چطور بود؟",
+          "ipa": "/wɒt ə rɪˈliːf/",
+          "tip": "«What a relief!» یعنی خیالم حسابی راحت شد.",
+          "keyWords": [
+            "relief",
+            "vitamin D"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Your vitamin D is slightly low, so I recommend a daily supplement.",
+          "persian": "ویتامین دی شما کمی پایین است، پس یک مکمل روزانه توصیه می‌کنم.",
+          "ipa": "/ˈsʌplɪmənt/",
+          "tip": "«supplement» یعنی قرص یا کپسول مکمل غذایی.",
+          "keyWords": [
+            "slightly low",
+            "supplement"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "That might explain why I've been feeling sluggish lately.",
+          "persian": "این ممکن است توضیح بدهد چرا اخیراً احساس بی‌حالی داشته‌ام.",
+          "ipa": "/ˈslʌɡɪʃ ˈleɪtli/",
+          "tip": "«sluggish» یعنی کسل، سنگین و کم‌انرژی.",
+          "keyWords": [
+            "sluggish",
+            "lately"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Quite possibly! Let's recheck your levels in three months.",
+          "persian": "کاملاً محتمل است! بیایید سه ماه دیگر سطحش را دوباره چک کنیم.",
+          "ipa": "/riːˈtʃɛk ˈlɛvəlz/",
+          "tip": "پیشوند «re-» در «recheck» یعنی بررسی مجدد.",
+          "keyWords": [
+            "recheck"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Sounds sensible. Could you email a copy of the report to my account?",
+          "persian": "کاملاً منطقی است. می‌توانید نسخه‌ای از گزارش را برایم ایمیل کنید؟",
+          "ipa": "/ˈsɛnsəbəl rɪˈpɔːt/",
+          "tip": "«sensible» یعنی عاقلانه و درست.",
+          "keyWords": [
+            "sensible",
+            "report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_health_doctor_healthy_lifestyle_checkup",
+      "title": "Healthy lifestyle checkup",
+      "titlePersian": "گفت‌وگو درباره سبک زندگی سالم در معاینه",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "صحبت با پزشک درباره خواب، تغذیه، ورزش هفتگی و مدیریت استرس.",
+      "culturalTipPersian": "در انگلیسی «how active are you?» سؤال رایج‌تر پزشکان از «do you do sports?» است.",
+      "lines": [
+        {
+          "speaker": "Doctor",
+          "english": "Overall your blood pressure looks solid. How has your sleep been lately?",
+          "persian": "در کل فشار خونتان عالی است. خوابتان اخیراً چطور بوده؟",
+          "ipa": "/blʌd ˈprɛʃə ˈsɒlɪd/",
+          "tip": "«solid» اینجا یعنی مطمئن و خوب.",
+          "keyWords": [
+            "blood pressure",
+            "sleep"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Honestly, I've been averaging around six hours on weekdays.",
+          "persian": "راستش در روزهای کاری به‌طور میانگین حدود شش ساعت خوابیده‌ام.",
+          "ipa": "/ˈævərɪdʒɪŋ/",
+          "tip": "«average» به عنوان فعل یعنی به‌طور میانگین داشتن.",
+          "keyWords": [
+            "averaging",
+            "weekdays"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Aiming for seven to eight hours would really boost your energy.",
+          "persian": "هدف‌گذاری روی هفت تا هشت ساعت واقعاً انرژیتان را بالا می‌برد.",
+          "ipa": "/buːst jɔː ˈɛnədʒi/",
+          "tip": "«boost» یعنی تقویت و افزایش چشمگیر.",
+          "keyWords": [
+            "boost your energy"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "I know—I tend to scroll on my phone right before bed.",
+          "persian": "می‌دانم؛ معمولاً درست قبل از خواب توی گوشی‌ام می‌چرخم.",
+          "ipa": "/tɛnd tə skrəʊl/",
+          "tip": "«tend to» یعنی عادت و تمایل داشتن به کاری.",
+          "keyWords": [
+            "tend to",
+            "scroll"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Try parking the phone outside the bedroom thirty minutes early.",
+          "persian": "امتحان کنید گوشی را سی دقیقه زودتر بیرون از اتاق خواب بگذارید.",
+          "ipa": "/ˈbɛdruːm/",
+          "tip": "پیشنهاد عملی و ساده معمولاً بهتر اجرا می‌شود.",
+          "keyWords": [
+            "thirty minutes early"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "That's a realistic goal. And I walk thirty minutes every lunch break.",
+          "persian": "هدف واقع‌بینانه‌ای است. و هر زنگ ناهار سی دقیقه پیاده‌روی می‌کنم.",
+          "ipa": "/ˌrɪəˈlɪstɪk ɡəʊl/",
+          "tip": "«realistic» یعنی قابل اجرا و واقعی.",
+          "keyWords": [
+            "realistic goal",
+            "lunch break"
+          ]
+        },
+        {
+          "speaker": "Doctor",
+          "english": "Brilliant habit! Adding two short strength sessions a week will round it out.",
+          "persian": "عادت فوق‌العاده‌ای است! اضافه کردن دو جلسه کوتاه قدرتی در هفته کاملش می‌کند.",
+          "ipa": "/strɛŋθ ˈsɛʃənz/",
+          "tip": "«strength training» تمرینات مقاومتی و تقویت عضله است.",
+          "keyWords": [
+            "strength sessions"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Thanks, doctor—small changes feel much easier to keep up.",
+          "persian": "ممنون دکتر؛ حفظ کردن تغییرات کوچک خیلی راحت‌تر به نظر می‌رسد.",
+          "ipa": "/kiːp ʌp/",
+          "tip": "«keep up» یعنی ادامه دادن و پایدار نگه داشتن عادت.",
+          "keyWords": [
+            "keep up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_health_doctor_understanding_medical_forms",
+      "title": "Understanding medical forms",
+      "titlePersian": "تکمیل و فهم فرم‌های پزشکی کلینیک",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "درک اصطلاحات روی فرم پذیرش بیمار: سابقه پزشکی، آلرژی، داروهای مصرفی و تماس اضطراری.",
+      "culturalTipPersian": "اگر هیچ دارویی مصرف نمی‌کنید، روی فرم پزشکی معمولاً می‌نویسید «None» یا «N/A» (not applicable).",
+      "lines": [
+        {
+          "speaker": "Staff",
+          "english": "Since it's your first visit, please fill out this intake form.",
+          "persian": "چون اولین مراجعه‌تان است، لطفاً این فرم پذیرش را پر کنید.",
+          "ipa": "/ˈɪnteɪk fɔːrm/",
+          "tip": "«intake form» فرم اطلاعات اولیه بیمار جدید است.",
+          "keyWords": [
+            "intake form"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Sure! What should I write under 'current medications' if I only take vitamins?",
+          "persian": "حتماً! زیر بخش داروهای فعلی چه بنویسم اگر فقط ویتامین می‌خورم؟",
+          "ipa": "/ˈkɜːrənt ˌmɛdəˈkeɪʃənz/",
+          "tip": "بهتر است مکمل‌ها و ویتامین‌ها را هم یادداشت کنید.",
+          "keyWords": [
+            "current medications"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "Please list them anyway—it helps the doctor avoid interactions.",
+          "persian": "لطفاً باز هم بنویسیدشان؛ به دکتر کمک می‌کند از تداخل دارویی جلوگیری کند.",
+          "ipa": "/ˌɪntərˈækʃənz/",
+          "tip": "«interaction» در پزشکی یعنی تداخل دو دارو یا مکمل.",
+          "keyWords": [
+            "interactions"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Good point. And 'medical history' covers past surgeries, right?",
+          "persian": "نکته خوبی است. و بخش سابقه پزشکی شامل جراحی‌های قبلی می‌شود، درسته؟",
+          "ipa": "/ˈsɜːrdʒəriz/",
+          "tip": "در «surgeries» تکیه اصلی روی هجای اول است.",
+          "keyWords": [
+            "medical history",
+            "surgeries"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "Exactly, plus any chronic conditions like asthma or diabetes.",
+          "persian": "دقیقاً، به اضافه هر بیماری مزمن مثل آسم یا دیابت.",
+          "ipa": "/ˈkrɑːnɪk ˈæzmə/",
+          "tip": "در «asthma» حروف «th» خوانده نمی‌شوند.",
+          "keyWords": [
+            "chronic conditions",
+            "asthma"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "Do you also need my insurance card and emergency contact?",
+          "persian": "آیا کارت بیمه و شماره تماس اضطراری‌ام را هم لازم دارید؟",
+          "ipa": "/ɪnˈʃʊrəns kɑːrd/",
+          "tip": "«emergency contact» فردی است که در شرایط فوری با او تماس می‌گیرند.",
+          "keyWords": [
+            "insurance card",
+            "emergency contact"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "Yes, just the front and back of the card so we can scan it.",
+          "persian": "بله، فقط پشت و روی کارت تا اسکنش کنیم.",
+          "ipa": "/skæn ɪt/",
+          "tip": "فعل «scan» برای کپی دیجیتال کارت‌ها به کار می‌رود.",
+          "keyWords": [
+            "scan"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "All done! Let me know if any line is unclear.",
+          "persian": "همه را نوشتم! اگر خطی ناخوانا بود بهم اطلاع بدهید.",
+          "ipa": "/ʌnˈklɪr/",
+          "tip": "«All done» یعنی کار تمام شد.",
+          "keyWords": [
+            "All done",
+            "unclear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_health_doctor_linking_sounds_in_medical_terms_drill",
+      "title": "Drill: Medical terms & linking",
+      "titlePersian": "تمرین تلفظ: اصطلاحات پزشکی و پیوند صوتی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Pronunciation",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "تمرین تلفظ دقیق لغات پرتکرار پزشکی مثل prescription، symptom، appointment و پیوند بین آن‌ها.",
+      "culturalTipPersian": "در واژه‌های پزشکی به محل تکیه دقت کنید؛ تغییر تکیه گاهی فهم کلمه را برای شنونده سخت می‌کند.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "english": "Pick up a prescription at the pharmacy on Elm Street.",
+          "persian": "نسخه را از داروخانه خیابان الم تحویل بگیرید.",
+          "ipa": "/prɪˈskrɪpʃən/",
+          "tip": "در «prescription» تکیه روی هجای دوم «skrɪp» است.",
+          "keyWords": [
+            "prescription",
+            "pharmacy"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "I have an appointment at eight thirty in the morning.",
+          "persian": "ساعت هشت و نیم صبح یک نوبت دارم.",
+          "ipa": "/əˈpɔɪntmənt/",
+          "tip": "«have an appointment» بدون مکث متصل خوانده می‌شود.",
+          "keyWords": [
+            "appointment"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Write down every symptom and when it started.",
+          "persian": "هر علامت و زمان شروعش را یادداشت کنید.",
+          "ipa": "/ˈsɪmptəm/",
+          "tip": "در «symptom» حرف «p» خفیف و تکیه روی اول است.",
+          "keyWords": [
+            "symptom"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Take one tablet after a meal twice a day.",
+          "persian": "روزی دو بار بعد از غذا یک قرص بخورید.",
+          "ipa": "/ˈtæblət twaɪs ə deɪ/",
+          "tip": "«after a meal» با صدای /r/ متصل می‌شود.",
+          "keyWords": [
+            "tablet",
+            "twice a day"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Check your temperature if you feel a sudden chill.",
+          "persian": "اگر لرز ناگهانی احساس کردید دمای بدنتان را چک کنید.",
+          "ipa": "/ˈtɛmprətʃə/",
+          "tip": "«temperature» در گفتار طبیعی سه هجایی خوانده می‌شود.",
+          "keyWords": [
+            "temperature",
+            "chill"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Drink plenty of water and get an early night.",
+          "persian": "آب فراوان بنوشید و زود بخوابید.",
+          "ipa": "/ˈplɛnti əv ˈwɔːtə/",
+          "tip": "«plenty of» در گفتار سریع /ˈplɛntiəv/ تلفظ می‌شود.",
+          "keyWords": [
+            "plenty of water"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Tell the nurse about any allergies to medicine.",
+          "persian": "هر حساسیت دارویی را به پرستار اطلاع دهید.",
+          "ipa": "/ˈælədʒiz ˈmɛdsən/",
+          "tip": "در «medicine» هجای میانی اغلب حذف می‌شود.",
+          "keyWords": [
+            "allergies",
+            "medicine"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Book a follow-up visit in about a fortnight.",
+          "persian": "حدود دو هفته دیگر یک ویزیت پیگیری رزرو کنید.",
+          "ipa": "/ˈfɒləʊ ʌp ˈfɔːtnaɪt/",
+          "tip": "«fortnight» در انگلیسی بریتانیایی یعنی دو هفته.",
+          "keyWords": [
+            "follow-up",
+            "fortnight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_health_doctor_symptom_phrases",
+      "title": "Describing symptoms clearly",
+      "titlePersian": "عبارات دقیق برای توضیح علائم بیماری",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "بیان دقیق انواع درد (تیز، مبهم، ضربان‌دار) و مشکلات رایج سلامتی به پزشک.",
+      "culturalTipPersian": "در انگلیسی برای درد از ترکیب «have a + [body part] + ache» یا «my [body part] hurts» استفاده می‌کنیم.",
+      "lines": [
+        {
+          "speaker": "Patient",
+          "english": "I have a splitting headache right behind my eyes.",
+          "persian": "سردرد بسیار شدیدی درست پشت چشم‌هایم دارم.",
+          "ipa": "/ˈsplɪtɪŋ ˈhɛdeɪk/",
+          "tip": "«splitting headache» یعنی سردرد شدید و طاقت‌فرسا.",
+          "keyWords": [
+            "splitting headache"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "My stomach has been upset since last night.",
+          "persian": "از دیشب معده‌ام به‌هم‌ریخته بوده است.",
+          "ipa": "/ʌpˈsɛt ˈstʌmək/",
+          "tip": "«stomach» با /k/ در پایان تلفظ می‌شود.",
+          "keyWords": [
+            "stomach",
+            "upset"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "I feel slightly dizzy whenever I stand up quickly.",
+          "persian": "هر وقت سریع بلند می‌شوم کمی سرگیجه می‌گیرم.",
+          "ipa": "/ˈdɪzi/",
+          "tip": "«dizzy» یعنی احساس چرخش سر و عدم تعادل.",
+          "keyWords": [
+            "dizzy"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "There's a sharp pain in my lower back.",
+          "persian": "یک درد تیز در قسمت پایین کمرم دارم.",
+          "ipa": "/ʃɑːrp peɪn/",
+          "tip": "در مقابل «sharp pain»، درد مبهم را «dull ache» می‌گویند.",
+          "keyWords": [
+            "sharp pain",
+            "lower back"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "I've had a runny nose and sneezing all morning.",
+          "persian": "تمام صبح آبریزش بینی و عطسه داشته‌ام.",
+          "ipa": "/ˈrʌni noʊz ˈsniːzɪŋ/",
+          "tip": "«runny nose» عبارت استاندارد برای آبریزش بینی است.",
+          "keyWords": [
+            "runny nose",
+            "sneezing"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "This rash appeared on my arm after gardening.",
+          "persian": "این حساسیت پوستی بعد از باغبانی روی دستم ظاهر شد.",
+          "ipa": "/ræʃ əˈpɪrd/",
+          "tip": "«rash» یعنی کهیر، قرمزی یا جوش پوستی.",
+          "keyWords": [
+            "rash"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "I'm having trouble catching my breath on the stairs.",
+          "persian": "روی پله‌ها برای نفس کشیدن به مشکل می‌خورم.",
+          "ipa": "/ˈkætʃɪŋ maɪ brɛθ/",
+          "tip": "«catch your breath» یعنی به نفس عادی برگشتن.",
+          "keyWords": [
+            "catching my breath"
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "english": "I've completely lost my appetite for two days.",
+          "persian": "دو روز است اشتهایم را کاملاً از دست داده‌ام.",
+          "ipa": "/ˈæpəˌtaɪt/",
+          "tip": "«appetite» به معنای اشتها است.",
+          "keyWords": [
+            "appetite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_health_doctor_at_the_pharmacy",
+      "title": "At the pharmacy",
+      "titlePersian": "خرید دارو و راهنمایی در داروخانه",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Health & Doctor",
+      "descriptionPersian": "تحویل نسخه، پرسیدن درباره دوز مصرف، عوارض جانبی و داروی بدون نسخه.",
+      "culturalTipPersian": "داروی بدون نسخه را «over-the-counter» می‌نامند و داروی نیازمند نسخه را «prescription medication».",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "Hello, I'd like to drop off this prescription, please.",
+          "persian": "سلام، می‌خواهم این نسخه را تحویل بدهم، لطفاً.",
+          "ipa": "/drɒp ɒf prɪˈskrɪpʃən/",
+          "tip": "«drop off» برای تحویل دادن نسخه برای آماده‌سازی است.",
+          "keyWords": [
+            "drop off",
+            "prescription"
+          ]
+        },
+        {
+          "speaker": "Pharmacist",
+          "english": "Certainly. It should be ready in about ten minutes.",
+          "persian": "حتماً. حدود ده دقیقه دیگر آماده می‌شود.",
+          "ipa": "/ˈrɛdi ɪn əˈbaʊt/",
+          "tip": "در «ten minutes» روی عدد تکیه بگذارید.",
+          "keyWords": [
+            "ten minutes"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Also, can you suggest something over-the-counter for dry eyes?",
+          "persian": "همچنین می‌توانید یک چیز بدون نسخه برای خشکی چشم پیشنهاد بدهید؟",
+          "ipa": "/ˌəʊvə ðə ˈkaʊntə/",
+          "tip": "«over-the-counter» یعنی بدون نیاز به نسخه پزشک.",
+          "keyWords": [
+            "over-the-counter",
+            "dry eyes"
+          ]
+        },
+        {
+          "speaker": "Pharmacist",
+          "english": "Yes, these lubricating drops are gentle and preservative-free.",
+          "persian": "بله، این قطره‌های مرطوب‌کننده ملایم و بدون مواد نگهدارنده هستند.",
+          "ipa": "/ˈdʒɛntəl prɪˈzɜːvətɪv/",
+          "tip": "«preservative-free» یعنی فاقد نگهدارنده شیمیایی.",
+          "keyWords": [
+            "drops",
+            "gentle"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Should I take my antibiotics with food?",
+          "persian": "آیا آنتی‌بیوتیک‌هایم را باید همراه با غذا بخورم؟",
+          "ipa": "/wɪð fuːd/",
+          "tip": "بعضی داروها روی معده خالی ناراحتی ایجاد می‌کنند.",
+          "keyWords": [
+            "antibiotics",
+            "with food"
+          ]
+        },
+        {
+          "speaker": "Pharmacist",
+          "english": "Yes, twice daily after meals, and be sure to finish the full course.",
+          "persian": "بله، روزی دو بار بعد از غذا، و حتماً کل دوره را تمام کنید.",
+          "ipa": "/fʊl kɔːs/",
+          "tip": "«finish the full course» یعنی قطع نکردن دارو قبل از اتمام نسخه.",
+          "keyWords": [
+            "full course"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Might they make me feel drowsy while driving?",
+          "persian": "ممکن است هنگام رانندگی باعث خواب‌آلودگی بشوند؟",
+          "ipa": "/ˈdraʊzi/",
+          "tip": "«drowsy» یعنی خواب‌آلود و سنگین.",
+          "keyWords": [
+            "drowsy"
+          ]
+        },
+        {
+          "speaker": "Pharmacist",
+          "english": "No, these don't cause drowsiness—just avoid heavy sun exposure.",
+          "persian": "نه، این‌ها خواب‌آلودگی ندارند؛ فقط از نور شدید آفتاب پرهیز کنید.",
+          "ipa": "/ˈdraʊzinəs/",
+          "tip": "پرسیدن درباره عوارض جانبی همیشه هوشمندانه است.",
+          "keyWords": [
+            "drowsiness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_fitness_and_health_at_the_gym",
+      "title": "Working out at the gym",
+      "titlePersian": "گفت‌وگو و تمرین در باشگاه ورزشی",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Fitness & Health",
+      "descriptionPersian": "پرسیدن از هم‌تمرینی درباره خالی بودن دستگاه، نوبتی کار کردن و فرم صحیح حرکت.",
+      "culturalTipPersian": "عبارت مؤدبانه «Can I work in with you?» در باشگاه یعنی «می‌شود بین ست‌های شما من هم یک ست بزنم؟».",
+      "lines": [
+        {
+          "speaker": "Member A",
+          "english": "Hey, how many sets do you have left on this machine?",
+          "persian": "سلام، چند ست دیگر روی این دستگاه باقی مونده؟",
+          "ipa": "/ˈmɛni sɛts lɛft/",
+          "tip": "«sets left» یعنی تعداد دورهای باقی‌مانده تمرین.",
+          "keyWords": [
+            "sets",
+            "left"
+          ]
+        },
+        {
+          "speaker": "Member B",
+          "english": "Just two more! Would you like to work in between my sets?",
+          "persian": "فقط دو تا دیگه! می‌خواهی بین ست‌های من نوبتی کار کنی؟",
+          "ipa": "/wɜːrk ɪn bɪˈtwiːn/",
+          "tip": "«work in» اصطلاح کاملاً رایج باشگاهی است.",
+          "keyWords": [
+            "work in"
+          ]
+        },
+        {
+          "speaker": "Member A",
+          "english": "Sure, thanks! I'll just wipe down the bench when we're done.",
+          "persian": "حتماً، ممنون! آخرش نیمکت را تمیز می‌کنم.",
+          "ipa": "/waɪp daʊn ðə bɛntʃ/",
+          "tip": "تمیز کردن دستگاه با دستمال از اصول مهم ادب در باشگاه است.",
+          "keyWords": [
+            "wipe down",
+            "bench"
+          ]
+        },
+        {
+          "speaker": "Member B",
+          "english": "Are you training upper body today?",
+          "persian": "امروز بالاتنه تمرین می‌کنی؟",
+          "ipa": "/ˈʌpər ˈbɑːdi/",
+          "tip": "در مقابل «upper body»، پایین‌تنه «lower body» است.",
+          "keyWords": [
+            "upper body"
+          ]
+        },
+        {
+          "speaker": "Member A",
+          "english": "Yeah, mostly shoulders and back—I'm keeping the weights light.",
+          "persian": "آره، بیشتر سرشانه و پشت؛ وزنه‌ها را سبک نگه می‌دارم.",
+          "ipa": "/ˈʃoʊldərz ənd bæk/",
+          "tip": "در «weights» حروف «gh» ساکت هستند.",
+          "keyWords": [
+            "weights light"
+          ]
+        },
+        {
+          "speaker": "Member B",
+          "english": "Smart move. Good form beats heavy weights every time.",
+          "persian": "تصمیم هوشمندانه‌ای است. فرم صحیح همیشه از وزنه سنگین مهم‌تر است.",
+          "ipa": "/ɡʊd fɔːrm biːts/",
+          "tip": "«form» یعنی اجرای تکنیکی و ایمن حرکت.",
+          "keyWords": [
+            "Good form"
+          ]
+        },
+        {
+          "speaker": "Member A",
+          "english": "Totally agree! By the way, is there a stretching mat free?",
+          "persian": "کاملاً موافقم! راستی، یک مت کششی خالی هست؟",
+          "ipa": "/ˈstrɛtʃɪŋ mæt/",
+          "tip": "«stretching» برای گرم و سرد کردن بدن ضروری است.",
+          "keyWords": [
+            "stretching mat"
+          ]
+        },
+        {
+          "speaker": "Member B",
+          "english": "Yes, two racks over by the water fountain. Have a great workout!",
+          "persian": "بله، دو تا آن‌طرف‌تر کنار آب‌سردکن. تمرین خوبی داشته باشی!",
+          "ipa": "/ˈwɜːrkaʊt/",
+          "tip": "«Have a great workout!» جمله دوستانه پایانی در باشگاه.",
+          "keyWords": [
+            "workout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_fitness_and_health_signing_up_at_a_gym",
+      "title": "Signing up at a gym",
+      "titlePersian": "ثبت‌نام و پرسش از شرایط باشگاه",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Fitness & Health",
+      "descriptionPersian": "سؤال درباره عضویت ماهانه، کلاس‌های گروهی، دوش، کمد و شرایط لغو عضویت.",
+      "culturalTipPersian": "قبل از امضای قرارداد باشگاه حتماً بپرسید آیا «cancellation policy» بدون جریمه و ساده است یا نه.",
+      "lines": [
+        {
+          "speaker": "Visitor",
+          "english": "Hi, I'm interested in signing up for a monthly membership.",
+          "persian": "سلام، می‌خواهم درباره ثبت‌نام عضویت ماهانه اطلاعات بگیرم.",
+          "ipa": "/ˈsaɪnɪŋ ʌp ˈmɛmbərʃɪp/",
+          "tip": "«sign up» یعنی ثبت‌نام کردن در دوره یا باشگاه.",
+          "keyWords": [
+            "signing up",
+            "membership"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "Welcome! Would you like a quick tour of the floor first?",
+          "persian": "خوش آمدید! می‌خواهید اول یک بازدید کوتاه از سالن داشته باشید؟",
+          "ipa": "/kwɪk tʊr/",
+          "tip": "بیشتر باشگاه‌ها بازدید رایگان و حتی یک جلسه تست می‌دهند.",
+          "keyWords": [
+            "quick tour"
+          ]
+        },
+        {
+          "speaker": "Visitor",
+          "english": "Yes, please! Are group classes like yoga and cycling included?",
+          "persian": "بله لطفاً! آیا کلاس‌های گروهی مثل یوگا و دوچرخه ثابت شاملش می‌شود؟",
+          "ipa": "/ɡruːp ˈklæsɪz ˈsaɪklɪŋ/",
+          "tip": "«cycling» یا «spin class» کلاس گروهی دوچرخه است.",
+          "keyWords": [
+            "group classes",
+            "cycling"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "They're all included in our standard plan, plus the sauna.",
+          "persian": "همه در پلن استاندارد ما هستند، به اضافه سونا.",
+          "ipa": "/ˈstændərd plæn ˈsɔːnə/",
+          "tip": "در «sauna» معمولاً /ˈsɔːnə/ تلفظ می‌شود.",
+          "keyWords": [
+            "standard plan",
+            "sauna"
+          ]
+        },
+        {
+          "speaker": "Visitor",
+          "english": "Nice! Is there a cancellation fee if I move away?",
+          "persian": "عالی! اگر جابه‌جا شوم جریمه لغو عضویت دارد؟",
+          "ipa": "/ˌkænsəˈleɪʃən fiː/",
+          "tip": "پرسش درباره جریمه لغو از مهم‌ترین سؤال‌های مالی است.",
+          "keyWords": [
+            "cancellation fee"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "None at all—just give us thirty days' notice before the next billing cycle.",
+          "persian": "اصلاً نه؛ فقط سی روز قبل از دوره پرداخت بعدی اطلاع بدهید.",
+          "ipa": "/ˈbɪlɪŋ ˈsaɪkəl/",
+          "tip": "«billing cycle» دوره ماهانه تمدید و کسر مبلغ است.",
+          "keyWords": [
+            "billing cycle"
+          ]
+        },
+        {
+          "speaker": "Visitor",
+          "english": "Do you also provide lockers and towel service?",
+          "persian": "آیا کمد و خدمات حوله هم ارائه می‌دهید؟",
+          "ipa": "/ˈlɑːkərz ˈtaʊəl/",
+          "tip": "بعضی باشگاه‌ها برای حوله هزینه جدا می‌گیرند.",
+          "keyWords": [
+            "lockers",
+            "towel service"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "Lockers are free with a key card, and you can add towels anytime. Ready to join?",
+          "persian": "کمدها با کارت کلید رایگانند و هر وقت خواستید حوله اضافه کنید. آماده‌اید عضو شوید؟",
+          "ipa": "/ˈɛnitaɪm/",
+          "tip": "«anytime» یعنی در هر زمانی بدون محدودیت.",
+          "keyWords": [
+            "anytime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_fitness_and_health_healthy_habits",
+      "title": "Building healthy habits",
+      "titlePersian": "ساختن عادت‌های سالم و پایدار",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Fitness & Health",
+      "descriptionPersian": "گفت‌وگو درباره تغییرات کوچک روزانه مثل نوشیدن آب، خواب منظم و پیاده‌روی کوتاه.",
+      "culturalTipPersian": "در زبان انگلیسی برای ساختن عادت‌های تدریجی از اصطلاح «start small» و «stay consistent» استفاده می‌کنند.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Building healthy habits rarely works when you change everything overnight.",
+          "persian": "ساختن عادت‌های سالم وقتی همه‌چیز را یک‌شبه عوض کنید به‌ندرت جواب می‌دهد.",
+          "ipa": "/ˌəʊvəˈnaɪt/",
+          "tip": "«overnight» یعنی ناگهانی و یک‌شبه.",
+          "keyWords": [
+            "overnight"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Instead, pick one tiny action you can repeat even on busy days.",
+          "persian": "در عوض، یک کار بسیار کوچک انتخاب کنید که حتی روزهای شلوغ هم تکرارش کنید.",
+          "ipa": "/ˈtaɪni ˈækʃən/",
+          "tip": "«tiny» یعنی خیلی کوچک و بدون فشار.",
+          "keyWords": [
+            "tiny action"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "For instance, drink a tall glass of water before your morning coffee.",
+          "persian": "برای مثال، قبل از قهوه صبح یک لیوان بزرگ آب بنوشید.",
+          "ipa": "/tɔːl ɡlɑːs əv ˈwɔːtə/",
+          "tip": "«for instance» مترادف رسمی‌تر for example است.",
+          "keyWords": [
+            "For instance"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Next, attach a ten-minute walk to something you already do, like lunch.",
+          "persian": "بعدش، یک پیاده‌روی ده‌دقیقه‌ای را به کاری که همین الان انجام می‌دهید مثل ناهار بچسبانید.",
+          "ipa": "/əˈtætʃ/",
+          "tip": "«habit stacking» متصل کردن عادت جدید به عادت قدیمی است.",
+          "keyWords": [
+            "attach",
+            "walk"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Preparing simple snacks ahead stops you from grabbing junk food.",
+          "persian": "آماده کردن میان‌وعده‌های ساده از قبل جلوی رفتن سراغ هله‌هوله را می‌گیرد.",
+          "ipa": "/dʒʌŋk fuːd/",
+          "tip": "«junk food» غذای ناسالم و پرکالری است.",
+          "keyWords": [
+            "snacks",
+            "junk food"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Most importantly, don't let one skipped day turn into a skipped month.",
+          "persian": "از همه مهم‌تر، نگذارید یک روز جاافتاده تبدیل به یک ماه رهاشده شود.",
+          "ipa": "/skɪpt deɪ/",
+          "tip": "«skip» یعنی رد کردن یا انجام ندادن یک جلسه.",
+          "keyWords": [
+            "skipped day"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Consistency always outperforms short bursts of extreme motivation.",
+          "persian": "استمرار همیشه از موج‌های کوتاه انگیزه شدید بهتر عمل می‌کند.",
+          "ipa": "/kənˈsɪstənsi/",
+          "tip": "تکیه «consistency» روی هجای دوم است.",
+          "keyWords": [
+            "Consistency"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Celebrate small wins and notice how much steadier your mood feels.",
+          "persian": "موفقیت‌های کوچک را جشن بگیرید و ببینید حال‌وهوایتان چقدر متعادل‌تر می‌شود.",
+          "ipa": "/ˈstɛdiə muːd/",
+          "tip": "«steady mood» یعنی خلق‌وخوی پایدار و آرام.",
+          "keyWords": [
+            "small wins",
+            "steadier"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_fitness_and_health_my_fitness_routine",
+      "title": "My weekly fitness routine",
+      "titlePersian": "توضیح برنامه ورزشی هفتگی من",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Fitness & Health",
+      "descriptionPersian": "توصیف روزهای تمرین، استراحت فعال، کشش و هدف سلامتی به شکلی روان و طبیعی.",
+      "culturalTipPersian": "اگر برای لذت و سلامتی ورزش می‌کنید نه مسابقه، می‌توانید بگویید «I work out to stay energized».",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I try to move my body at least four times a week.",
+          "persian": "سعی می‌کنم حداقل هفته‌ای چهار بار بدنم را به حرکت درآورم.",
+          "ipa": "/æt liːst/",
+          "tip": "«at least» یعنی دست‌کم.",
+          "keyWords": [
+            "at least"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "On Mondays and Thursdays, I lift weights for forty-five minutes.",
+          "persian": "دوشنبه‌ها و پنجشنبه‌ها ۴۵ دقیقه وزنه می‌زنم.",
+          "ipa": "/lɪft weɪts/",
+          "tip": "«lift weights» اصطلاح رایج بدنسازی است.",
+          "keyWords": [
+            "lift weights"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Tuesdays are for a light jog around the lake near my house.",
+          "persian": "سه‌شنبه‌ها مخصوص یک دویدن سبک دور دریاچه نزدیک خانه‌ام است.",
+          "ipa": "/laɪt dʒɑːɡ/",
+          "tip": "«jog» دویدن آهسته و منظم است.",
+          "keyWords": [
+            "light jog"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "On Fridays I usually take a gentle yoga class to stretch out.",
+          "persian": "جمعه‌ها معمولاً در یک کلاس یوگای ملایم شرکت می‌کنم تا بدنم را بکشم.",
+          "ipa": "/ˈdʒɛntəl ˈjoʊɡə/",
+          "tip": "«stretch out» یعنی رفع گرفتگی عضلات با حرکات کششی.",
+          "keyWords": [
+            "stretch out"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Weekends are for active rest, like hiking with friends or riding my bike.",
+          "persian": "آخر هفته‌ها برای استراحت فعال است، مثل کوه‌پیمایی با دوستان یا دوچرخه‌سواری.",
+          "ipa": "/ˈæktɪv rɛst/",
+          "tip": "«active rest» یعنی فعالیت سبک در روز غیرتمرینی.",
+          "keyWords": [
+            "active rest"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I used to skip warm-ups, until a sore knee taught me better.",
+          "persian": "قبلاً گرم کردن را رد می‌کردم تا اینکه زانودرد به من درس عبرت داد.",
+          "ipa": "/skɪp ˈwɔːrm ʌps/",
+          "tip": "«used to» عادت گذشته که دیگر تغییر کرده را بیان می‌کند.",
+          "keyWords": [
+            "warm-ups",
+            "sore knee"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Now I always spend five minutes warming up and cooling down.",
+          "persian": "الان همیشه پنج دقیقه صرف گرم کردن و سرد کردن می‌کنم.",
+          "ipa": "/ˈkuːlɪŋ daʊn/",
+          "tip": "«cool down» یعنی آرام کردن ضربان قلب پس از ورزش.",
+          "keyWords": [
+            "warming up",
+            "cooling down"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "My goal isn't perfection—it's simply feeling strong and energized.",
+          "persian": "هدفم بی‌نقص بودن نیست؛ فقط می‌خواهم احساس قدرت و انرژی داشته باشم.",
+          "ipa": "/ˈɛnərdʒaɪzd/",
+          "tip": "«energized» یعنی پرانرژی و سرحال.",
+          "keyWords": [
+            "perfection",
+            "energized"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_fitness_and_health_health_phrases",
+      "title": "Everyday health & wellness phrases",
+      "titlePersian": "عبارات روزمره سلامتی و تندرستی",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Fitness & Health",
+      "descriptionPersian": "اصطلاحات پرکاربرد درباره حال عمومی، استراحت، تغذیه و بهبودی از بیماری.",
+      "culturalTipPersian": "اگر کسی مریض است می‌توانید با جمله گرم «Get well soon!» یا «Take it easy!» برایش آرزوی بهبودی کنید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "I'm feeling a bit under the weather today.",
+          "persian": "امروز کمی کسل و ناخوش احوالم.",
+          "ipa": "/ˈʌndər ðə ˈwɛðər/",
+          "tip": "اصطلاح «under the weather» یعنی کمی مریض یا بی‌حال.",
+          "keyWords": [
+            "under the weather"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Remember to stay hydrated throughout the day.",
+          "persian": "یادت باشد در طول روز آب کافی بنوشی.",
+          "ipa": "/ˈhaɪdreɪtəd/",
+          "tip": "«stay hydrated» اصطلاح مدرن سلامتی است.",
+          "keyWords": [
+            "hydrated"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I'm trying to cut down on sugar and late-night snacks.",
+          "persian": "دارم سعی می‌کنم شکر و تنقلات آخر شب را کم کنم.",
+          "ipa": "/kʌt daʊn ɑːn/",
+          "tip": "«cut down on» یعنی کاهش دادن مصرف چیزی.",
+          "keyWords": [
+            "cut down on"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Take it easy and get plenty of rest tonight.",
+          "persian": "امشب سخت نگیر و حسابی استراحت کن.",
+          "ipa": "/teɪk ɪt ˈiːzi/",
+          "tip": "«Take it easy» یعنی فشار نیاور و آرام باش.",
+          "keyWords": [
+            "Take it easy"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It feels great to get some fresh air after work.",
+          "persian": "بعد از کار کمی هوای تازه خوردن خیلی می‌چسبد.",
+          "ipa": "/frɛʃ ɛr/",
+          "tip": "«get some fresh air» یعنی کمی بیرون رفتن و نفس تازه کشیدن.",
+          "keyWords": [
+            "fresh air"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I've been waking up feeling much more refreshed.",
+          "persian": "جدیداً خیلی سرحال‌تر و تازه‌نفس‌تر بیدار می‌شوم.",
+          "ipa": "/rɪˈfrɛʃt/",
+          "tip": "«refreshed» حس پس از خواب باکیفیت است.",
+          "keyWords": [
+            "refreshed"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Don't push yourself too hard on your first day back.",
+          "persian": "در اولین روز بازگشت بیش از حد به خودت فشار نیار.",
+          "ipa": "/pʊʃ jʊrˈsɛlf/",
+          "tip": "توصیه‌ای دوستانه بعد از بیماری یا تعطیلات تمرین.",
+          "keyWords": [
+            "push yourself"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Get well soon—let me know if you need groceries!",
+          "persian": "زود خوب بشی؛ اگر خرید لازم داشتی بهم بگو!",
+          "ipa": "/ɡɛt wɛl suːn/",
+          "tip": "پرکاربردترین جمله برای عیادت یا پیام به دوست مریض.",
+          "keyWords": [
+            "Get well soon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_banking_and_money_opening_an_account",
+      "title": "Opening a bank account",
+      "titlePersian": "افتتاح حساب بانکی در شعبه",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Banking & Money",
+      "descriptionPersian": "پرسش از مدارک لازم، تفاوت حساب جاری و پس‌انداز، کارمزد ماهانه و کارت بانکی.",
+      "culturalTipPersian": "در بریتانیا حساب جاری روزمره را «current account» و در آمریکا «checking account» می‌نامند.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "Good morning, I'd like to open a current account, please.",
+          "persian": "صبح بخیر، می‌خواهم یک حساب جاری باز کنم، لطفاً.",
+          "ipa": "/ˈkʌrənt əˈkaʊnt/",
+          "tip": "«current account» معادل بریتانیایی حساب جاری روزمره است.",
+          "keyWords": [
+            "current account"
+          ]
+        },
+        {
+          "speaker": "Banker",
+          "english": "Of course! Have you brought photo ID and proof of address?",
+          "persian": "حتماً! مدرک شناسایی عکس‌دار و گواهی آدرس همراه آورده‌اید؟",
+          "ipa": "/pruːf əv əˈdrɛs/",
+          "tip": "«proof of address» معمولاً قبض یا قرارداد اجاره خانه است.",
+          "keyWords": [
+            "photo ID",
+            "proof of address"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Yes, here's my passport and a recent utility bill.",
+          "persian": "بله، این گذرنامه‌ام و یک قبض جدید خدمات شهری است.",
+          "ipa": "/juːˈtɪlɪti bɪl/",
+          "tip": "«utility bill» مثل قبض برق، گاز یا آب است.",
+          "keyWords": [
+            "utility bill"
+          ]
+        },
+        {
+          "speaker": "Banker",
+          "english": "Perfect. Are you interested in a savings account as well?",
+          "persian": "عالی. آیا به افتتاح حساب پس‌انداز هم علاقه‌مندید؟",
+          "ipa": "/ˈseɪvɪŋz əˈkaʊnt/",
+          "tip": "حساب پس‌انداز معمولاً سود بیشتری می‌دهد.",
+          "keyWords": [
+            "savings account"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Maybe later—first, are there any monthly maintenance fees?",
+          "persian": "شاید بعداً؛ اول بفرمایید آیا کارمزد ماهانه نگهداری حساب دارد؟",
+          "ipa": "/ˈmeɪntənəns fiːz/",
+          "tip": "پرسیدن درباره کارمزدهای پنهان همیشه مهم است.",
+          "keyWords": [
+            "maintenance fees"
+          ]
+        },
+        {
+          "speaker": "Banker",
+          "english": "No monthly fee on our standard account, and free contactless transfers.",
+          "persian": "حساب استاندارد کارمزد ماهانه ندارد و انتقال‌های بدون تماس رایگانند.",
+          "ipa": "/ˈkɒntæktləs/",
+          "tip": "«contactless» برای پرداخت با نزدیک کردن کارت یا گوشی است.",
+          "keyWords": [
+            "contactless"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Brilliant! How long until my debit card arrives in the post?",
+          "persian": "عالی! چقدر طول می‌کشد کارت بانکی‌ام با پست برسد؟",
+          "ipa": "/ˈdɛbɪt kɑːrd/",
+          "tip": "«debit card» مستقیم از موجودی حساب خودتان کم می‌کند.",
+          "keyWords": [
+            "debit card"
+          ]
+        },
+        {
+          "speaker": "Banker",
+          "english": "About five working days, and your mobile app works immediately today.",
+          "persian": "حدود پنج روز کاری، و اپلیکیشن موبایلتان از همین امروز فعال است.",
+          "ipa": "/ˈwɜːkɪŋ deɪz/",
+          "tip": "امروزه تقریباً همه بانک‌ها فعال‌سازی فوری اپ دارند.",
+          "keyWords": [
+            "working days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_banking_and_money_using_an_atm",
+      "title": "Using an ATM safely",
+      "titlePersian": "استفاده ایمن از دستگاه خودپرداز (ATM)",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Banking & Money",
+      "descriptionPersian": "مراحل برداشت پول نقد، بررسی موجودی، نرخ تبدیل ارز و نکات امنیتی پین‌کد.",
+      "culturalTipPersian": "اگر در خارج از کشور از خودپرداز استفاده می‌کنید، معمولاً پرداخت با ارز محلی (local currency) ارزان‌تر از تبدیل خودکار است.",
+      "lines": [
+        {
+          "speaker": "Helper",
+          "english": "Excuse me, does this ATM accept international cards?",
+          "persian": "ببخشید، آیا این خودپرداز کارت‌های بین‌المللی را قبول می‌کند؟",
+          "ipa": "/ˌɪntərˈnæʃənəl kɑːrdz/",
+          "tip": "قبل از وارد کردن کارت به نشانه‌های روی دستگاه نگاه کنید.",
+          "keyWords": [
+            "international cards"
+          ]
+        },
+        {
+          "speaker": "Local",
+          "english": "Yes, just look for the Visa or Mastercard logo on the screen.",
+          "persian": "بله، فقط دنبال لوگوی ویزا یا مسترکارت روی صفحه بگردید.",
+          "ipa": "/ˈloʊɡoʊ/",
+          "tip": "در بیشتر شهرهای بزرگ تمام دستگاه‌ها از شبکه‌های اصلی پشتیبانی می‌کنند.",
+          "keyWords": [
+            "logo"
+          ]
+        },
+        {
+          "speaker": "Helper",
+          "english": "Great—should I choose to be charged in local currency?",
+          "persian": "عالی؛ آیا باید گزینه پرداخت به ارز محلی را انتخاب کنم؟",
+          "ipa": "/ˈloʊkəl ˈkɜːrənsi/",
+          "tip": "این انتخاب معمولاً شما را از نرخ تبدیل گران‌تر معاف می‌کند.",
+          "keyWords": [
+            "local currency"
+          ]
+        },
+        {
+          "speaker": "Local",
+          "english": "Always! Your own bank usually gives a much better exchange rate.",
+          "persian": "همیشه! بانک خودتان معمولاً نرخ تبدیل خیلی بهتری می‌دهد.",
+          "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+          "tip": "«exchange rate» نرخ برابری ارز است.",
+          "keyWords": [
+            "exchange rate"
+          ]
+        },
+        {
+          "speaker": "Helper",
+          "english": "Good tip. Also, is there a withdrawal fee on this machine?",
+          "persian": "نکته خوبی بود. راستی، این دستگاه کارمزد برداشت دارد؟",
+          "ipa": "/wɪðˈdrɔːəl fiː/",
+          "tip": "«withdrawal» یعنی برداشت پول نقد از حساب.",
+          "keyWords": [
+            "withdrawal fee"
+          ]
+        },
+        {
+          "speaker": "Local",
+          "english": "It shows the exact fee before you confirm, so you can cancel anytime.",
+          "persian": "قبل از تأیید کارمزد دقیق را نشان می‌دهد و هر وقت خواستی می‌توانی لغو کنی.",
+          "ipa": "/kənˈfɜːrm/",
+          "tip": "همیشه پیام روی صفحه را قبل از فشار دادن Confirm بخوانید.",
+          "keyWords": [
+            "confirm",
+            "cancel"
+          ]
+        },
+        {
+          "speaker": "Helper",
+          "english": "And of course, I'll shield the keypad while entering my PIN.",
+          "persian": "و البته هنگام وارد کردن رمز روی صفحه‌کلید را می‌پوشانم.",
+          "ipa": "/ʃiːld ðə ˈkiːpæd/",
+          "tip": "«shield» یعنی پوشاندن و محافظت کردن از دید بقیه.",
+          "keyWords": [
+            "shield",
+            "keypad",
+            "PIN"
+          ]
+        },
+        {
+          "speaker": "Local",
+          "english": "Smart habit! Remember to take your card first—some machines return it last.",
+          "persian": "عادت هوشمندانه‌ای است! یادت باشه اول کارتت را برداری.",
+          "ipa": "/fɜːrst/",
+          "tip": "بعضی خودپردازها قبل از دادن پول، کارت را خارج می‌کنند.",
+          "keyWords": [
+            "take your card"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_banking_and_money_budgeting_tips",
+      "title": "Simple budgeting tips",
+      "titlePersian": "نکات ساده و عملی برای بودجه‌بندی ماهانه",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Banking & Money",
+      "descriptionPersian": "مدیریت هزینه‌های ثابت، پس‌انداز خودکار و جلوگیری از خریدهای هیجانی.",
+      "culturalTipPersian": "قانون معروف «50/30/20» پیشنهاد می‌کند: ۵۰٪ نیازها، ۳۰٪ خواسته‌ها و ۲۰٪ پس‌انداز.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Budgeting isn't about saying no to everything you enjoy.",
+          "persian": "بودجه‌بندی به معنی نه گفتن به همه چیزهایی که دوست دارید نیست.",
+          "ipa": "/ˈbʌdʒətɪŋ/",
+          "tip": "در «budget» حرف «d» خوانده نمی‌شود.",
+          "keyWords": [
+            "Budgeting"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It's simply giving every dollar a clear job before the month starts.",
+          "persian": "صرفاً به معنای تعیین نقش مشخص برای هر دلار قبل از شروع ماه است.",
+          "ipa": "/klɪr dʒɑːb/",
+          "tip": "نگاه مثبت به بودجه باعث می‌شود به آن پایبند بمانید.",
+          "keyWords": [
+            "clear job"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Start by listing fixed expenses like rent, transport, and phone bills.",
+          "persian": "با نوشتن هزینه‌های ثابت مثل اجاره، حمل‌ونقل و قبض تلفن شروع کنید.",
+          "ipa": "/fɪkst ɪkˈspɛnsɪz/",
+          "tip": "«fixed expenses» مخارجی هستند که هر ماه مبلغ مشخص دارند.",
+          "keyWords": [
+            "fixed expenses"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Then automate a small savings transfer right on payday.",
+          "persian": "بعدش درست روز حقوق یک انتقال پس‌انداز کوچک را خودکار کنید.",
+          "ipa": "/ˈɔːtəˌmeɪt ˈpeɪdeɪ/",
+          "tip": "«payday» روز واریز حقوق است.",
+          "keyWords": [
+            "automate",
+            "payday"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That way you save first instead of hoping something is left over.",
+          "persian": "این‌طوری اول پس‌انداز می‌کنید، نه اینکه منتظر بمانید چیزی ته ماه بماند.",
+          "ipa": "/lɛft ˈoʊvər/",
+          "tip": "«left over» یعنی باقی‌مانده در انتهای دوره.",
+          "keyWords": [
+            "left over"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Watch out for silent subscriptions you no longer use.",
+          "persian": "مراقب اشتراک‌های بی‌صدای ماهیانه باشید که دیگر استفاده نمی‌کنید.",
+          "ipa": "/səbˈskrɪpʃənz/",
+          "tip": "«subscriptions» شامل اپلیکیشن‌ها، سرویس‌های فیلم و باشگاه است.",
+          "keyWords": [
+            "subscriptions"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "For bigger purchases, try the twenty-four-hour rule before buying.",
+          "persian": "برای خریدهای بزرگ‌تر، قانون بیست‌وچهار ساعت صبر را قبل از خرید امتحان کنید.",
+          "ipa": "/ˈpɜːrtʃəsɪz/",
+          "tip": "این ترفند ساده جلوی خریدهای احساسی را می‌گیرد.",
+          "keyWords": [
+            "purchases"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Reviewing your spending for ten minutes every Sunday keeps stress low.",
+          "persian": "ده دقیقه بررسی مخارج هر یکشنبه استرس مالی را پایین نگه می‌دارد.",
+          "ipa": "/ˈspɛndɪŋ/",
+          "tip": "یک عادت کوتاه هفتگی بسیار مؤثرتر از بررسی سالانه است.",
+          "keyWords": [
+            "spending"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_banking_and_money_banking_phrases",
+      "title": "Useful banking phrases",
+      "titlePersian": "عبارات پرکاربرد بانکی و پرداخت",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Banking & Money",
+      "descriptionPersian": "جملات رایج برای پرداخت، انتقال وجه، بررسی صورت‌حساب و مسدود کردن کارت گمشده.",
+      "culturalTipPersian": "در مکالمه روزمره برای «انتقال پول» هم «transfer money» و هم «wire money» (حواله بزرگ/بین‌المللی) به کار می‌روند.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "I'd like to check my current balance, please.",
+          "persian": "می‌خواهم موجودی فعلی حسابم را بررسی کنم، لطفاً.",
+          "ipa": "/ˈbæləns/",
+          "tip": "«balance» اینجا یعنی موجودی باقی‌مانده حساب.",
+          "keyWords": [
+            "balance"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "How do I set up a direct debit?",
+          "persian": "چطور یک برداشت خودکار دوره‌ای تنظیم کنم؟",
+          "ipa": "/daɪˈrɛkt ˈdɛbɪt/",
+          "tip": "«direct debit» پرداخت خودکار قبض‌های ماهانه است.",
+          "keyWords": [
+            "direct debit"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Could you freeze my card right away? I misplaced it.",
+          "persian": "ممکن است کارتم را فوراً مسدود کنید؟ جابه‌جا گذاشتمش.",
+          "ipa": "/friːz maɪ kɑːrd/",
+          "tip": "«freeze» یعنی مسدودسازی موقت تا پیدا شدن کارت.",
+          "keyWords": [
+            "freeze my card",
+            "misplaced"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "What's the exchange rate for euros today?",
+          "persian": "نرخ تبدیل یورو امروز چقدر است؟",
+          "ipa": "/ˈjʊroʊz/",
+          "tip": "قبل از تبدیل پول همیشه نرخ و کارمزد را با هم مقایسه کنید.",
+          "keyWords": [
+            "exchange rate"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Is there a daily withdrawal limit on this account?",
+          "persian": "آیا محدودیت برداشت روزانه روی این حساب هست؟",
+          "ipa": "/wɪðˈdrɔːəl ˈlɪmɪt/",
+          "tip": "معمولاً سقف روزانه برای امنیت بیشتر تنظیم می‌شود.",
+          "keyWords": [
+            "withdrawal limit"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "I didn't recognize this charge on my statement.",
+          "persian": "این کسر مبلغ در صورت‌حسابم برایم آشنا نیست.",
+          "ipa": "/ˈsteɪtmənt/",
+          "tip": "«statement» صورت‌حساب ریز تراکنش‌ها است.",
+          "keyWords": [
+            "recognize",
+            "statement"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Can I tap to pay with my phone here?",
+          "persian": "آیا اینجا می‌توانم با نزدیک کردن گوشی پرداخت کنم؟",
+          "ipa": "/tæp tə peɪ/",
+          "tip": "«tap to pay» پرداخت سریع بدون تماس است.",
+          "keyWords": [
+            "tap to pay"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "I'll send you my share by bank transfer tonight.",
+          "persian": "سهم خودم را امشب با انتقال بانکی برایت می‌فرستم.",
+          "ipa": "/bæŋk ˈtrænsfɜːr/",
+          "tip": "«my share» یعنی سهم من از صورت‌حساب.",
+          "keyWords": [
+            "share",
+            "bank transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_banking_and_money_a_payment_problem",
+      "title": "Resolving a payment problem",
+      "titlePersian": "حل مشکل پرداخت یا تراکنش ناموفق",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Banking & Money",
+      "descriptionPersian": "تماس با پشتیبانی بانک درباره کسر تکراری مبلغ یا تراکنش معوق (pending).",
+      "culturalTipPersian": "تراکنش «pending» یعنی هنوز نهایی نشده و گاهی به‌صورت خودکار طی ۲ تا ۳ روز کاری به حساب برمی‌گردد.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "Hi, I noticed I was charged twice for the same grocery order yesterday.",
+          "persian": "سلام، متوجه شدم برای یک سفارش خواربار دیروز دو بار از حسابم کسر شده.",
+          "ipa": "/tʃɑːdʒd twaɪs/",
+          "tip": "«charged twice» یعنی دو بار کسر مبلغ تکراری.",
+          "keyWords": [
+            "charged twice"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I'm sorry for the worry. Let me pull up your recent transactions.",
+          "persian": "بابت نگرانی متأسفم. اجازه بدهید تراکنش‌های اخیرتان را ببینم.",
+          "ipa": "/trænˈzækʃənz/",
+          "tip": "در «transactions» تکیه اصلی روی هجای دوم است.",
+          "keyWords": [
+            "transactions"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Thank you—both amounts are thirty-eight pounds.",
+          "persian": "ممنون؛ هر دو مبلغ سی‌وهشت پوند است.",
+          "ipa": "/əˈmaʊnts/",
+          "tip": "اعلام مبلغ دقیق پیدا کردن تراکنش را سریع می‌کند.",
+          "keyWords": [
+            "amounts"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I can see one is completed and the other is still showing as pending.",
+          "persian": "می‌بینم یکی تکمیل شده و دومی هنوز در حالت معوق است.",
+          "ipa": "/ˈpɛndɪŋ/",
+          "tip": "«pending» یعنی در حال بررسی و نهایی‌نشده.",
+          "keyWords": [
+            "completed",
+            "pending"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Oh good! Will the pending one drop off automatically?",
+          "persian": "اوه خوبه! آیا آن مورد معوق به‌طور خودکار حذف می‌شود؟",
+          "ipa": "/drɒp ɒf/",
+          "tip": "«drop off» اینجا یعنی برگشت خوردن خودکار از صورت‌حساب.",
+          "keyWords": [
+            "drop off"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Yes, usually within three working days, without any action needed from you.",
+          "persian": "بله، معمولاً طی سه روز کاری بدون نیاز به هیچ کاری از سمت شما.",
+          "ipa": "/ˌɔːtəˈmætɪkli/",
+          "tip": "با نگهداری رسید، اگر برنگشت سریع‌تر پیگیری می‌شود.",
+          "keyWords": [
+            "working days"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "And if it still posts by Friday, should I call back and dispute it?",
+          "persian": "و اگر تا جمعه هنوز ثبت نهایی شد، دوباره تماس بگیرم و اعتراض ثبت کنم؟",
+          "ipa": "/dɪˈspjuːt ɪt/",
+          "tip": "«dispute a charge» یعنی ثبت اعتراض رسمی به یک برداشت.",
+          "keyWords": [
+            "dispute"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Exactly. I've left a note on your account with this reference number.",
+          "persian": "دقیقاً. یک یادداشت با این شماره پیگیری روی حسابتان ثبت کردم.",
+          "ipa": "/ˈrɛfərəns ˈnʌmbə/",
+          "tip": "همیشه شماره پیگیری (reference number) را یادداشت کنید.",
+          "keyWords": [
+            "reference number"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_technology_and_apps_setting_up_a_phone",
+      "title": "Setting up a new phone",
+      "titlePersian": "راه‌اندازی و انتقال اطلاعات به گوشی جدید",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Technology & Apps",
+      "descriptionPersian": "مراحل بکاپ‌گیری، انتقال عکس‌ها و مخاطبین، ورود به حساب ابری و فعال کردن قفل اثر انگشت.",
+      "culturalTipPersian": "قبل از ریست کردن گوشی قدیمی، حتماً مطمئن شوید پیام‌رسان‌ها و احراز هویت دومرحله‌ای روی گوشی جدید فعال شده‌اند.",
+      "lines": [
+        {
+          "speaker": "User",
+          "english": "My new phone finally arrived, though setting it up feels overwhelming!",
+          "persian": "گوشی جدیدم بالاخره رسید، ولی راه‌اندازیش کمی سخت به نظر می‌رسه!",
+          "ipa": "/ˌoʊvərˈwɛlmɪŋ/",
+          "tip": "«overwhelming» یعنی بیش از حد زیاد و گیج‌کننده.",
+          "keyWords": [
+            "overwhelming"
+          ]
+        },
+        {
+          "speaker": "Friend",
+          "english": "It's super easy now—just place your old phone right next to it.",
+          "persian": "الان خیلی راحته؛ فقط گوشی قدیمیت را درست کنارش بگذار.",
+          "ipa": "/raɪt nɛkst tuː/",
+          "tip": "گوشی‌های جدید به‌صورت بی‌سیم اطلاعات را مستقیم منتقل می‌کنند.",
+          "keyWords": [
+            "old phone"
+          ]
+        },
+        {
+          "speaker": "User",
+          "english": "Really? Does it transfer my photos and contacts automatically?",
+          "persian": "واقعاً؟ عکس‌ها و مخاطبینم را خودکار منتقل می‌کند؟",
+          "ipa": "/ˈtrænsfɜːr ˈkɑːntækts/",
+          "tip": "«transfer» به عنوان فعل تکیه دوم دارد.",
+          "keyWords": [
+            "transfer",
+            "contacts"
+          ]
+        },
+        {
+          "speaker": "Friend",
+          "english": "Yes, as long as both phones are on Wi-Fi and above fifty percent battery.",
+          "persian": "بله، به شرطی که هر دو روی وای‌فای باشند و باتریشان بالای پنجاه درصد باشد.",
+          "ipa": "/ˈbætəri/",
+          "tip": "در گفتار سریع «battery» دو هجایی /ˈbæt.ri/ شنیده می‌شود.",
+          "keyWords": [
+            "battery"
+          ]
+        },
+        {
+          "speaker": "User",
+          "english": "What about my apps and banking login?",
+          "persian": "تکلیف اپلیکیشن‌ها و ورود به بانک چی می‌شه؟",
+          "ipa": "/ˈbæŋkɪŋ ˈlɔːɡɪn/",
+          "tip": "اپلیکیشن‌های بانکی به دلایل امنیتی همیشه ورود دستی دوباره می‌خواهند.",
+          "keyWords": [
+            "banking login"
+          ]
+        },
+        {
+          "speaker": "Friend",
+          "english": "The apps download automatically, though you'll sign back into your bank.",
+          "persian": "اپ‌ها خودکار دانلود می‌شن، ولی باید دوباره توی بانکت وارد بشی.",
+          "ipa": "/saɪn bæk ɪn/",
+          "tip": "«sign back in» یعنی ورود مجدد به حساب.",
+          "keyWords": [
+            "sign back in"
+          ]
+        },
+        {
+          "speaker": "User",
+          "english": "Good reminder! I'll also turn on face unlock and cloud backup.",
+          "persian": "یادآوری خوبی بود! قفل چهره و بکاپ ابری را هم روشن می‌کنم.",
+          "ipa": "/klaʊd ˈbækʌp/",
+          "tip": "«cloud backup» نسخه پشتیبان آنلاین از اطلاعات گوشی است.",
+          "keyWords": [
+            "face unlock",
+            "cloud backup"
+          ]
+        },
+        {
+          "speaker": "Friend",
+          "english": "And wait to erase the old phone until you've checked everything twice!",
+          "persian": "و تا وقتی همه‌چیز را دو بار چک نکردی، گوشی قدیمی را پاک نکن!",
+          "ipa": "/ɪˈreɪs/",
+          "tip": "«erase» یعنی پاکسازی کامل اطلاعات.",
+          "keyWords": [
+            "erase",
+            "twice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_technology_and_apps_fixing_the_wifi",
+      "title": "Fixing the Wi-Fi connection",
+      "titlePersian": "عیب‌یابی و رفع مشکل قطع وای‌فای",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Technology & Apps",
+      "descriptionPersian": "مراحل ساده رفع قطعی اینترنت: ریستارت مودم، بررسی چراغ‌ها و تست دستگاه دیگر.",
+      "culturalTipPersian": "در پشتیبانی فنی به خاموش و روشن کردن دوباره مودم «power cycling» یا «restarting the router» می‌گویند.",
+      "lines": [
+        {
+          "speaker": "Roommate A",
+          "english": "Hey, is the Wi-Fi working on your laptop? Mine keeps dropping.",
+          "persian": "سلام، وای‌فای روی لپ‌تاپ تو کار می‌کنه؟ مال من مدام قطع می‌شه.",
+          "ipa": "/kiːps ˈdrɑːpɪŋ/",
+          "tip": "«drop» برای قطع شدن ناگهانی اینترنت یا تماس به کار می‌رود.",
+          "keyWords": [
+            "dropping"
+          ]
+        },
+        {
+          "speaker": "Roommate B",
+          "english": "No, my phone says 'connected without internet' too.",
+          "persian": "نه، گوشی من هم می‌گه «متصل بدون اینترنت».",
+          "ipa": "/kəˈnɛktəd wɪˈðaʊt/",
+          "tip": "این پیام یعنی ارتباط با مودم هست اما اینترنت بیرون قطع است.",
+          "keyWords": [
+            "connected without internet"
+          ]
+        },
+        {
+          "speaker": "Roommate A",
+          "english": "Let's check the router—is the globe light flashing orange?",
+          "persian": "بیا مودم را ببینیم؛ چراغ کره زمین نارنجی چشمک می‌زنه؟",
+          "ipa": "/ˈflæʃɪŋ ˈɔːrɪndʒ/",
+          "tip": "چراغ چشمک‌زن نارنجی یا قرمز معمولاً نشانه قطع خط از سمت ارائه‌دهنده است.",
+          "keyWords": [
+            "router",
+            "flashing"
+          ]
+        },
+        {
+          "speaker": "Roommate B",
+          "english": "Yep. I'll unplug it for thirty seconds and plug it back in.",
+          "persian": "آره. سی ثانیه از برق می‌کشمش و دوباره وصل می‌کنم.",
+          "ipa": "/ʌnˈplʌɡ ɪt/",
+          "tip": "تخلیه کامل خازن‌های مودم نیاز به حدود ۳۰ ثانیه قطع برق دارد.",
+          "keyWords": [
+            "unplug"
+          ]
+        },
+        {
+          "speaker": "Roommate A",
+          "english": "Classic fix! Let's wait a minute for all the green lights to settle.",
+          "persian": "راه‌حل کلاسیک! یک دقیقه صبر کنیم تا همه چراغ‌های سبز ثابت بشن.",
+          "ipa": "/ˈklæsɪk fɪks/",
+          "tip": "«settle» یعنی ثابت شدن وضعیت چراغ‌ها.",
+          "keyWords": [
+            "Classic fix"
+          ]
+        },
+        {
+          "speaker": "Roommate B",
+          "english": "Hey, the internet light just turned solid green!",
+          "persian": "هی، چراغ اینترنت الان سبز ثابت شد!",
+          "ipa": "/ˈsɑːlɪd ɡriːn/",
+          "tip": "«solid green» یعنی سبز ثابت بدون چشمک.",
+          "keyWords": [
+            "solid green"
+          ]
+        },
+        {
+          "speaker": "Roommate A",
+          "english": "Reloading the page... yes, we're back online and it's fast!",
+          "persian": "دارم صفحه را ریلود می‌کنم... آره، دوباره آنلاین شدیم و سرعتش عالیه!",
+          "ipa": "/bæk ˌɑːnˈlaɪn/",
+          "tip": "«back online» اصطلاح رایج بعد از وصل شدن مجدد اینترنت است.",
+          "keyWords": [
+            "back online"
+          ]
+        },
+        {
+          "speaker": "Roommate B",
+          "english": "Nice! That just saved us a forty-minute call to tech support.",
+          "persian": "عالی! همین الان از یک تماس چهل‌دقیقه‌ای با پشتیبانی نجاتمون داد.",
+          "ipa": "/tɛk səˈpɔːrt/",
+          "tip": "بیش از نیمی از مشکلات خانگی با ریستارت ساده مودم حل می‌شوند.",
+          "keyWords": [
+            "tech support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_technology_and_apps_staying_safe_online",
+      "title": "Staying safe online",
+      "titlePersian": "امنیت آنلاین و محافظت از حساب‌های کاربری",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Technology & Apps",
+      "descriptionPersian": "نکات ضروری امنیت سایبری: رمز قوی، تشخیص پیام‌های فیشینگ و احراز هویت دومرحله‌ای.",
+      "culturalTipPersian": "هرگز لینک‌های مشکوک پیامک بانکی را کلیک نکنید؛ همیشه مستقیم از اپلیکیشن رسمی بانک وارد شوید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Most online scams rely on creating panic so you click too fast.",
+          "persian": "بیشتر کلاهبرداری‌های آنلاین بر ایجاد ترس تکیه دارند تا سریع کلیک کنید.",
+          "ipa": "/skæmz ˈpænɪk/",
+          "tip": "«scam» یعنی کلاهبرداری یا فریب آنلاین.",
+          "keyWords": [
+            "scams",
+            "panic"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "If a message claims your account will close in an hour, pause first.",
+          "persian": "اگر پیامی ادعا کرد حسابتان تا یک ساعت دیگر بسته می‌شود، اول مکث کنید.",
+          "ipa": "/kleɪmz pɔːz/",
+          "tip": "فوریت ساختگی مهم‌ترین نشانه پیام‌های فیشینگ است.",
+          "keyWords": [
+            "claims",
+            "pause"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Check the sender's real address—often it has subtle spelling mistakes.",
+          "persian": "آدرس واقعی فرستنده را چک کنید؛ اغلب غلط املایی‌های ظریف دارد.",
+          "ipa": "/ˈsʌtəl ˈspɛlɪŋ/",
+          "tip": "در «subtle» حرف «b» کاملاً ساکت است.",
+          "keyWords": [
+            "sender",
+            "subtle"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Never reuse the same password across email, shopping, and banking.",
+          "persian": "هرگز یک رمز را همزمان برای ایمیل، خرید و بانک تکرار نکنید.",
+          "ipa": "/riːˈjuːz/",
+          "tip": "اگر یک سایت هک شود، بقیه حساب‌ها هم در خطر می‌افتند.",
+          "keyWords": [
+            "reuse",
+            "password"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "A password manager makes unique, long passwords effortless to remember.",
+          "persian": "یک مدیریت‌کننده رمز، ساخت و به خاطر سپردن رمزهای طولانی و یکتا را بی‌زحمت می‌کند.",
+          "ipa": "/juːˈniːk ˈɛfətləs/",
+          "tip": "«effortless» یعنی بدون تلاش و دردسر.",
+          "keyWords": [
+            "password manager",
+            "unique"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Switch on two-factor authentication for every important account.",
+          "persian": "احراز هویت دومرحله‌ای را برای تمام حساب‌های مهم روشن کنید.",
+          "ipa": "/ˌɔːθɛntɪˈkeɪʃən/",
+          "tip": "«two-factor authentication» لایه امنیتی دوم بعد از رمز است.",
+          "keyWords": [
+            "two-factor authentication"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Avoid logging into banking apps while connected to public Wi-Fi.",
+          "persian": "هنگام اتصال به وای‌فای عمومی از ورود به اپلیکیشن‌های بانکی پرهیز کنید.",
+          "ipa": "/ˈpʌblɪk waɪ faɪ/",
+          "tip": "شبکه‌های عمومی فرودگاه یا کافه امن نیستند.",
+          "keyWords": [
+            "public Wi-Fi"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Keeping software updated closes hidden holes before hackers find them.",
+          "persian": "به‌روز نگه داشتن نرم‌افزارها حفره‌های پنهان را قبل از سوءاستفاده می‌بندد.",
+          "ipa": "/ˈhɪdən həʊlz/",
+          "tip": "آپدیت‌های امنیتی معمولاً مهم‌ترین بخش هر به‌روزرسانی هستند.",
+          "keyWords": [
+            "updated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_technology_and_apps_an_app_i_use_daily",
+      "title": "An app I use every day",
+      "titlePersian": "توصیف اپلیکیشنی که هر روز استفاده می‌کنم",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Technology & Apps",
+      "descriptionPersian": "توضیح کوتاه قابلیت‌ها، رابط کاربری ساده و دلیل مفید بودن یک اپ در زندگی روزمره.",
+      "culturalTipPersian": "برای توصیف اپ‌ها از صفت‌های دقیق مثل «intuitive»، «clutter-free» و «offline-friendly» استفاده کنید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "One app I genuinely open every single day is my notes app.",
+          "persian": "یک اپلیکیشنی که واقعاً هر روز باز می‌کنم اپلیکیشن یادداشت‌برداری من است.",
+          "ipa": "/ˈdʒɛnjuənli/",
+          "tip": "«genuinely» یعنی واقعاً و صادقانه.",
+          "keyWords": [
+            "genuinely",
+            "notes app"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I love how clean and clutter-free the interface feels.",
+          "persian": "خیلی دوست دارم که رابط کاربری آن چقدر تمیز و بی‌شلوغی است.",
+          "ipa": "/ˈklʌtər friː ˈɪntərfeɪs/",
+          "tip": "«clutter-free» یعنی ساده و بدون عناصر اضافی.",
+          "keyWords": [
+            "clutter-free",
+            "interface"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I use it for grocery lists, quick ideas, and travel plans.",
+          "persian": "از آن برای لیست خرید، ایده‌های سریع و برنامه‌های سفر استفاده می‌کنم.",
+          "ipa": "/ˈɡroʊsəri lɪsts/",
+          "tip": "در «grocery» تکیه روی هجای اول است.",
+          "keyWords": [
+            "grocery lists"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "My favorite feature is offline access, especially on long flights.",
+          "persian": "ویژگی محبوبم دسترسی آفلاین است، مخصوصاً در پروازهای طولانی.",
+          "ipa": "/ˌɔːfˈlaɪn ˈæksɛs/",
+          "tip": "«offline access» یعنی کار کردن بدون اینترنت.",
+          "keyWords": [
+            "offline access"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "It also syncs instantly between my phone and my laptop.",
+          "persian": "همچنین به‌سرعت بین گوشی و لپ‌تاپم همگام‌سازی می‌شود.",
+          "ipa": "/sɪŋks ˈɪnstəntli/",
+          "tip": "«sync» کوتاه‌شده synchronize به معنای همگام شدن است.",
+          "keyWords": [
+            "syncs instantly"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Whenever a sentence pops into my head, I capture it in seconds.",
+          "persian": "هر وقت جمله‌ای به ذهنم می‌رسد، در چند ثانیه ثبتش می‌کنم.",
+          "ipa": "/pɑːps ˈkæptʃər/",
+          "tip": "«pop into my head» یعنی ناگهان به ذهن خطور کردن.",
+          "keyWords": [
+            "pops into my head"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Best of all, it doesn't spam me with noisy notifications.",
+          "persian": "از همه بهتر اینکه با نوتیفیکیشن‌های شلوغ اذیتم نمی‌کند.",
+          "ipa": "/ˌnoʊtəfəˈkeɪʃənz/",
+          "tip": "«noisy notifications» اعلان‌های مزاحم و زیاد است.",
+          "keyWords": [
+            "notifications"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "A simple tool you actually stick with beats a complicated one.",
+          "persian": "یک ابزار ساده که واقعاً با آن کار می‌کنی از یک ابزار پیچیده بهتر است.",
+          "ipa": "/ˈkɑːmpləˌkeɪtəd/",
+          "tip": "«stick with» یعنی ادامه دادن استفاده از چیزی.",
+          "keyWords": [
+            "stick with",
+            "complicated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_technology_and_apps_tech_support",
+      "title": "Calling tech support",
+      "titlePersian": "تماس با پشتیبانی فنی نرم‌افزار",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Technology & Apps",
+      "descriptionPersian": "شرح واضح خطای نرم‌افزار، بیان اقدام‌هایی که قبلاً امتحان کرده‌اید و اجرای راه‌حل مرحله‌به‌مرحله.",
+      "culturalTipPersian": "وقتی با پشتیبانی تماس می‌گیرید، بلافاصله بگویید چه پیامی می‌بینید و قبلاً چه کارهایی را امتحان کرده‌اید.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "Hi, my account keeps crashing every time I upload a PDF file.",
+          "persian": "سلام، حسابم هر وقت یک فایل PDF آپلود می‌کنم متوقف می‌شود.",
+          "ipa": "/ˈkræʃɪŋ/",
+          "tip": "«crash» یعنی بسته شدن ناگهانی برنامه.",
+          "keyWords": [
+            "crashing",
+            "upload"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Sorry about that! Which browser and device are you using?",
+          "persian": "بابت این مشکل متأسفم! از کدام مرورگر و دستگاه استفاده می‌کنید؟",
+          "ipa": "/ˈbraʊzər dɪˈvaɪs/",
+          "tip": "نام مرورگر و سیستم‌عامل اولین اطلاعات لازم برای عیب‌یابی است.",
+          "keyWords": [
+            "browser",
+            "device"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Chrome on a Mac laptop. I already tried refreshing and restarting.",
+          "persian": "کروم روی لپ‌تاپ مک. قبلاً رفرش و ریستارت را امتحان کرده‌ام.",
+          "ipa": "/rɪˈfrɛʃɪŋ/",
+          "tip": "بیان کارهای انجام‌شده از تکرار مراحل غیرضروری جلوگیری می‌کند.",
+          "keyWords": [
+            "refreshing",
+            "restarting"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Thanks for checking that. Does it show a specific error code?",
+          "persian": "ممنون که بررسی کردید. آیا کد خطای خاصی نشان می‌دهد؟",
+          "ipa": "/ˈɛrər koʊd/",
+          "tip": "کد خطا سریع‌ترین سرنخ برای پیدا کردن دلیل باگ است.",
+          "keyWords": [
+            "error code"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Yes, it says 'Upload timed out—error 504.'",
+          "persian": "بله، می‌نویسد «مهلت آپلود تمام شد — خطای ۵۰۴».",
+          "ipa": "/taɪmd aʊt/",
+          "tip": "«timed out» یعنی زمان پاسخ سرور به پایان رسیده.",
+          "keyWords": [
+            "timed out"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Got it—could you check the file size and try clearing your cache?",
+          "persian": "متوجه‌ام؛ می‌شود حجم فایل را چک کنید و کش مرورگر را پاک کنید؟",
+          "ipa": "/ˈklɪrɪŋ jʊr kæʃ/",
+          "tip": "«cache» مانند cash تلفظ می‌شود /kæʃ/.",
+          "keyWords": [
+            "file size",
+            "cache"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Oh, the file was 45 megabytes! Let me compress it and retry.",
+          "persian": "اوه، فایل ۴۵ مگابایت بود! بگذارید فشرده‌اش کنم و دوباره امتحان کنم.",
+          "ipa": "/kəmˈprɛs/",
+          "tip": "«compress» یعنی کاهش حجم فایل با فشرده‌سازی.",
+          "keyWords": [
+            "compress",
+            "retry"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Fingers crossed! Let me know if it goes through cleanly this time.",
+          "persian": "امیدوارم حل شود! خبرم بدهید اگر این بار به‌خوبی انجام شد.",
+          "ipa": "/ˈfɪŋɡərz krɔːst/",
+          "tip": "«Fingers crossed» اصطلاح صمیمی برای آرزوی موفقیت است.",
+          "keyWords": [
+            "Fingers crossed",
+            "goes through"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_technology_and_apps_how_to_set_up_an_account",
+      "title": "How to set up an online account",
+      "titlePersian": "آموزش ساخت و تنظیم حساب کاربری جدید",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Technology & Apps",
+      "descriptionPersian": "دنبال کردن مراحل واضح ثبت‌نام: ایمیل، تأیید لینک، رمز عبور و تنظیمات حریم خصوصی.",
+      "culturalTipPersian": "فعل‌های عبارتی «sign up» (ثبت‌نام اولیه) و «sign in / log in» (ورود به حساب ساخته‌شده) را با هم اشتباه نگیرید.",
+      "lines": [
+        {
+          "speaker": "Guide",
+          "english": "First, click the blue Sign Up button in the top-right corner.",
+          "persian": "ابتدا روی دکمه آبی ثبت‌نام در گوشه بالا سمت راست کلیک کنید.",
+          "ipa": "/tɑːp raɪt ˈkɔːrnər/",
+          "tip": "عبارت‌های جهت‌دار مثل «top-right» برای راهنمایی عالی‌اند.",
+          "keyWords": [
+            "Sign Up",
+            "top-right"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Enter your main email address and choose a strong password.",
+          "persian": "آدرس ایمیل اصلی خود را وارد کنید و یک رمز عبور قوی انتخاب کنید.",
+          "ipa": "/strɔːŋ ˈpæswɜːrd/",
+          "tip": "رمز قوی ترکیبی از حروف بزرگ، کوچک، عدد و علامت است.",
+          "keyWords": [
+            "email address",
+            "strong password"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Avoid using your birthday or simple words that are easy to guess.",
+          "persian": "از تاریخ تولد یا کلمات ساده که حدس زدنش آسان است استفاده نکنید.",
+          "ipa": "/ˈiːzi tə ɡɛs/",
+          "tip": "در «guess» حرف «u» تلفظ نمی‌شود.",
+          "keyWords": [
+            "guess"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Next, open your inbox and tap the verification link we sent.",
+          "persian": "سپس صندوق ایمیلتان را باز کنید و روی لینک تأییدی که فرستادیم بزنید.",
+          "ipa": "/ˌvɛrəfəˈkeɪʃən lɪŋk/",
+          "tip": "«verification» یعنی احراز و تأیید صحت ایمیل.",
+          "keyWords": [
+            "inbox",
+            "verification link"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "If you don't see it within a minute, glance at your spam folder.",
+          "persian": "اگر ظرف یک دقیقه ندیدیدش، یک نگاه به پوشه اسپم بیندازید.",
+          "ipa": "/ɡlæns spæm ˈfoʊldər/",
+          "tip": "گاهی ایمیل‌های تأیید اشتباهی وارد اسپم می‌شوند.",
+          "keyWords": [
+            "spam folder"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "After verifying, fill out your profile name and preferred language.",
+          "persian": "بعد از تأیید، نام پروفایل و زبان دلخواهتان را تکمیل کنید.",
+          "ipa": "/prɪˈfɜːrd ˈlæŋɡwɪdʒ/",
+          "tip": "«preferred» یعنی مورد ترجیح شما.",
+          "keyWords": [
+            "profile name",
+            "preferred language"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "Take a moment to review your privacy settings before posting.",
+          "persian": "قبل از انتشار مطلب، لحظه‌ای تنظیمات حریم خصوصی‌تان را بررسی کنید.",
+          "ipa": "/ˈpraɪvəsi ˈsɛtɪŋz/",
+          "tip": "تنظیم درست حریم خصوصی کنترل اطلاعات شما را حفظ می‌کند.",
+          "keyWords": [
+            "privacy settings"
+          ]
+        },
+        {
+          "speaker": "Guide",
+          "english": "That's it—your account is ready to use on any device!",
+          "persian": "همین؛ حساب شما آماده استفاده روی هر دستگاهی است!",
+          "ipa": "/ˈrɛdi tə juːz/",
+          "tip": "«That's it» پایان ساده و شفاف هر آموزش است.",
+          "keyWords": [
+            "ready to use"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_making_an_appointment",
+      "title": "Making an appointment by phone",
+      "titlePersian": "گرفتن نوبت تلفنی",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Phone Communication",
+      "descriptionPersian": "هماهنگی نوبت دندانسازی یا آرایشگاه از طریق تلفن، هجی کردن نام و تأیید ساعت.",
+      "culturalTipPersian": "در مکالمات تلفنی معمولاً با «Hi, I'm calling to...» هدف تماس را همان ابتدای صحبت اعلام می‌کنیم.",
+      "lines": [
+        {
+          "speaker": "Receptionist",
+          "english": "Bright Smile Dental, Lisa speaking. How may I help you?",
+          "persian": "کلینیک دندانپزشکی برایت اسمایل، لیزا صحبت می‌کند. چطور می‌توانم کمکتان کنم؟",
+          "ipa": "/ˈspiːkɪŋ/",
+          "tip": "در انگلیسی برای معرفی خود پشت تلفن می‌گویند «This is ...» یا «... speaking».",
+          "keyWords": [
+            "speaking"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Hi Lisa, I'm calling to schedule a routine teeth cleaning.",
+          "persian": "سلام لیزا، تماس گرفتم تا برای جرم‌گیری معمولی دندان نوبت بگیرم.",
+          "ipa": "/ˈskɛdʒuːl ruːˈtiːn/",
+          "tip": "«routine» یعنی دوره‌ای و معمولی.",
+          "keyWords": [
+            "schedule",
+            "cleaning"
+          ]
+        },
+        {
+          "speaker": "Receptionist",
+          "english": "Happy to help! Are mornings or afternoons better for you?",
+          "persian": "خوشحال می‌شوم کمک کنم! صبح‌ها برایتان بهتر است یا بعدازظهرها؟",
+          "ipa": "/ˌæftərˈnuːnz/",
+          "tip": "در «afternoons» تکیه روی هجای پایانی است.",
+          "keyWords": [
+            "mornings",
+            "afternoons"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Afternoons after three usually work best with my schedule.",
+          "persian": "بعدازظهرها بعد از ساعت سه معمولاً با برنامه‌ام بهتر جور درمی‌آید.",
+          "ipa": "/wɜːrk bɛst/",
+          "tip": "«work best» عبارتی طبیعی برای ترجیح زمانی است.",
+          "keyWords": [
+            "work best"
+          ]
+        },
+        {
+          "speaker": "Receptionist",
+          "english": "We have next Wednesday at three-forty-five open. Does that suit you?",
+          "persian": "چهارشنبه آینده ساعت ۳:۴۵ خالی داریم. برایتان مناسب است؟",
+          "ipa": "/dʌz ðæt suːt juː/",
+          "tip": "«suit you» جایگزین رسمی‌تر «work for you» است.",
+          "keyWords": [
+            "suit you"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Yes, that's perfect! My name is Reza Bayat.",
+          "persian": "بله، عالی است! اسم من رضا بیات است.",
+          "ipa": "/ˈpɜːrfɪkt/",
+          "tip": "بعد از گفتن نام، اگر غیرمعمول باشد آماده هجی کردن باشید.",
+          "keyWords": [
+            "perfect"
+          ]
+        },
+        {
+          "speaker": "Receptionist",
+          "english": "Could you spell your last name for me, just to be sure?",
+          "persian": "ممکن است نام خانوادگی‌تان را برای اطمینان برایم هجی کنید؟",
+          "ipa": "/spɛl jʊr læst neɪm/",
+          "tip": "در تلفن به جای «write» می‌گویند «spell».",
+          "keyWords": [
+            "spell"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Sure—B-A-Y-A-T. Thanks for booking me in!",
+          "persian": "حتماً؛ B-A-Y-A-T. ممنون که نوبتم را ثبت کردید!",
+          "ipa": "/ˈbʊkɪŋ miː ɪn/",
+          "tip": "«book me in» یعنی نوبتم را در سیستم ثبت کردن.",
+          "keyWords": [
+            "booking me in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_leaving_a_voicemail",
+      "title": "Leaving a clear voicemail",
+      "titlePersian": "گذاشتن پیام صوتی شفاف (Voicemail)",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Phone Communication",
+      "descriptionPersian": "ساختار حرفه‌ای پیام صوتی: نام، تاریخ، دلیل کوتاه تماس و تکرار آهسته شماره تلفن.",
+      "culturalTipPersian": "همیشه شماره تلفن خودتان را در پیام صوتی **دو بار** و با مکث کوتاه بین بخش‌ها بخوانید.",
+      "lines": [
+        {
+          "speaker": "Caller",
+          "english": "Hi David, this is Sara calling from Northside Studio.",
+          "persian": "سلام دیوید، سارا هستم از استودیو نورث‌ساید تماس می‌گیرم.",
+          "ipa": "/ðɪs ɪz ˈsærə ˈkɔːlɪŋ/",
+          "tip": "در تلفن هیچ‌وقت نگویید «I am Sara»، بلکه بگویید «This is Sara».",
+          "keyWords": [
+            "calling from"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "It's Tuesday afternoon around two-thirty.",
+          "persian": "امروز سه‌شنبه بعدازظهر حدود ساعت دو و نیم است.",
+          "ipa": "/əˈraʊnd tuː ˈθɜːrti/",
+          "tip": "ذکر زمان کمک می‌کند شنونده فوریت پیام را درک کند.",
+          "keyWords": [
+            "Tuesday afternoon"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I'm calling to double-check the start time for Thursday's workshop.",
+          "persian": "تماس گرفتم تا ساعت شروع کارگاه پنجشنبه را دوباره تأیید کنم.",
+          "ipa": "/ˈdʌbəl tʃɛk/",
+          "tip": "«double-check» یعنی بررسی مجدد برای اطمینان.",
+          "keyWords": [
+            "double-check",
+            "workshop"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "We originally set it for ten a.m., though the room moved to floor three.",
+          "persian": "قبلاً ساعت ده صبح هماهنگ کرده بودیم، اما سالن به طبقه سه منتقل شد.",
+          "ipa": "/əˈrɪdʒənəli/",
+          "tip": "«originally» یعنی در برنامه اولیه.",
+          "keyWords": [
+            "originally",
+            "moved"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Could you give me a quick ring back when you have a moment?",
+          "persian": "هر وقت فرصت داشتید ممکن است یک تماس کوتاه برگردانید؟",
+          "ipa": "/kwɪk rɪŋ bæk/",
+          "tip": "«ring back» یا «call back» یعنی دوباره تماس گرفتن.",
+          "keyWords": [
+            "ring back"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "My direct number is five-five-five, zero-one-four-eight.",
+          "persian": "شماره مستقیم من ۵۵۵، ۰۱۴۸ است.",
+          "ipa": "/daɪˈrɛkt ˈnʌmbər/",
+          "tip": "اعداد تلفن را به صورت گروهی ۳ یا ۴ رقمی با مکث بخوانید.",
+          "keyWords": [
+            "direct number"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Again, that's five-five-five, zero-one-four-eight, or feel free to email.",
+          "persian": "تکرار می‌کنم: ۵۵۵، ۰۱۴۸؛ یا راحت باشید ایمیل بزنید.",
+          "ipa": "/fiːl friː tə/",
+          "tip": "«feel free to» دعوتی نرم و غیرتحمیلی است.",
+          "keyWords": [
+            "feel free"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Thanks so much, David—speak to you soon!",
+          "persian": "خیلی ممنون دیوید؛ به‌زودی با هم صحبت می‌کنیم!",
+          "ipa": "/spiːk tə juː suːn/",
+          "tip": "پایان گرم و حرفه‌ای برای پیام صوتی کاری.",
+          "keyWords": [
+            "speak to you soon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_poor_signal_call",
+      "title": "Handling a poor signal call",
+      "titlePersian": "مدیریت تماس تلفنی با آنتن‌دهی ضعیف",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Phone Communication",
+      "descriptionPersian": "جملات کاربردی هنگام قطع و وصل شدن صدا، اکو یا نیاز به تکرار حرف در تماس.",
+      "culturalTipPersian": "عبارت «You're breaking up» دقیق‌ترین جمله برای گفتن اینکه صدای طرف مقابل قطع و وصل می‌شود.",
+      "lines": [
+        {
+          "speaker": "Caller A",
+          "english": "Hello? Hi Ben, can you hear me okay?",
+          "persian": "الو؟ سلام بن، صدای من را خوب می‌شنوی؟",
+          "ipa": "/hɪə miː əʊˈkeɪ/",
+          "tip": "در تماس ضعیف همیشه اول کیفیت صدا را تأیید کنید.",
+          "keyWords": [
+            "hear me"
+          ]
+        },
+        {
+          "speaker": "Caller B",
+          "english": "Barely—you're breaking up quite a bit on my end.",
+          "persian": "به‌زور؛ صدایت از طرف من حسابی قطع و وصل می‌شود.",
+          "ipa": "/ˈbɛəli ˈbreɪkɪŋ ʌp/",
+          "tip": "«breaking up» یعنی قطع و وصل شدن صدا به خاطر آنتن.",
+          "keyWords": [
+            "Barely",
+            "breaking up"
+          ]
+        },
+        {
+          "speaker": "Caller A",
+          "english": "Oh sorry, I just walked into the lift. Give me two seconds.",
+          "persian": "اوه ببخشید، الان وارد آسانسور شدم. دو ثانیه صبر کن.",
+          "ipa": "/wɔːkt ˈɪntuː ðə lɪft/",
+          "tip": "آسانسور و پارکینگ بیشترین افت سیگنال را دارند.",
+          "keyWords": [
+            "lift"
+          ]
+        },
+        {
+          "speaker": "Caller B",
+          "english": "No worries, I'll hang on until you step outside.",
+          "persian": "مشکلی نیست، صبر می‌کنم تا بیایی بیرون.",
+          "ipa": "/hæŋ ɒn/",
+          "tip": "«hang on» یعنی کمی پشت خط منتظر ماندن.",
+          "keyWords": [
+            "hang on"
+          ]
+        },
+        {
+          "speaker": "Caller A",
+          "english": "Okay, I'm outside now—is the line any clearer?",
+          "persian": "خب، الان بیرونم؛ خط شفاف‌تر شد؟",
+          "ipa": "/ˈɛni ˈklɪərə/",
+          "tip": "«the line» در تلفن به معنای ارتباط صوتی تماس است.",
+          "keyWords": [
+            "line",
+            "clearer"
+          ]
+        },
+        {
+          "speaker": "Caller B",
+          "english": "Much better! Though you cut out right before the address.",
+          "persian": "خیلی بهتر! البته درست قبل از آدرس صدایت قطع شد.",
+          "ipa": "/kʌt aʊt/",
+          "tip": "«cut out» یعنی لحظه‌ای کاملاً بی‌صدا شدن.",
+          "keyWords": [
+            "cut out"
+          ]
+        },
+        {
+          "speaker": "Caller A",
+          "english": "Let me text the address over too so nothing gets missed.",
+          "persian": "بگذار آدرس را پیامک هم بکنم تا چیزی از قلم نیفتد.",
+          "ipa": "/ɡɛts mɪst/",
+          "tip": "وقتی آنتن ضعیف است اطلاعات حساس را مکتوب بفرستید.",
+          "keyWords": [
+            "text the address"
+          ]
+        },
+        {
+          "speaker": "Caller B",
+          "english": "Brilliant idea. Got it—see you there in twenty minutes!",
+          "persian": "ایده عالی. رسید؛ بیست دقیقه دیگر آنجا می‌بینمت!",
+          "ipa": "/ˈbrɪljənt aɪˈdɪə/",
+          "tip": "تأیید دریافت پیام تماس را مطمئن می‌بندد.",
+          "keyWords": [
+            "Got it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_asking_for_a_call_back",
+      "title": "Asking for a call back",
+      "titlePersian": "درخواست تماس مجدد در محیط کاری",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Phone Communication",
+      "descriptionPersian": "پاسخ حرفه‌ای وقتی فرد مورد نظر در جلسه است و ثبت دقیق پیام برای تماس بعدی.",
+      "culturalTipPersian": "وقتی پیام کسی را می‌گیرید، در پایان حتماً نام و شماره تلفن او را برای اطمینان دوباره تکرار کنید.",
+      "lines": [
+        {
+          "speaker": "Assistant",
+          "english": "Good morning, Hargrove Partners. How can I direct your call?",
+          "persian": "صبح بخیر، شرکت هارگرو. تماس شما را به چه کسی وصل کنم؟",
+          "ipa": "/daɪˈrɛkt jɔː kɔːl/",
+          "tip": "«direct your call» عبارت حرفه‌ای منشی برای وصل کردن تماس است.",
+          "keyWords": [
+            "direct your call"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Hello, may I speak with Claire Dawson in Marketing, please?",
+          "persian": "سلام، ممکن است با کلر داسون در بخش بازاریابی صحبت کنم؟",
+          "ipa": "/spiːk wɪð/",
+          "tip": "استفاده از «May I speak with...» لحنی مودبانه و حرفه‌ای دارد.",
+          "keyWords": [
+            "speak with"
+          ]
+        },
+        {
+          "speaker": "Assistant",
+          "english": "I'm afraid she's stepped into a client meeting until three.",
+          "persian": "متأسفانه او تا ساعت سه در یک جلسه با مشتری است.",
+          "ipa": "/stɛpt ˈɪntuː/",
+          "tip": "«stepped into a meeting» عبارتی نرم‌تر از «is busy» است.",
+          "keyWords": [
+            "client meeting"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Oh I see. Could I ask her to give me a call back today?",
+          "persian": "اوه متوجه‌ام. می‌توانم خواهش کنم امروز با من تماس بگیرد؟",
+          "ipa": "/ɡɪv miː ə kɔːl bæk/",
+          "tip": "«give me a call back» رایج‌تر از «call me again» است.",
+          "keyWords": [
+            "call back"
+          ]
+        },
+        {
+          "speaker": "Assistant",
+          "english": "Of course. May I take your name and the best number to reach you?",
+          "persian": "حتماً. ممکن است نامتان و بهترین شماره تماس با شما را داشته باشم؟",
+          "ipa": "/bɛst ˈnʌmbə tə riːtʃ juː/",
+          "tip": "فعل «reach someone» یعنی با کسی تماس گرفتن و در دسترس بودنش.",
+          "keyWords": [
+            "reach you"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Yes, it's Ali Karim on 07700 900123 regarding the autumn brochure.",
+          "persian": "بله، علی کریم با شماره ۰۷۷۰۰ ۹۰۰۱۲۳ درباره بروشور پاییزی.",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "tip": "«regarding» مترادف رسمی‌تر «about» است.",
+          "keyWords": [
+            "regarding",
+            "brochure"
+          ]
+        },
+        {
+          "speaker": "Assistant",
+          "english": "Thank you. When is the best window for her to ring you back?",
+          "persian": "ممنون. بهترین بازه زمانی برای تماس برگشت چه ساعتی است؟",
+          "ipa": "/bɛst ˈwɪndəʊ/",
+          "tip": "«window» اینجا به معنای بازه زمانی آزاد است.",
+          "keyWords": [
+            "window"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Anytime between three-thirty and five works perfectly. Thank you!",
+          "persian": "هر زمانی بین سه و نیم تا پنج عالی است. ممنون!",
+          "ipa": "/ˈɛnitaɪm bɪˈtwiːn/",
+          "tip": "دادن بازه زمانی کار طرف مقابل را راحت می‌کند.",
+          "keyWords": [
+            "between"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_phone_etiquette_explained",
+      "title": "Good phone etiquette explained",
+      "titlePersian": "آداب حرفه‌ای مکالمه تلفنی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Phone Communication",
+      "descriptionPersian": "نکات طلایی برای مکالمه تلفنی مؤدبانه: لبخند در صدا، اجازه گرفتن برای انتظار و جمع‌بندی.",
+      "culturalTipPersian": "آیا می‌دانید لبخند زدن موقع صحبت تلفنی حتی بدون دوربین، لحن صدای شما را گرم‌تر و صمیمی‌تر می‌کند؟",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Great phone etiquette starts within the very first three seconds.",
+          "persian": "آداب خوب تلفنی از همان سه ثانیه اول شروع می‌شود.",
+          "ipa": "/ˈɛtəkət/",
+          "tip": "تکیه «etiquette» روی هجای اول است.",
+          "keyWords": [
+            "etiquette"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Answer warmly, state your name clearly, and offer your help.",
+          "persian": "با گرمی پاسخ بدهید، نامتان را روشن بگویید و پیشنهاد کمک بدهید.",
+          "ipa": "/ˈwɔːrmli/",
+          "tip": "شروع واضح باعث اعتماد فوری مخاطب می‌شود.",
+          "keyWords": [
+            "warmly",
+            "offer your help"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Always ask permission before putting someone on hold.",
+          "persian": "همیشه قبل از اینکه کسی را روی انتظار بگذارید اجازه بگیرید.",
+          "ipa": "/pʊtɪŋ ˈsʌmwʌn ɑːn hoʊld/",
+          "tip": "«on hold» یعنی پشت خط در حالت انتظار.",
+          "keyWords": [
+            "permission",
+            "on hold"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Even a simple 'May I hold for a moment?' shows real respect.",
+          "persian": "حتی یک جمله ساده مثل «ممکن است لحظه‌ای پشت خط بمانید؟» احترام واقعی نشان می‌دهد.",
+          "ipa": "/rɪˈspɛkt/",
+          "tip": "این کار حس کنترل و احترام به طرف مقابل می‌دهد.",
+          "keyWords": [
+            "respect"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Try not to eat, type loudly, or interrupt while listening.",
+          "persian": "سعی کنید هنگام گوش دادن غذا نخورید، بلند تایپ نکنید و وسط حرف نپرید.",
+          "ipa": "/ˌɪntəˈrʌpt/",
+          "tip": "صدای تایپ در تلفن خیلی بلندتر از واقعیت شنیده می‌شود.",
+          "keyWords": [
+            "interrupt"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Take quick notes so you never ask callers to repeat key facts.",
+          "persian": "یادداشت کوتاه بردارید تا مجبور نشوید اطلاعات مهم را دوباره بپرسید.",
+          "ipa": "/kiː fækts/",
+          "tip": "این کار زمان تماس را کوتاه و حرفه‌ای می‌کند.",
+          "keyWords": [
+            "key facts"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Before hanging up, summarize the next step and confirm the time.",
+          "persian": "قبل از قطع کردن، قدم بعدی را خلاصه کنید و زمان را تأیید نمایید.",
+          "ipa": "/ˈsʌməˌraɪz ˈhæŋɪŋ ʌp/",
+          "tip": "«hang up» یعنی قطع کردن تماس.",
+          "keyWords": [
+            "hanging up",
+            "summarize"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Wait a heartbeat after saying goodbye so the ending never feels rushed.",
+          "persian": "بعد از خداحافظی یک لحظه کوتاه مکث کنید تا پایان تماس عجولانه به نظر نرسد.",
+          "ipa": "/rʌʃt/",
+          "tip": "پایان آرام خاطره حرفه‌ای از شما باقی می‌گذارد.",
+          "keyWords": [
+            "rushed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_linking_sounds_on_the_phone",
+      "title": "Drill: Linking sounds on the phone",
+      "titlePersian": "تمرین تلفظ: پیوند صوتی در مکالمه تلفنی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Pronunciation",
+      "topic": "Phone Communication",
+      "descriptionPersian": "تمرین جملات کوتاه و سریع تلفنی که در گفتار طبیعی کاملاً به هم متصل می‌شوند.",
+      "culturalTipPersian": "در عبارت «Hold on a second» تمام کلمات بدون وقفه مانند یک کلمه واحد شنیده می‌شوند.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "english": "Hold on a second while I look it up.",
+          "persian": "یک لحظه پشت خط بمانید تا پیدایش کنم.",
+          "ipa": "/həʊld ɒn ə ˈsɛkənd/",
+          "tip": "«hold on a» به صورت یکپارچه /həʊldɒnə/ ادا می‌شود.",
+          "keyWords": [
+            "Hold on",
+            "look it up"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "I'll put you through to the front desk.",
+          "persian": "شما را به میز پذیرش وصل می‌کنم.",
+          "ipa": "/pʊt juː θruː/",
+          "tip": "«put someone through» یعنی وصل کردن تماس داخلی.",
+          "keyWords": [
+            "put you through"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Sorry about that—could you say it again?",
+          "persian": "ببخشید؛ می‌توانید دوباره بگویید؟",
+          "ipa": "/seɪ ɪt əˈɡɛn/",
+          "tip": "در «say it again» صدای نرم /j/ و /t/ پیوند می‌سازند.",
+          "keyWords": [
+            "say it again"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "I'll get back to you as soon as I can.",
+          "persian": "در اولین فرصت دوباره با شما تماس می‌گیرم.",
+          "ipa": "/ɡɛt bæk tə juː/",
+          "tip": "«get back to» یکی از پرکاربردترین افعال عبارتی است.",
+          "keyWords": [
+            "get back to"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Let me check if he's in at the moment.",
+          "persian": "بگذارید ببینم الان در دفتر هستند یا نه.",
+          "ipa": "/ɪf hiːz ɪn/",
+          "tip": "«is in» یعنی داخل محل کار یا در دسترس بودن.",
+          "keyWords": [
+            "at the moment"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Leave your name and number after the tone.",
+          "persian": "نام و شماره‌تان را بعد از صدای بوق بگذارید.",
+          "ipa": "/ˈɑːftə ðə təʊn/",
+          "tip": "در پیغام‌گیر بریتانیایی «after the tone» و آمریکایی «after the beep» رایج است.",
+          "keyWords": [
+            "after the tone"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Don't forget to hang up when you finish.",
+          "persian": "وقتی تمام شد یادتان نرود تلفن را قطع کنید.",
+          "ipa": "/hæŋ ʌp wɛn/",
+          "tip": "«hang up» متصل شبیه /hæŋʌp/ خوانده می‌شود.",
+          "keyWords": [
+            "hang up"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Thanks for calling in—have a lovely afternoon!",
+          "persian": "ممنون که تماس گرفتید؛ بعدازظهر خوبی داشته باشید!",
+          "ipa": "/ˈkɔːlɪŋ ɪn/",
+          "tip": "در «calling in» اتصال /ŋ/ به /ɪ/ نرم است.",
+          "keyWords": [
+            "calling in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_phone_phrases",
+      "title": "Everyday phone call phrases",
+      "titlePersian": "عبارات ضروری برای مکالمات تلفنی",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Phrases",
+      "topic": "Phone Communication",
+      "descriptionPersian": "فهرستی فشرده از جملات کلیدی برای شروع، انتظار، تکرار و پایان هر تماس تلفنی.",
+      "culturalTipPersian": "همیشه برای درخواست تکرار از جملات مودبانه مثل «Could you repeat that slowly?» استفاده کنید، نه فقط «What?».",
+      "lines": [
+        {
+          "speaker": "Caller",
+          "english": "Hi, could I speak to someone in customer service?",
+          "persian": "سلام، می‌توانم با یکی از بخش خدمات مشتریان صحبت کنم؟",
+          "ipa": "/ˈkʌstəmər ˈsɜːrvɪs/",
+          "tip": "برای تماس با شرکت‌ها عالی‌ترین جمله شروع است.",
+          "keyWords": [
+            "customer service"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I'm afraid you have the wrong number.",
+          "persian": "متأسفانه شماره را اشتباه گرفته‌اید.",
+          "ipa": "/rɔːŋ ˈnʌmbər/",
+          "tip": "در «wrong» حرف «w» خوانده نمی‌شود.",
+          "keyWords": [
+            "wrong number"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Could you hold the line for one minute, please?",
+          "persian": "ممکن است یک دقیقه پشت خط بمانید؟",
+          "ipa": "/hoʊld ðə laɪn/",
+          "tip": "«hold the line» عبارت استاندارد انتظار است.",
+          "keyWords": [
+            "hold the line"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Sorry, I didn't quite catch that last word.",
+          "persian": "ببخشید، آن کلمه آخر را دقیق متوجه نشدم.",
+          "ipa": "/kætʃ ðæt/",
+          "tip": "«catch» اینجا یعنی شنیدن و فهمیدن درست.",
+          "keyWords": [
+            "catch"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Would you mind speaking a little more slowly?",
+          "persian": "ممکن است کمی آرام‌تر صحبت کنید؟",
+          "ipa": "/ˈsloʊli/",
+          "tip": "بسیار مودبانه و کاربردی برای زبان‌آموزان.",
+          "keyWords": [
+            "more slowly"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I'll forward your message right away.",
+          "persian": "پیام شما را فوراً منتقل می‌کنم.",
+          "ipa": "/ˈfɔːrwərd/",
+          "tip": "«forward» یعنی ارسال یا انتقال پیام به فرد مربوطه.",
+          "keyWords": [
+            "forward"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "You're coming through loud and clear now.",
+          "persian": "الان صدایتان کاملاً بلند و واضح می‌آید.",
+          "ipa": "/laʊd ənd klɪr/",
+          "tip": "اصطلاح معروف برای تأیید کیفیت عالی صدا.",
+          "keyWords": [
+            "loud and clear"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Thanks for your time—I appreciate the quick call back!",
+          "persian": "ممنون از وقتتان؛ از تماس سریع برگشتتان قدردانم!",
+          "ipa": "/əˈpriːʃiˌeɪt/",
+          "tip": "پایان مثبت و مودبانه تماس.",
+          "keyWords": [
+            "quick call back"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_phone_communication_customer_service_call",
+      "title": "Calling customer service",
+      "titlePersian": "تماس با خدمات مشتریان برای پیگیری سفارش",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Phone Communication",
+      "descriptionPersian": "ارائه شماره سفارش، توضیح تأخیر در ارسال و دریافت کد تخفیف یا ارسال فوری.",
+      "culturalTipPersian": "قبل از تماس با پشتیبانی همیشه شماره سفارش (order number) را جلوی دستتان آماده بگذارید.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "english": "Thank you for calling SwiftHome Support. May I have your order number?",
+          "persian": "سپاس از تماس با پشتیبانی سویفت‌هوم. ممکن است شماره سفارشتان را بفرمایید؟",
+          "ipa": "/ˈɔːrdər ˈnʌmbər/",
+          "tip": "در «order number» تکیه اصلی روی order است.",
+          "keyWords": [
+            "order number"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Sure, it's S-H-4928. My parcel was supposed to arrive yesterday.",
+          "persian": "حتماً، SH4928. قرار بود بسته‌ام دیروز برسد.",
+          "ipa": "/səˈpoʊzd tə əˈraɪv/",
+          "tip": "«was supposed to» یعنی قرار بود اما انجام نشد.",
+          "keyWords": [
+            "supposed to arrive"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Let me check the courier update for you right now.",
+          "persian": "اجازه بدهید الان وضعیت پیک را برایتان بررسی کنم.",
+          "ipa": "/ˈkʊriər/",
+          "tip": "«courier» شرکت یا فرد ارسال‌کننده بسته است.",
+          "keyWords": [
+            "courier update"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "The tracking page hasn't moved since Monday morning.",
+          "persian": "صفحه رهگیری از دوشنبه صبح هیچ تغییری نکرده.",
+          "ipa": "/ˈtrækɪŋ peɪdʒ/",
+          "tip": "توضیح دقیق زمان آخرین تغییر پیگیری را سرعت می‌بخشد.",
+          "keyWords": [
+            "tracking page"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I see the delay at our sorting hub. I'm truly sorry about that.",
+          "persian": "تأخیر را در مرکز تفکیک می‌بینم. واقعاً بابتش متأسفم.",
+          "ipa": "/ˈsɔːrtɪŋ hʌb/",
+          "tip": "«sorting hub» انبار مرکزی دسته‌بندی بسته‌ها است.",
+          "keyWords": [
+            "sorting hub"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Do you have an updated delivery date? It's a birthday gift.",
+          "persian": "تاریخ تحویل جدیدی دارید؟ این یک هدیه تولد است.",
+          "ipa": "/dɪˈlɪvəri deɪt/",
+          "tip": "گفتن دلیل فوریت گاهی باعث ارتقای ارسال رایگان می‌شود.",
+          "keyWords": [
+            "delivery date",
+            "birthday gift"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I'll upgrade it to express delivery at no extra charge for tomorrow morning.",
+          "persian": "آن را رایگان به ارسال فوری برای فردا صبح ارتقا می‌دهم.",
+          "ipa": "/ɪkˈsprɛs dɪˈlɪvəri/",
+          "tip": "«at no extra charge» یعنی بدون هزینه اضافه.",
+          "keyWords": [
+            "express delivery",
+            "no extra charge"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "That really saves the day! Thank you so much for your help.",
+          "persian": "واقعاً کارم را نجات داد! خیلی ممنون از کمکتان.",
+          "ipa": "/seɪvz ðə deɪ/",
+          "tip": "«save the day» یعنی نجات دادن یک موقعیت در لحظه آخر.",
+          "keyWords": [
+            "saves the day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_a_rainy_afternoon",
+      "title": "A quiet rainy afternoon",
+      "titlePersian": "روایت یک بعدازظهر آرام و بارانی",
+      "level": "A2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Storytelling",
+      "descriptionPersian": "تمرین توصیف فضا، صداها، بوها و حس آرامش در یک داستان کوتاه روزمره.",
+      "culturalTipPersian": "در داستان‌گویی توصیف حواس (باران روی شیشه، بوی نان، چای داغ) جمله را زنده و شنیدنی می‌کند.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "english": "Last Sunday, dark clouds rolled in just after lunch.",
+          "persian": "یکشنبه گذشته، درست بعد از ناهار ابرهای تیره سر رسیدند.",
+          "ipa": "/rəʊld ɪn/",
+          "tip": "«roll in» برای آمدن تدریجی ابر یا مه خیلی تصویری است.",
+          "keyWords": [
+            "rolled in"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Within minutes, soft rain began tapping against my kitchen window.",
+          "persian": "ظرف چند دقیقه، باران نرم شروع به کوبیدن به پنجره آشپزخانه‌ام کرد.",
+          "ipa": "/ˈtæpɪŋ əˈɡɛnst/",
+          "tip": "«tapping» صدای آرام و ریتمیک باران را منتقل می‌کند.",
+          "keyWords": [
+            "tapping"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Instead of fighting the weather, I cancelled my errands and stayed in.",
+          "persian": "به‌جای غر زدن به هوا، کارهای بیرونم را لغو کردم و خانه ماندم.",
+          "ipa": "/steɪd ɪn/",
+          "tip": "«stay in» یعنی در خانه ماندن به جای بیرون رفتن.",
+          "keyWords": [
+            "stayed in"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "I put on a kettle, lit a vanilla candle, and opened an old novel.",
+          "persian": "کتری را گذاشتم، یک شمع وانیلی روشن کردم و یک رمان قدیمی باز کردم.",
+          "ipa": "/ˈkætəl ˈnɒvəl/",
+          "tip": "توصیف سه عمل کوتاه پشت سر هم ریتم دلنشینی می‌سازد.",
+          "keyWords": [
+            "kettle",
+            "novel"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "The street outside grew quiet except for an occasional splash of tyres.",
+          "persian": "خیابان بیرون آرام شد جز صدای گاه‌به‌گاه پاشیدن آب زیر لاستیک ماشین‌ها.",
+          "ipa": "/əˈkeɪʒənəl splæʃ/",
+          "tip": "«splash» کلمه صدای طبیعی برخورد با آب است.",
+          "keyWords": [
+            "splash"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Halfway through the chapter, my cat curled up tightly on the blanket.",
+          "persian": "وسط‌های فصل، گربه‌ام محکم روی پتو چمبره زد.",
+          "ipa": "/kɜːld ʌp ˈtaɪtli/",
+          "tip": "«curl up» یعنی جمع شدن گرم و راحت روی مبل یا پتو.",
+          "keyWords": [
+            "curled up",
+            "blanket"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Time seemed to stretch out in the most peaceful way possible.",
+          "persian": "زمان انگار به آرام‌ترین شکل ممکن کش آمد.",
+          "ipa": "/strɛtʃ aʊt ˈpiːsfəl/",
+          "tip": "«stretch out» حس کند شدن دلپذیر زمان را می‌رساند.",
+          "keyWords": [
+            "stretch out",
+            "peaceful"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Sometimes the best plans are the ones the rain quietly changes.",
+          "persian": "گاهی بهترین برنامه‌ها همان‌هایی هستند که باران آرام تغییرشان می‌دهد.",
+          "ipa": "/ˈkwaɪətli ˈtʃeɪndʒɪz/",
+          "tip": "جمله پایانی تأمل‌برانگیز داستان را به‌یادماندنی می‌کند.",
+          "keyWords": [
+            "quietly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_swapping_travel_stories",
+      "title": "Swapping travel stories",
+      "titlePersian": "تبادل خاطرات بامزه و عجیب سفر با دوستان",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Storytelling",
+      "descriptionPersian": "تعریف یک اتفاق غیرمنتظره در سفر و واکنش طبیعی شنونده به داستان.",
+      "culturalTipPersian": "وقتی دوستی داستان تعریف می‌کند، واکنش‌هایی مثل «No way!»، «What happened next?» و «You're kidding!» گفت‌وگو را زنده نگه می‌دارد.",
+      "lines": [
+        {
+          "speaker": "Maya",
+          "english": "Remind me to tell you what happened on the night train to Lisbon.",
+          "persian": "یادم بنداز برات تعریف کنم توی قطار شبانه لیسبون چه اتفاقی افتاد.",
+          "ipa": "/ˈrɪmaɪnd miː/",
+          "tip": "شروعی جذاب که کنجکاوی شنونده را فوراً برمی‌انگیزد.",
+          "keyWords": [
+            "night train"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Oh I'm all ears! Did you miss your stop?",
+          "persian": "اوه سراپا گوشم! ایستگاهتو رد کردی؟",
+          "ipa": "/ɔːl ɪrz/",
+          "tip": "«I'm all ears!» اصطلاح عالی برای مشتاق شنیدن بودن است.",
+          "keyWords": [
+            "all ears",
+            "miss your stop"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Close! I fell asleep and woke up in a totally silent carriage.",
+          "persian": "نزدیک بود! خوابم برد و توی یک واگن کاملاً ساکت بیدار شدم.",
+          "ipa": "/ˈkærɪdʒ/",
+          "tip": "«carriage» واگن قطار است.",
+          "keyWords": [
+            "fell asleep",
+            "carriage"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "No way! Where was everyone else?",
+          "persian": "شوخی می‌کنی! بقیه کجا بودند؟",
+          "ipa": "/noʊ weɪ/",
+          "tip": "«No way!» واکنش طبیعی و پرانرژی به اتفاق غیرمنتظره است.",
+          "keyWords": [
+            "No way"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "Turns out my half of the train had uncoupled for a different city!",
+          "persian": "معلوم شد نصف قطار ما جدا شده و به یک شهر دیگر می‌رفته!",
+          "ipa": "/tɜːrnz aʊt/",
+          "tip": "«Turns out...» یکی از پرکاربردترین عبارات داستان‌گویی است.",
+          "keyWords": [
+            "Turns out"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "You're kidding! What did you do next?",
+          "persian": "جدی می‌گی؟ بعدش چیکار کردی؟",
+          "ipa": "/ˈkɪdɪŋ/",
+          "tip": "پرسش کوتاه باعث ادامه طبیعی روایت می‌شود.",
+          "keyWords": [
+            "kidding"
+          ]
+        },
+        {
+          "speaker": "Maya",
+          "english": "The conductor laughed, made me espresso, and got me onto the next express.",
+          "persian": "مأمور قطار خندید، برام اسپرسو درست کرد و گذاشتم روی قطار سریع بعدی.",
+          "ipa": "/kənˈdʌktər/",
+          "tip": "«conductor» مأمور بررسی بلیط و راهنمای قطار است.",
+          "keyWords": [
+            "conductor",
+            "express"
+          ]
+        },
+        {
+          "speaker": "Sam",
+          "english": "Honestly, that's way better than a boring on-time ride!",
+          "persian": "راستش این خیلی جذاب‌تر از یک سفر خسته‌کننده سر وقته!",
+          "ipa": "/weɪ ˈbɛtər/",
+          "tip": "«way better» یعنی خیلی بهتر در گفتار روزمره.",
+          "keyWords": [
+            "way better"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_storytelling_idioms",
+      "title": "Essential storytelling idioms",
+      "titlePersian": "اصطلاحات طلایی برای داستان‌گویی جذاب",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Phrases",
+      "topic": "Storytelling",
+      "descriptionPersian": "عبارات پیوندی و اصطلاحاتی که نقل خاطرات را حرفه‌ای و هیجان‌انگیز می‌کنند.",
+      "culturalTipPersian": "با عبارت «Long story short» می‌توانید بخش‌های طولانی را کوتاه کنید و سریع سر اصل ماجرا بروید.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "Long story short, we arrived just before the gates closed.",
+          "persian": "خلاصه ماجرا، درست قبل از بسته شدن درها رسیدیم.",
+          "ipa": "/lɒŋ ˈstɔːri ʃɔːt/",
+          "tip": "بهترین عبارت برای جمع‌بندی سریع بخش‌های حاشیه‌ای.",
+          "keyWords": [
+            "Long story short"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Out of the blue, an old friend tapped me on the shoulder.",
+          "persian": "یکدفعه و بی‌خبر، یک دوست قدیمی زد روی شانه‌ام.",
+          "ipa": "/aʊt əv ðə bluː/",
+          "tip": "«out of the blue» یعنی کاملاً ناگهانی و غیرمنتظره.",
+          "keyWords": [
+            "Out of the blue"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "That was the moment everything clicked into place.",
+          "persian": "همان لحظه بود که همه‌چیز سر جای خودش نشست.",
+          "ipa": "/klɪkt ˈɪntuː pleɪs/",
+          "tip": "«click into place» یعنی ناگهان معما یا مسیر روشن شدن.",
+          "keyWords": [
+            "clicked into place"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Looking back, it was actually a blessing in disguise.",
+          "persian": "وقتی به عقب نگاه می‌کنم، در واقع یک نعمت پنهان بود.",
+          "ipa": "/ˈblɛsɪŋ ɪn dɪsˈɡaɪz/",
+          "tip": "«blessing in disguise» یعنی بدشانسی ظاهری که نتیجه‌اش خوب شد.",
+          "keyWords": [
+            "blessing in disguise"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "I kept everyone on the edge of their seats until the ending.",
+          "persian": "همه را تا لحظه آخر در اوج هیجان نگه داشتم.",
+          "ipa": "/ɛdʒ əv ðɛə siːts/",
+          "tip": "یعنی شنوندگان کاملاً مجذوب و منتظر ادامه داستان بودند.",
+          "keyWords": [
+            "edge of their seats"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "To make matters worse, my phone battery hit one percent.",
+          "persian": "برای بدتر شدن اوضاع، شارژ گوشیم رسید به یک درصد.",
+          "ipa": "/ˈmætəz wɜːs/",
+          "tip": "«To make matters worse» هیجان و طنز ماجرا را بالا می‌برد.",
+          "keyWords": [
+            "make matters worse"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Then, just when I was about to give up, luck turned around.",
+          "persian": "بعد، درست وقتی می‌خواستم ناامید بشم، شانس به من رو کرد.",
+          "ipa": "/ɡɪv ʌp tɜːnd əˈraʊnd/",
+          "tip": "تغییر ناگهانی نقطه اوج خوبی در داستان می‌سازد.",
+          "keyWords": [
+            "give up",
+            "turned around"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Moral of the story: always pack an extra charger!",
+          "persian": "نتیجه اخلاقی داستان: همیشه یک شارژر اضافه بردارید!",
+          "ipa": "/ˈmɒrəl əv ðə ˈstɔːri/",
+          "tip": "پایان شوخ‌طبعانه و به‌یادماندنی برای هر خاطره.",
+          "keyWords": [
+            "Moral of the story"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_telling_legends_around_a_campfire",
+      "title": "Telling legends around a campfire",
+      "titlePersian": "تعریف افسانه‌ها کنار آتش شبانه",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "Storytelling",
+      "descriptionPersian": "تمرین آهنگ داستان‌پردازی، مکث دراماتیک و واژگان توصیفی در یک افسانه کوتاه.",
+      "culturalTipPersian": "در داستان‌های قدیمی، کاهش سرعت خواندن و مکث قبل از کلمه پایانی حس رمزآلود بودن فضا را چند برابر می‌کند.",
+      "lines": [
+        {
+          "speaker": "Storyteller",
+          "english": "Centuries ago, travellers told tales of a lantern keeper on the cliffs.",
+          "persian": "قرن‌ها پیش، مسافران داستان فانوس‌بانی روی صخره‌ها را نقل می‌کردند.",
+          "ipa": "/ˈlæntən ˈkiːpə/",
+          "tip": "تلفظ «centuries» با سه هجای واضح است.",
+          "keyWords": [
+            "lantern keeper",
+            "cliffs"
+          ]
+        },
+        {
+          "speaker": "Storyteller",
+          "english": "Whenever thick fog swallowed the bay, his golden light cut through the night.",
+          "persian": "هر وقت مه غلیظ خلیج را می‌بلعید، نور طلایی او شب را می‌شکافت.",
+          "ipa": "/ˈswɒləʊd ðə beɪ/",
+          "tip": "استفاده از فعل تصویری «swallowed» لحن ادبی زیبایی می‌سازد.",
+          "keyWords": [
+            "swallowed",
+            "golden light"
+          ]
+        },
+        {
+          "speaker": "Storyteller",
+          "english": "Sailors swore the flame never flickered, even in roaring winter gales.",
+          "persian": "ملوانان قسم می‌خوردند شعله حتی در طوفان‌های غران زمستانی نمی‌لرزد.",
+          "ipa": "/ˈflɪkəd ɡeɪlz/",
+          "tip": "«flicker» لرزش نرم نور شمع یا شعله است.",
+          "keyWords": [
+            "flickered",
+            "gales"
+          ]
+        },
+        {
+          "speaker": "Storyteller",
+          "english": "One stormy night, a young fisherman drifted dangerously close to the rocks.",
+          "persian": "یک شب طوفانی، ماهیگیر جوانی خطرناک نزدیک صخره‌ها کشیده شد.",
+          "ipa": "/ˈdrɪftɪd ˈdeɪndʒərəsli/",
+          "tip": "«drift» یعنی آرام با موج جابه‌جا شدن.",
+          "keyWords": [
+            "drifted",
+            "rocks"
+          ]
+        },
+        {
+          "speaker": "Storyteller",
+          "english": "Suddenly he heard a soft bell ringing above the crash of the waves.",
+          "persian": "ناگهان صدای زنگ نرمی را بالای غرش موج‌ها شنید.",
+          "ipa": "/kræʃ əv ðə weɪvz/",
+          "tip": "«Suddenly» ریتم آرام را به لحظه پرتنش می‌رساند.",
+          "keyWords": [
+            "soft bell",
+            "waves"
+          ]
+        },
+        {
+          "speaker": "Storyteller",
+          "english": "Following that steady sound, he steered safely into the sheltered cove.",
+          "persian": "با دنبال کردن آن صدای ثابت، امن به داخل خلیجک پناه‌دار هدایت شد.",
+          "ipa": "/ˈʃɛltəd kəʊv/",
+          "tip": "«cove» خلیج کوچک و آرام کنار ساحل است.",
+          "keyWords": [
+            "steered",
+            "sheltered cove"
+          ]
+        },
+        {
+          "speaker": "Storyteller",
+          "english": "The next dawn, villagers found only a warm lantern resting on the stone.",
+          "persian": "سپیده‌دم بعد، روستاییان فقط یک فانوس گرم روی سنگ پیدا کردند.",
+          "ipa": "/dɔːn/",
+          "tip": "«dawn» لحظه طلوع و روشن شدن هوا است.",
+          "keyWords": [
+            "dawn",
+            "lantern"
+          ]
+        },
+        {
+          "speaker": "Storyteller",
+          "english": "To this day, locals say kindness leaves a light that never truly fades.",
+          "persian": "تا همین امروز، مردم محلی می‌گویند مهربانی نوری به جا می‌گذارد که هرگز خاموش نمی‌شود.",
+          "ipa": "/ˈtruːli feɪdz/",
+          "tip": "«fade» یعنی آرام آرام کم‌رنگ یا محو شدن.",
+          "keyWords": [
+            "never truly fades"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_linking_sounds_in_storytelling_drill",
+      "title": "Drill: Linking & rhythm in stories",
+      "titlePersian": "تمرین تلفظ: پیوند و ریتم در داستان‌گویی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Pronunciation",
+      "topic": "Storytelling",
+      "descriptionPersian": "تمرین خواندن پیوسته، مکث تنفسی درست و اتصال واژه‌های داستانی بدون بریدگی.",
+      "culturalTipPersian": "در انگلیسی به جای تکیه روی همه کلمات، فقط روی اسم‌ها و افعال اصلی تکیه بگذارید و بقیه را نرم عبور دهید.",
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "english": "Once upon a time, in a quiet little town...",
+          "persian": "روزی روزگاری، در یک شهر کوچک آرام...",
+          "ipa": "/wʌns əˈpɑːn ə taɪm/",
+          "tip": "شروع کلاسیک؛ «upon a» کاملاً متصل خوانده می‌شود.",
+          "keyWords": [
+            "Once upon a time"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "All of a sudden, the lights went out.",
+          "persian": "یهویی، همه چراغ‌ها خاموش شدند.",
+          "ipa": "/ɔːl əv ə ˈsʌdən/",
+          "tip": "«all of a» بسیار سبک و کوتاه /ˈɔːləvə/ ادا می‌شود.",
+          "keyWords": [
+            "All of a sudden"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "It turned out to be a simple misunderstanding.",
+          "persian": "معلوم شد فقط یک سوءتفاهم ساده بوده است.",
+          "ipa": "/ˌmɪsʌndərˈstændɪŋ/",
+          "tip": "«turned out to be» با مکث فقط بعد از be خوانده می‌شود.",
+          "keyWords": [
+            "turned out",
+            "misunderstanding"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "We laughed about it all the way home.",
+          "persian": "در تمام طول مسیر برگشت به خانه بهش خندیدیم.",
+          "ipa": "/læft əˈbaʊt ɪt/",
+          "tip": "در «laughed about» پایان /t/ به /ə/ متصل می‌شود.",
+          "keyWords": [
+            "laughed about"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "I had no idea what was waiting inside.",
+          "persian": "هیچ تصوری نداشتم چه چیزی آن داخل منتظر است.",
+          "ipa": "/noʊ aɪˈdɪə/",
+          "tip": "روی «waiting inside» تنش ملایم ایجاد کنید.",
+          "keyWords": [
+            "no idea"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "Half an hour later, the sun finally broke through.",
+          "persian": "نیم ساعت بعد، خورشید بالاخره از میان ابرها درآمد.",
+          "ipa": "/hæf ən ˈaʊər ˈleɪtər/",
+          "tip": "«half an hour» کاملاً یکپارچه خوانده می‌شود.",
+          "keyWords": [
+            "Half an hour",
+            "broke through"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "She picked up her coat and ran out into the rain.",
+          "persian": "کتش را برداشت و دوید توی باران.",
+          "ipa": "/pɪkt ʌp ræn aʊt/",
+          "tip": "در «ran out into» سه کلمه بدون وقفه وصل می‌شوند.",
+          "keyWords": [
+            "picked up",
+            "ran out"
+          ]
+        },
+        {
+          "speaker": "Narrator",
+          "english": "And that's how we ended up as best friends.",
+          "persian": "و این‌طوری شد که در نهایت بهترین دوست‌های هم شدیم.",
+          "ipa": "/ˈɛndɪd ʌp/",
+          "tip": "«end up» اصطلاح عالی برای نتیجه غیرمنتظره داستان است.",
+          "keyWords": [
+            "ended up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_how_to_build_a_great_story",
+      "title": "How to build a great story",
+      "titlePersian": "چطور یک داستان جذاب و منسجم بسازیم",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Storytelling",
+      "descriptionPersian": "آشنایی با ساختار طلایی داستان: شروع قلاب‌دار، کشمکش، نقطه اوج و پیام کوتاه.",
+      "culturalTipPersian": "قانون سه‌بخشی «Setup – Tension – Payoff» حتی یک خاطره ۳۰ ثانیه‌ای را شنیدنی و به‌یادماندنی می‌کند.",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "Every memorable story begins by dropping the listener straight into a scene.",
+          "persian": "هر داستان به‌یادماندنی با بردن مستقیم شنونده به داخل یک صحنه شروع می‌شود.",
+          "ipa": "/ˈmɛmərəbəl siːn/",
+          "tip": "به جای توضیح طولانی، مستقیم مکان و لحظه را بسازید.",
+          "keyWords": [
+            "memorable",
+            "scene"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Skip the long background and open with a question or surprise.",
+          "persian": "پیش‌زمینه طولانی را حذف کنید و با یک سؤال یا غافلگیری شروع کنید.",
+          "ipa": "/ˈbækɡraʊnd sərˈpraɪz/",
+          "tip": "شروع قوی توجه شنونده را در پنج ثانیه اول می‌گیرد.",
+          "keyWords": [
+            "background",
+            "surprise"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Next, introduce a clear obstacle—something that puts the plan at risk.",
+          "persian": "بعد، یک مانع واضح معرفی کنید؛ چیزی که برنامه را به خطر بیندازد.",
+          "ipa": "/ˈɑːbstəkəl/",
+          "tip": "«obstacle» یعنی مانع یا گره داستانی.",
+          "keyWords": [
+            "obstacle",
+            "at risk"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Without tension, even an exciting event sounds flat and forgettable.",
+          "persian": "بدون کشمکش، حتی یک اتفاق هیجان‌انگیز هم تخت و فراموش‌شدنی به نظر می‌رسد.",
+          "ipa": "/ˈtɛnʃən flæt/",
+          "tip": "«tension» همان حس انتظار و گره است.",
+          "keyWords": [
+            "tension",
+            "forgettable"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Use concrete verbs and one vivid sensory detail per moment.",
+          "persian": "از افعال ملموس و یک جزئیات حسی زنده در هر لحظه استفاده کنید.",
+          "ipa": "/ˈvɪvɪd ˈsɛnsəri/",
+          "tip": "«vivid» یعنی شفاف و تصویری در ذهن.",
+          "keyWords": [
+            "concrete verbs",
+            "vivid"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Vary your pace—speed up during action, slow down before the reveal.",
+          "persian": "سرعتتان را تغییر دهید؛ در اوج حرکت سریع‌تر و قبل از افشاگری آرام‌تر.",
+          "ipa": "/ˈvɛri jʊr peɪs/",
+          "tip": "بازی با ریتم صوتی داستان را حرفه‌ای می‌کند.",
+          "keyWords": [
+            "pace",
+            "reveal"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Deliver the turning point cleanly without spoiling it too early.",
+          "persian": "نقطه چرخش را شفاف بیان کنید بدون اینکه زودتر لو بدهید.",
+          "ipa": "/ˈtɜːrnɪŋ pɔɪnt/",
+          "tip": "«spoil» یعنی لو دادن پایان یا غافلگیری داستان.",
+          "keyWords": [
+            "turning point",
+            "spoiling"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "End with how the moment changed you—that's what audiences remember.",
+          "persian": "با این تمام کنید که آن لحظه چطور شما را تغییر داد؛ مخاطب همین را به یاد می‌سپارد.",
+          "ipa": "/ˈɔːdiənsəz/",
+          "tip": "پیوند عاطفی بهترین امضای پایانی داستان است.",
+          "keyWords": [
+            "audiences"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_storytelling_a_childhood_memory",
+      "title": "A favorite childhood memory",
+      "titlePersian": "تعریف یک خاطره شیرین کودکی",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "Storytelling",
+      "descriptionPersian": "بازگویی ساده و احساسی یک خاطره دوران کودکی با گذشته ساده و «used to».",
+      "culturalTipPersian": "ساختار «used to + verb» برای تعریف عادت‌های تکراری دوران کودکی کاملاً ضروری است.",
+      "lines": [
+        {
+          "speaker": "Speaker",
+          "english": "One of my happiest childhood memories is baking bread with my grandmother.",
+          "persian": "یکی از شادترین خاطرات کودکیم پختن نان با مادربزرگم است.",
+          "ipa": "/ˈhæpiɪst ˈmɛməriz/",
+          "tip": "در «memories» تکیه اصلی روی هجای اول است.",
+          "keyWords": [
+            "childhood memories"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Every Saturday morning, we used to wake up before the house was noisy.",
+          "persian": "هر شنبه صبح، قبل از اینکه خانه شلوغ شود بیدار می‌شدیم.",
+          "ipa": "/juːst tə/",
+          "tip": "تلفظ «used to» در گفتار روزمره /ˈjuːstə/ است.",
+          "keyWords": [
+            "used to"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "She let me stand on a wooden stool and dust flour across the table.",
+          "persian": "اجازه می‌داد روی یک چهارپایه چوبی بایستم و آرد روی میز بپاشم.",
+          "ipa": "/ˈwʊdən stuːl flaʊər/",
+          "tip": "«flour» دقیقاً هم‌صدای flower تلفظ می‌شود.",
+          "keyWords": [
+            "wooden stool",
+            "flour"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "My clothes always ended up whiter than the dough itself!",
+          "persian": "لباس‌هایم همیشه سفیدتر از خود خمیر می‌شد!",
+          "ipa": "/doʊ/",
+          "tip": "در «dough» حروف «gh» ساکت هستند: /doʊ/.",
+          "keyWords": [
+            "ended up",
+            "dough"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "While the oven warmed up, she told jokes and stories from her youth.",
+          "persian": "وقتی فر گرم می‌شد، لطیفه و داستان‌هایی از جوانی‌اش تعریف می‌کرد.",
+          "ipa": "/ˈʌvən juːθ/",
+          "tip": "«youth» یعنی دوران جوانی.",
+          "keyWords": [
+            "oven",
+            "youth"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Soon the whole hallway smelled of butter, cinnamon, and warmth.",
+          "persian": "به‌زودی کل راهرو بوی کره، دارچین و گرما می‌گرفت.",
+          "ipa": "/ˈsɪnəmən/",
+          "tip": "در «cinnamon» تکیه روی اول است.",
+          "keyWords": [
+            "hallway",
+            "cinnamon"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "We always tore off the first hot corner before anyone else came in.",
+          "persian": "همیشه اولین گوشه داغ را قبل از آمدن بقیه می‌کَندیم و می‌خوردیم.",
+          "ipa": "/tɔːr ɒf/",
+          "tip": "«tear off» یعنی تکه کردن با دست.",
+          "keyWords": [
+            "tore off"
+          ]
+        },
+        {
+          "speaker": "Speaker",
+          "english": "Even today, the smell of fresh bread takes me straight back there.",
+          "persian": "حتی امروز هم بوی نان تازه مرا مستقیم به همان روزها برمی‌گرداند.",
+          "ipa": "/streɪt bæk/",
+          "tip": "«take me back» یعنی یادآوری زنده خاطره گذشته.",
+          "keyWords": [
+            "fresh bread",
+            "straight back"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_pronunciation_linking_sounds",
+      "title": "Mastering linking sounds",
+      "titlePersian": "تسلط بر پیوند صداها در انگلیسی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Pronunciation",
+      "topic": "Pronunciation",
+      "descriptionPersian": "تمرین سه الگوی اصلی پیوند: صامت به صدادار، صدای /w/ و /j/ رابط، و /r/ متصل در بریتانیا.",
+      "culturalTipPersian": "زبان‌آموزان معمولاً هر کلمه را جدا می‌خوانند؛ یادگیری «linking» مهم‌ترین کلید روان‌خوانی و درک لیسنینگ است.",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "Turn off the tap after you wash up.",
+          "persian": "بعد از شست‌وشو شیر آب را ببند.",
+          "ipa": "/tɜːn ɒf ðə tæp ˈɑːftə/",
+          "tip": "«turn off» و «tap after» بدون هیچ مکثی به هم می‌چسبند.",
+          "keyWords": [
+            "Turn off",
+            "wash up"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Can I have an apple and an orange?",
+          "persian": "می‌توانم یک سیب و یک پرتقال داشته باشم؟",
+          "ipa": "/ən ˈæpəl ənd ən ˈɒrɪndʒ/",
+          "tip": "«an apple and an orange» زنجیره عالی صامت به صدادار است.",
+          "keyWords": [
+            "an apple",
+            "an orange"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Go on ahead—I'll catch up in a minute.",
+          "persian": "جلوتر برو؛ یک دقیقه دیگه می‌رسم بهت.",
+          "ipa": "/ɡəʊ ɒn əˈhɛd/",
+          "tip": "بین «go» و «on» یک صدای بسیار نرم /w/ شنیده می‌شود.",
+          "keyWords": [
+            "Go on",
+            "catch up"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "See you at eight outside the entrance.",
+          "persian": "ساعت هشت بیرون ورودی می‌بینمت.",
+          "ipa": "/siː juː ət eɪt/",
+          "tip": "در «you at» یک /w/ ظریف کلمات را روان متصل می‌کند.",
+          "keyWords": [
+            "See you at"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "We agreed to meet on April eighth.",
+          "persian": "توافق کردیم هشتم آوریل همدیگر را ببینیم.",
+          "ipa": "/wiː əˈɡriːd/",
+          "tip": "بین «we» و «agreed» یک صدای نرم /j/ می‌آید.",
+          "keyWords": [
+            "agreed"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Far away, near a quiet harbour wall.",
+          "persian": "خیلی دور، نزدیک دیوار آرام بندر.",
+          "ipa": "/fɑːr əˈweɪ nɪər ə/",
+          "tip": "در لهجه بریتانیایی صدای /r/ وقتی کلمه بعدی با صدادار شروع شود ظاهر می‌شود.",
+          "keyWords": [
+            "Far away",
+            "near a"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Pick it up and put it on the desk.",
+          "persian": "بردارش و بگذارش روی میز.",
+          "ipa": "/pɪk ɪt ʌp pʊt ɪt ɒn/",
+          "tip": "تمرین طلایی برای تسلط کامل بر اتصال افعال عبارتی.",
+          "keyWords": [
+            "Pick it up",
+            "put it on"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Practice linking slowly first, then let your voice flow naturally.",
+          "persian": "اول پیوند را آرام تمرین کن، بعد بگذار صدایت طبیعی جاری شود.",
+          "ipa": "/fləʊ ˈnætʃərəli/",
+          "tip": "سرعت پس از دقت به‌طور خودکار می‌آید.",
+          "keyWords": [
+            "flow naturally"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_pronunciation_ed_endings",
+      "title": "Pronouncing -ED endings cleanly",
+      "titlePersian": "تلفظ صحیح پسوند گذشته -ed (/t/، /d/، /ɪd/)",
+      "level": "A2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Pronunciation",
+      "topic": "Pronunciation",
+      "descriptionPersian": "یادگیری قانون ساده سه صدای پسوند -ed تا هرگز هجای اضافه تلفظ نکنید.",
+      "culturalTipPersian": "قانون طلایی: فقط بعد از صداهای /t/ و /d/ (مثل wanted، needed) یک هجای کامل /ɪd/ اضافه کنید!",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "I walked to the park and watched the birds.",
+          "persian": "تا پارک پیاده رفتم و پرنده‌ها را تماشا کردم.",
+          "ipa": "/wɔːkt wɑːtʃt/",
+          "tip": "بعد از صداهای بی‌واک مثل /k/ و /tʃ/، پسوند «-ed» صدای /t/ دارد.",
+          "keyWords": [
+            "walked",
+            "watched"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "She laughed, jumped up, and clapped her hands.",
+          "persian": "خندید، پرید بالا و دست زد.",
+          "ipa": "/læft dʒʌmpt klæpt/",
+          "tip": "همه این سه فعل با صدای بی‌صدای /t/ تمام می‌شوند.",
+          "keyWords": [
+            "laughed",
+            "jumped",
+            "clapped"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "He stopped at the bakery and picked up bread.",
+          "persian": "دم نانوایی ایستاد و نان خرید.",
+          "ipa": "/stɑːpt pɪkt/",
+          "tip": "مراقب باشید «stopped» یک هجایی خوانده می‌شود، نه دو هجایی!",
+          "keyWords": [
+            "stopped",
+            "picked"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "We played music and cleaned the living room.",
+          "persian": "موسیقی پخش کردیم و پذیرایی را تمیز کردیم.",
+          "ipa": "/pleɪd kliːnd/",
+          "tip": "بعد از صداهای واک‌دار مثل صدادارها و /n/، پسوند صدای /d/ نرم دارد.",
+          "keyWords": [
+            "played",
+            "cleaned"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "They lived nearby and loved the quiet street.",
+          "persian": "همان اطراف زندگی می‌کردند و عاشق خیابان آرامش بودند.",
+          "ipa": "/lɪvd lʌvd/",
+          "tip": "در «lived» و «loved» فقط یک /d/ آرام به آخر بچسبانید.",
+          "keyWords": [
+            "lived",
+            "loved"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "I opened the letter and smiled right away.",
+          "persian": "نامه را باز کردم و همان لحظه لبخند زدم.",
+          "ipa": "/ˈoʊpənd smaɪld/",
+          "tip": "تلفظ نرم /d/ بدون اضافه کردن هجا کلید زیبایی تلفظ است.",
+          "keyWords": [
+            "opened",
+            "smiled"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "We wanted a break and needed fresh air.",
+          "persian": "استراحت می‌خواستیم و به هوای تازه نیاز داشتیم.",
+          "ipa": "/ˈwɑːntɪd ˈniːdɪd/",
+          "tip": "اینجا چون ریشه با /t/ و /d/ تمام شده، صدای /ɪd/ اضافه می‌شود.",
+          "keyWords": [
+            "wanted",
+            "needed"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "She decided to stay after we invited her.",
+          "persian": "بعد از اینکه دعوتش کردیم تصمیم گرفت بماند.",
+          "ipa": "/dɪˈsaɪdɪd ɪnˈvaɪtɪd/",
+          "tip": "هر دو فعل با صدای کامل /ɪd/ تمام می‌شوند.",
+          "keyWords": [
+            "decided",
+            "invited"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_pronunciation_word_stress",
+      "title": "Mastering English word stress",
+      "titlePersian": "تسلط بر تکیه کلمات (Word Stress) در انگلیسی",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Pronunciation",
+      "topic": "Pronunciation",
+      "descriptionPersian": "درک اهمیت تکیه هجا در تغییر معنا بین اسم و فعل (مثل REcord و reCORD).",
+      "culturalTipPersian": "در انگلیسی بسیاری از کلمات دوهجایی وقتی **اسم** هستند تکیه اول دارند و وقتی **فعل** هستند تکیه دوم!",
+      "lines": [
+        {
+          "speaker": "Coach",
+          "english": "Notice the shift: I bought a PRE-sent, and I'll pre-SENT my idea.",
+          "persian": "تغییر تکیه را ببینید: یک هدیه خریدم و ایده‌ام را ارائه می‌دهم.",
+          "ipa": "/ˈprɛzənt prɪˈzɛnt/",
+          "tip": "اسم «PRE-sent» تکیه اول و فعل «pre-SENT» تکیه دوم دارد.",
+          "keyWords": [
+            "PRE-sent",
+            "pre-SENT"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "They broke a world RE-cord when they re-CORD-ed that song.",
+          "persian": "وقتی آن آهنگ را ضبط کردند یک رکورد جهانی شکستند.",
+          "ipa": "/ˈrɛkərd rɪˈkɔːrd/",
+          "tip": "«RE-cord» یعنی سابقه/رکورد؛ «re-CORD» یعنی ضبط کردن.",
+          "keyWords": [
+            "RE-cord",
+            "re-CORD-ed"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Coffee is a major EX-port, and they ex-PORT beans globally.",
+          "persian": "قهوه یک صادرات اصلی است و دانه‌ها را جهانی صادر می‌کنند.",
+          "ipa": "/ˈɛkspɔːrt ɪkˈspɔːrt/",
+          "tip": "اسم تکیه اول، فعل تکیه دوم — الگویی فوق‌العاده کاربردی!",
+          "keyWords": [
+            "EX-port",
+            "ex-PORT"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Please show your PER-mit before they per-MIT you inside.",
+          "persian": "لطفاً مجوزتان را نشان بدهید قبل از اینکه اجازه ورود بدهند.",
+          "ipa": "/ˈpɜːrmɪt pərˈmɪt/",
+          "tip": "تلفظ دقیق تکیه مانع سوءتفاهم در محیط رسمی می‌شود.",
+          "keyWords": [
+            "PER-mit",
+            "per-MIT"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Stress the bold syllable clearly: pho-TO-gra-phy versus PHO-to-graph.",
+          "persian": "هجای اصلی را شفاف بخوانید: pho-TO-gra-phy در برابر PHO-to-graph.",
+          "ipa": "/fəˈtɑːɡrəfi ˈfoʊtəɡræf/",
+          "tip": "تغییر پسوند اغلب جای تکیه کلمه را جابه‌جا می‌کند.",
+          "keyWords": [
+            "pho-TO-gra-phy",
+            "PHO-to-graph"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Say comfortable as three smooth beats: COMF-ter-bul.",
+          "persian": "کلمه comfortable را در سه ضرب روان بخوانید: COMF-ter-bul.",
+          "ipa": "/ˈkʌmftərbəl/",
+          "tip": "حذف هجای میانی گفتار را کاملاً طبیعی می‌کند.",
+          "keyWords": [
+            "comfortable"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "In words ending with -tion, stress always lands right before it.",
+          "persian": "در کلماتی که به -tion ختم می‌شوند، تکیه همیشه درست قبل از آن است.",
+          "ipa": "/ɪnˈfɔːrmˈeɪʃən/",
+          "tip": "مثال‌ها: inforMAtion، educaTION، communiCAtion.",
+          "keyWords": [
+            "before it"
+          ]
+        },
+        {
+          "speaker": "Coach",
+          "english": "Strong stress plus soft unstressed vowels creates real English rhythm.",
+          "persian": "تکیه قوی همراه با هجاهای ضعیف نرم، ریتم واقعی انگلیسی را می‌سازد.",
+          "ipa": "/ˈrɪðəm/",
+          "tip": "در «rhythm» هیچ حرف صدادار سنتی وجود ندارد اما دو هجای نرم است.",
+          "keyWords": [
+            "rhythm"
+          ]
+        }
+      ]
+    }
+  ]
+}

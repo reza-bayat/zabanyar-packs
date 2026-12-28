@@ -1,0 +1,1640 @@
+{
+  "packId": "shadowing_toeic_ielts_collection",
+  "titleEnglish": "Shadowing Pack: TOEIC & IELTS Listening",
+  "titlePersian": "سایه‌خوانی تخصصی آزمون‌های TOEIC و IELTS (۱۷ درس)",
+  "deckName": "سایه‌خوانی TOEIC و IELTS",
+  "deckDescription": "۱۷ درس شبیه‌سازی‌شده مکالمات آزمون TOEIC و بخش اول IELTS Listening شامل تنظیم جلسه، گزارش پروژه، بودجه، گارانتی، اجاره دانشجویی و ثبت‌نام دوره.",
+  "version": 1,
+  "cards": [],
+  "stories": [],
+  "shadowingLessons": [
+    {
+      "id": "repo_toeic_listening_conversations_toeic_scheduling_a_meeting",
+      "title": "TOEIC: Scheduling a meeting",
+      "titlePersian": "TOEIC: تنظیم زمان جلسه کاری",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "تمرین لیسنینگ و سایه‌خوانی سبک آزمون TOEIC برای هماهنگی ساعت، سالن جلسه و تغییر برنامه.",
+      "culturalTipPersian": "در بخش TOEIC Conversations به تضادها و اصلاح لحظه‌ای مثل «Actually, let's make it three instead» دقت کنید.",
+      "lines": [
+        {
+          "speaker": "Man",
+          "english": "Hi Lisa, do you have a minute to finalize Thursday's client meeting?",
+          "persian": "سلام لیزا، یک دقیقه وقت داری جلسه پنجشنبه با مشتری را نهایی کنیم؟",
+          "ipa": "/ˈfaɪnəˌlaɪz ˈklaɪənt/",
+          "tip": "«finalize» یعنی قطعی کردن زمان و جزئیات.",
+          "keyWords": [
+            "finalize"
+          ]
+        },
+        {
+          "speaker": "Woman",
+          "english": "Sure! I originally reserved Conference Room B for ten a.m.",
+          "persian": "حتماً! قبلاً سالن کنفرانس B را برای ساعت ده صبح رزرو کرده بودم.",
+          "ipa": "/ˌkɑːnfərəns ruːm/",
+          "tip": "در TOEIC نام اتاق و ساعت اول معمولاً کمی بعد تغییر می‌کند.",
+          "keyWords": [
+            "reserved"
+          ]
+        },
+        {
+          "speaker": "Man",
+          "english": "Oh, Mr. Tanaka just emailed—his flight lands at nine-thirty.",
+          "persian": "اوه، آقای تاناکا الان ایمیل زد؛ پروازش ساعت نه و نیم می‌نشیند.",
+          "ipa": "/lændz ət/",
+          "tip": "به دلیل تغییر برنامه گوش دهید.",
+          "keyWords": [
+            "flight lands"
+          ]
+        },
+        {
+          "speaker": "Woman",
+          "english": "Good thing we checked! Let's push it back to two o'clock in the afternoon.",
+          "persian": "خوب شد چک کردیم! بیایید عقبش بیندازیم برای ساعت دو بعدازظهر.",
+          "ipa": "/pʊʃ ɪt bæk/",
+          "tip": "«push back» یعنی موکول کردن به ساعت دیرتر.",
+          "keyWords": [
+            "push it back"
+          ]
+        },
+        {
+          "speaker": "Man",
+          "english": "Is Room B still free at two?",
+          "persian": "آیا سالن B ساعت دو هنوز خالی است؟",
+          "ipa": "/stɪl friː/",
+          "tip": "در سؤال‌های TOEIC مکان جدید اغلب پاسخ سؤال است.",
+          "keyWords": [
+            "still free"
+          ]
+        },
+        {
+          "speaker": "Woman",
+          "english": "No, Sales booked it, so I'll grab the smaller boardroom on floor four.",
+          "persian": "نه، بخش فروش رزروش کرده، پس اتاق هیئت‌مدیره کوچک‌تر طبقه چهار را می‌گیرم.",
+          "ipa": "/ˈbɔːrdruːm/",
+          "tip": "«boardroom» سالن جلسات مدیریتی است.",
+          "keyWords": [
+            "boardroom"
+          ]
+        },
+        {
+          "speaker": "Man",
+          "english": "Sounds great. Should I send out an updated calendar invite right now?",
+          "persian": "عالیه. الان یک دعوت‌نامه تقویم به‌روزشده بفرستم؟",
+          "ipa": "/ˈkælənˌdər ˈɪnvaɪt/",
+          "tip": "«updated invite» زمان جدید را برای همه همگام می‌کند.",
+          "keyWords": [
+            "calendar invite"
+          ]
+        },
+        {
+          "speaker": "Woman",
+          "english": "Yes please, and attach the revised presentation slides too.",
+          "persian": "بله لطفاً، و اسلایدهای اصلاح‌شده ارائه را هم ضمیمه کن.",
+          "ipa": "/əˈtætʃ rɪˈvaɪzd/",
+          "tip": "«attach» یعنی پیوست کردن فایل به ایمیل.",
+          "keyWords": [
+            "attach",
+            "revised"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_project_update",
+      "title": "TOEIC: Giving a project update",
+      "titlePersian": "TOEIC: گزارش وضعیت پیشرفت پروژه",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "مرور مراحل تکمیل‌شده، بخش‌های در دست بررسی و مهلت نهایی پروژه با لحن آزمون TOEIC.",
+      "culturalTipPersian": "افعال کلیدی در گزارش پروژه: «wrap up»، «fall behind»، «back on track» و «sign off on».",
+      "lines": [
+        {
+          "speaker": "Woman",
+          "english": "How is the website redesign coming along, Mark?",
+          "persian": "بازطراحی وب‌سایت چطور پیش می‌ره مارک؟",
+          "ipa": "/ˈkʌmɪŋ əˈlɔːŋ/",
+          "tip": "«come along» یعنی پیشرفت کردن کاری.",
+          "keyWords": [
+            "coming along"
+          ]
+        },
+        {
+          "speaker": "Man",
+          "english": "Pretty smoothly! We wrapped up the homepage layout yesterday.",
+          "persian": "خیلی روان! دیروز چیدمان صفحه اصلی را تمام کردیم.",
+          "ipa": "/ræpt ʌp ˈleɪaʊt/",
+          "tip": "«wrap up» یعنی جمع‌بندی و تکمیل کردن.",
+          "keyWords": [
+            "wrapped up",
+            "layout"
+          ]
+        },
+        {
+          "speaker": "Woman",
+          "english": "Awesome. What about the mobile checkout testing?",
+          "persian": "عالی. تست بخش پرداخت موبایلی چطور؟",
+          "ipa": "/ˈtʃɛkaʊt ˈtɛstɪŋ/",
+          "tip": "«checkout» صفحه پرداخت نهایی فروشگاه اینترنتی است.",
+          "keyWords": [
+            "checkout testing"
+          ]
+        },
+        {
+          "speaker": "Man",
+          "english": "We fell slightly behind because of a payment bug, though QA fixed it this morning.",
+          "persian": "به خاطر یک باگ پرداخت کمی عقب افتادیم، ولی تیم تست امروز صبح درستش کرد.",
+          "ipa": "/fɛl bɪˈhaɪnd/",
+          "tip": "«fall behind» یعنی عقب ماندن از برنامه.",
+          "keyWords": [
+            "fell slightly behind"
+          ]
+        },
+        {
+          "speaker": "Woman",
+          "english": "Great relief! Are we still on track for Friday's launch?",
+          "persian": "خیالم راحت شد! هنوز برای انتشار روز جمعه طبق برنامه هستیم؟",
+          "ipa": "/ɑːn træk lɔːntʃ/",
+          "tip": "«on track» یعنی دقیقاً مطابق زمان‌بندی.",
+          "keyWords": [
+            "on track",
+            "launch"
+          ]
+        },
+        {
+          "speaker": "Man",
+          "english": "Yes—we just need final copy approval from the marketing director.",
+          "persian": "بله؛ فقط تأیید نهایی متن‌ها را از مدیر بازاریابی لازم داریم.",
+          "ipa": "/ˈkɑːpi əˈpruːvəl/",
+          "tip": "«copy» در بازاریابی یعنی متن‌های تبلیغاتی و رابط کاربری.",
+          "keyWords": [
+            "approval"
+          ]
+        },
+        {
+          "speaker": "Woman",
+          "english": "I'll walk over and ask her to review it before lunch.",
+          "persian": "خودم می‌رم پیشش و می‌خوام قبل از ناهار بررسیش کنه.",
+          "ipa": "/wɔːk ˈoʊvər/",
+          "tip": "در مکالمات TOEIC پیشنهاد کمک معمولاً آخرین گام گفت‌وگو است.",
+          "keyWords": [
+            "review it"
+          ]
+        },
+        {
+          "speaker": "Man",
+          "english": "Thanks! Once she signs off, we're ready to go live.",
+          "persian": "ممنون! به محض اینکه تأیید کنه، آماده انتشار زنده هستیم.",
+          "ipa": "/saɪnz ɒf ɡoʊ laɪv/",
+          "tip": "«go live» یعنی فعال شدن سایت یا سیستم برای عموم.",
+          "keyWords": [
+            "signs off",
+            "go live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_customer_complaint",
+      "title": "TOEIC: Handling a customer complaint",
+      "titlePersian": "TOEIC: رسیدگی به شکایت مشتری شرکتی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "گزارش کالای ناقص یا آسیب‌دیده در سفارش عمده و هماهنگی ارسال جایگزین سریع.",
+      "culturalTipPersian": "در سؤالات TOEIC به عدد اقلام آسیب‌دیده و نوع جبران (refund، replacement، voucher) دقت کنید.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "Hello, I received our office chair order today, but two chairs are missing armrests.",
+          "persian": "سلام، امروز سفارش صندلی‌های اداری را تحویل گرفتیم ولی دو صندلی دسته‌اش را ندارد.",
+          "ipa": "/ˈmɪsɪŋ ˈɑːrmrɛsts/",
+          "tip": "«missing» یعنی کسری قطعه داخل بسته.",
+          "keyWords": [
+            "missing armrests"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I'm very sorry about that! Could you read me the invoice number on the box?",
+          "persian": "خیلی بابتش متأسفم! می‌توانید شماره فاکتور روی جعبه را بخوانید؟",
+          "ipa": "/ˈɪnvɔɪs ˈnʌmbə/",
+          "tip": "تلفظ «invoice» با تکیه اول است.",
+          "keyWords": [
+            "invoice number"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Sure, it's INV-7742. Everything else in the shipment arrived fine.",
+          "persian": "حتماً، INV-7742 است. بقیه موارد محموله سالم رسیدند.",
+          "ipa": "/əˈraɪvd faɪn/",
+          "tip": "مشخص کردن بخش سالم و بخش معیوب پیگیری را دقیق می‌کند.",
+          "keyWords": [
+            "shipment"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Thank you. Let me pull up your order—yes, I see twelve ergonomic chairs.",
+          "persian": "ممنون. بذارید سفارشتان را باز کنم؛ بله، دوازده صندلی ارگونومیک ثبت شده.",
+          "ipa": "/ˌɜːɡəˈnɒmɪk/",
+          "tip": "در TOEIC به مقایسه تعداد (12 vs 2) توجه ویژه می‌شود.",
+          "keyWords": [
+            "twelve"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "We need them ready before Monday's training workshop.",
+          "persian": "باید قبل از کارگاه آموزشی دوشنبه آماده باشند.",
+          "ipa": "/ˈtreɪnɪŋ ˈwɜːkʃɒp/",
+          "tip": "وجود ددلاین باعث نیاز به ارسال فوری می‌شود.",
+          "keyWords": [
+            "training workshop"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "I'll dispatch two replacement armrest kits via overnight courier at zero cost.",
+          "persian": "دو بسته جایگزین دسته را رایگان با پیک شبانه همین الان ارسال می‌کنم.",
+          "ipa": "/rɪˈpleɪsmənt ˈkʊriə/",
+          "tip": "«overnight courier» ارسال سریع که فردا صبح می‌رسد.",
+          "keyWords": [
+            "replacement",
+            "overnight courier"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Thank you—will I get a tracking link by email?",
+          "persian": "ممنون؛ لینک رهگیری با ایمیل برایم می‌آید؟",
+          "ipa": "/ˈtrækɪŋ lɪŋk/",
+          "tip": "درخواست تأیید ایمیلی کاملاً رایج است.",
+          "keyWords": [
+            "tracking link"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Yes, within fifteen minutes, and we've added a ten-percent discount on your next order.",
+          "persian": "بله، ظرف پانزده دقیقه؛ و یک تخفیف ده درصدی هم روی سفارش بعدی‌تان گذاشتیم.",
+          "ipa": "/ˈdɪskaʊnt/",
+          "tip": "ارائه تخفیف رضایت مشتری شرکتی را حفظ می‌کند.",
+          "keyWords": [
+            "discount"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_placing_an_order",
+      "title": "TOEIC: Placing a supply order",
+      "titlePersian": "TOEIC: ثبت سفارش عمده ملزومات اداری",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "سفارش کالا، بررسی موجودی انبار، تخفیف عمده و زمان ارسال.",
+      "culturalTipPersian": "عبارت «in stock» یعنی موجود در انبار و «out of stock» یا «on backorder» یعنی فعلاً ناموجود.",
+      "lines": [
+        {
+          "speaker": "Buyer",
+          "english": "Good morning, I'd like to order fifty packs of A4 printer paper.",
+          "persian": "صبح بخیر، می‌خواهم پنجاه بسته کاغذ پرینتر A4 سفارش بدهم.",
+          "ipa": "/ˈprɪntər ˈpeɪpər/",
+          "tip": "ثبت دقیق مقدار و نام کالا در شروع سفارش ضروری است.",
+          "keyWords": [
+            "printer paper"
+          ]
+        },
+        {
+          "speaker": "Supplier",
+          "english": "Morning! We have plenty in stock, and orders over forty packs get fifteen percent off.",
+          "persian": "صبح بخیر! فراوان موجود داریم و سفارش‌های بالای چهل بسته پانزده درصد تخفیف می‌گیرند.",
+          "ipa": "/ɪn stɑːk/",
+          "tip": "«in stock» یعنی آماده تحویل از انبار.",
+          "keyWords": [
+            "in stock",
+            "fifteen percent"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "Oh great! Could I also add six black toner cartridges?",
+          "persian": "اوه عالی! می‌توانم شش کارتریج تونر مشکی هم اضافه کنم؟",
+          "ipa": "/ˈtoʊnər ˈkɑːrtrɪdʒəz/",
+          "tip": "«cartridge» کارتریج جوهر یا تونر چاپگر است.",
+          "keyWords": [
+            "toner cartridges"
+          ]
+        },
+        {
+          "speaker": "Supplier",
+          "english": "Let me check—we have four ready today, and two more arrive Wednesday.",
+          "persian": "بگذارید چک کنم؛ امروز چهار تا آماده داریم و دو تا دیگر چهارشنبه می‌رسند.",
+          "ipa": "/ˈrɛdi təˈdeɪ/",
+          "tip": "در TOEIC به تقسیم ارسال به دو بخش دقت کنید.",
+          "keyWords": [
+            "four ready"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "Please ship everything together on Wednesday so receiving only signs once.",
+          "persian": "لطفاً همه‌چیز را چهارشنبه یکجا ارسال کنید تا انبار فقط یک بار تحویل بگیرد.",
+          "ipa": "/ʃɪp ˈɛvriθɪŋ təˈɡɛðər/",
+          "tip": "ارسال یکجا هزینه و کاغذبازی را کم می‌کند.",
+          "keyWords": [
+            "together"
+          ]
+        },
+        {
+          "speaker": "Supplier",
+          "english": "Smart choice! Should I bill the same corporate card on file?",
+          "persian": "انتخاب هوشمندانه‌ای است! همان کارت شرکتی ثبت‌شده در سیستم را شارژ کنم؟",
+          "ipa": "/ˈkɔːrpərət kɑːrd/",
+          "tip": "«on file» یعنی اطلاعات ذخیره‌شده از قبل.",
+          "keyWords": [
+            "corporate card",
+            "on file"
+          ]
+        },
+        {
+          "speaker": "Buyer",
+          "english": "No, please send an invoice to Accounting instead—they'll settle by bank transfer.",
+          "persian": "نه، لطفاً فاکتور را به بخش حسابداری بفرستید؛ با حواله بانکی تسویه می‌کنند.",
+          "ipa": "/ˈsɛtəl/",
+          "tip": "«settle an invoice» یعنی پرداخت و تسویه فاکتور.",
+          "keyWords": [
+            "invoice",
+            "settle"
+          ]
+        },
+        {
+          "speaker": "Supplier",
+          "english": "Done! Your confirmation email is on its way right now.",
+          "persian": "انجام شد! ایمیل تأییدتان همین الان در راه است.",
+          "ipa": "/ˌkɑːnfərˈmeɪʃən ˈiːmeɪl/",
+          "tip": "جمع‌بندی کوتاه و حرفه‌ای.",
+          "keyWords": [
+            "confirmation email"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_booking_business_travel",
+      "title": "TOEIC: Booking business travel",
+      "titlePersian": "TOEIC: رزرو بلیط و هتل برای سفر کاری",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "هماهنگی پرواز، ترجیح صندلی، هتل نزدیک مرکز نمایشگاه و سقف بودجه شرکت.",
+      "culturalTipPersian": "در سفرهای کاری، اصطلاح «expense limit» یا «per diem» به سقف مجاز هزینه شرکت اشاره دارد.",
+      "lines": [
+        {
+          "speaker": "Employee",
+          "english": "Hi Rachel, I need to fly to Seattle for next month's trade show.",
+          "persian": "سلام ریچل، برای نمایشگاه تجاری ماه آینده باید به سیاتل پرواز کنم.",
+          "ipa": "/treɪd ʃoʊ/",
+          "tip": "«trade show» نمایشگاه تخصصی صنعت است.",
+          "keyWords": [
+            "trade show"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Happy to book that! What dates are you traveling?",
+          "persian": "با کمال میل رزرو می‌کنم! چه تاریخ‌هایی سفر می‌کنید؟",
+          "ipa": "/ˈtrævəlɪŋ/",
+          "tip": "در TOEIC تاریخ‌ها اغلب خیلی نزدیک به هم هستند؛ با دقت بشنوید.",
+          "keyWords": [
+            "traveling"
+          ]
+        },
+        {
+          "speaker": "Employee",
+          "english": "Flying out Tuesday morning and returning Thursday evening—non-stop if possible.",
+          "persian": "رفت سه‌شنبه صبح و برگشت پنجشنبه عصر؛ در صورت امکان مستقیم.",
+          "ipa": "/nɑːn stɑːp/",
+          "tip": "«non-stop flight» یعنی پرواز مستقیم بدون توقف.",
+          "keyWords": [
+            "non-stop"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "There's a direct eight a.m. flight, or a cheaper eleven a.m. option.",
+          "persian": "یک پرواز مستقیم هشت صبح هست، یا گزینه ارزان‌تر ساعت یازده صبح.",
+          "ipa": "/daɪˈrɛkt ˈɑːpʃən/",
+          "tip": "مقایسه زمان و قیمت بخش رایج این مکالمات است.",
+          "keyWords": [
+            "direct",
+            "cheaper"
+          ]
+        },
+        {
+          "speaker": "Employee",
+          "english": "Let's take the eight a.m. so I don't miss the opening keynote.",
+          "persian": "هشت صبح را برداریم تا سخنرانی افتتاحیه را از دست ندهم.",
+          "ipa": "/ˈoʊpənɪŋ ˈkiːnoʊt/",
+          "tip": "«keynote» سخنرانی اصلی کنفرانس است.",
+          "keyWords": [
+            "keynote"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Great. Do you prefer staying within walking distance of the convention center?",
+          "persian": "عالی. ترجیح می‌دهید در فاصله پیاده‌روی تا مرکز همایش بمانید؟",
+          "ipa": "/kənˈvɛnʃən ˈsɛntər/",
+          "tip": "«walking distance» یعنی آن‌قدر نزدیک که پیاده می‌شود رفت.",
+          "keyWords": [
+            "walking distance",
+            "convention center"
+          ]
+        },
+        {
+          "speaker": "Employee",
+          "english": "Yes, as long as the nightly rate stays under our company limit.",
+          "persian": "بله، تا زمانی که نرخ شبانه زیر سقف مجاز شرکت بماند.",
+          "ipa": "/ˈnaɪtli reɪt ˈlɪmɪt/",
+          "tip": "«nightly rate» قیمت هر شب اقامت در هتل است.",
+          "keyWords": [
+            "nightly rate"
+          ]
+        },
+        {
+          "speaker": "Coordinator",
+          "english": "Perfect—the Parkview Hotel is two blocks away and fits right under budget.",
+          "persian": "عالی؛ هتل پارک‌ویو دو بلوک آن‌طرف‌تر است و کاملاً زیر بودجه جا می‌شود.",
+          "ipa": "/ˈʌndər ˈbʌdʒət/",
+          "tip": "«under budget» یعنی ارزان‌تر از سقف بودجه.",
+          "keyWords": [
+            "under budget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_office_it_problem",
+      "title": "TOEIC: Solving an office IT issue",
+      "titlePersian": "TOEIC: گزارش و رفع مشکل فنی در دفتر",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "تماس با بخش IT شرکت درباره قطع چاپگر شبکه‌ای یا خطای نرم‌افزار قبل از ارائه مهم.",
+      "culturalTipPersian": "در سؤالات TOEIC معمولاً راه‌حل موقت (workaround) سریع‌تر از تعمیر اصلی پیشنهاد می‌شود.",
+      "lines": [
+        {
+          "speaker": "Staff",
+          "english": "Hi IT desk, the main printer on floor two keeps showing an offline error.",
+          "persian": "سلام واحد IT، پرینتر اصلی طبقه دو مدام خطای آفلاین نشان می‌دهد.",
+          "ipa": "/ˌɒfˈlaɪn ˈɛrə/",
+          "tip": "بیان دقیق مکان (floor two) کمک فوری می‌کند.",
+          "keyWords": [
+            "offline error"
+          ]
+        },
+        {
+          "speaker": "Tech",
+          "english": "Thanks for reporting! Have you checked whether it's still connected to Wi-Fi?",
+          "persian": "ممنون که گزارش دادید! چک کردید هنوز به وای‌فای وصل هست یا نه؟",
+          "ipa": "/kəˈnɛktɪd/",
+          "tip": "مرحله اول عیب‌یابی بررسی اتصال است.",
+          "keyWords": [
+            "reporting",
+            "connected"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "The screen is blank, and I have fifteen handouts to print before ten.",
+          "persian": "صفحه‌اش خاموش است و قبل از ساعت ده باید پانزده نسخه جزوه پرینت بگیرم.",
+          "ipa": "/ˈhændaʊts/",
+          "tip": "«handout» برگه چاپی توزیع‌شده در جلسه است.",
+          "keyWords": [
+            "handouts"
+          ]
+        },
+        {
+          "speaker": "Tech",
+          "english": "Oh, sounds like a power cable or fuse issue—I'll head down in twenty minutes.",
+          "persian": "اوه، به نظر مشکل کابل برق یا فیوز می‌آید؛ بیست دقیقه دیگر می‌آیم پایین.",
+          "ipa": "/ˈpaʊə ˈkeɪbəl/",
+          "tip": "تعیین زمان حضور تعمیرکار.",
+          "keyWords": [
+            "power cable"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "Twenty minutes is a bit tight—is there another colour printer nearby?",
+          "persian": "بیست دقیقه کمی دیر است؛ پرینتر رنگی دیگری همین اطراف هست؟",
+          "ipa": "/ˈnɪəbaɪ/",
+          "tip": "درخواست جایگزین هوشمندانه هنگام فوریت.",
+          "keyWords": [
+            "colour printer"
+          ]
+        },
+        {
+          "speaker": "Tech",
+          "english": "Yes, use 'Copy Room 3B' upstairs—I'll grant you temporary access now.",
+          "persian": "بله، از «اتاق کپی 3B» طبقه بالا استفاده کنید؛ الان دسترسی موقت می‌دهم.",
+          "ipa": "/ˈtɛmpərəri ˈæksɛs/",
+          "tip": "«temporary access» مجوز کوتاه‌مدت استفاده از سیستم است.",
+          "keyWords": [
+            "temporary access"
+          ]
+        },
+        {
+          "speaker": "Staff",
+          "english": "Life-saver! Should I pick up the paper after sending the job?",
+          "persian": "نجات‌دهنده بود! بعد از ارسال دستور پرینت کاغذها را بردارم؟",
+          "ipa": "/pɪk ʌp/",
+          "tip": "«print job» یعنی فایل ارسال‌شده به صف چاپگر.",
+          "keyWords": [
+            "pick up"
+          ]
+        },
+        {
+          "speaker": "Tech",
+          "english": "Exactly, and I'll leave a ticket note once floor two is back up.",
+          "persian": "دقیقاً، و به محض درست شدن طبقه دو داخل تیکت اطلاع می‌دهم.",
+          "ipa": "/bæk ʌp/",
+          "tip": "«back up» یعنی دوباره فعال شدن دستگاه.",
+          "keyWords": [
+            "back up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_schedule_change",
+      "title": "TOEIC: Announcing a schedule change",
+      "titlePersian": "TOEIC: هماهنگی تغییر ناگهانی برنامه",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "اطلاع‌رسانی درباره جابه‌جایی ساعت بازرسی یا جلسه و تنظیم جایگزین برای همکاران.",
+      "culturalTipPersian": "قید «instead» در TOEIC علامت طلایی است که نشان می‌دهد پاسخ صحیح تغییر یافته است!",
+      "lines": [
+        {
+          "speaker": "Manager",
+          "english": "Quick heads-up, Priya—the safety inspector moved her visit from Friday to Wednesday.",
+          "persian": "یه خبر سریع پریا؛ بازرس ایمنی بازدیدش را از جمعه به چهارشنبه منتقل کرد.",
+          "ipa": "/ˈhɛdz ʌp/",
+          "tip": "«heads-up» اطلاع‌رسانی کوتاه و پیش‌دستانه است.",
+          "keyWords": [
+            "heads-up",
+            "inspector"
+          ]
+        },
+        {
+          "speaker": "Priya",
+          "english": "Whoa, two days earlier! What time is she arriving?",
+          "persian": "وای، دو روز زودتر! چه ساعتی می‌رسد؟",
+          "ipa": "/ˈɜːrliər/",
+          "tip": "واکنش کوتاه و سریع.",
+          "keyWords": [
+            "two days earlier"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "One p.m. right after lunch, starting in the packaging warehouse.",
+          "persian": "ساعت یک بعدازظهر درست بعد از ناهار، شروع از انبار بسته‌بندی.",
+          "ipa": "/ˈpækɪdʒɪŋ ˈwɛrhaʊs/",
+          "tip": "مکان شروع بازدید در TOEIC خیلی سؤال می‌آید.",
+          "keyWords": [
+            "packaging warehouse"
+          ]
+        },
+        {
+          "speaker": "Priya",
+          "english": "Okay, I'll reschedule Wednesday's vendor call so I can join the walkthrough.",
+          "persian": "بسیار خب، تماس چهارشنبه با تأمین‌کننده را جابه‌جا می‌کنم تا در بازدید همراه باشم.",
+          "ipa": "/ˈwɔːkθruː/",
+          "tip": "«walkthrough» یعنی بازرسی حضوری گام‌به‌گام.",
+          "keyWords": [
+            "vendor call",
+            "walkthrough"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Appreciate it. Could you remind team leads to tidy aisle three beforehand?",
+          "persian": "ممنونم. می‌توانی به سرگروه‌ها یادآوری کنی راهرو سه را از قبل مرتب کنند؟",
+          "ipa": "/ˈaɪəl bɪˈfɔːrhænd/",
+          "tip": "در «aisle» حرف «s» ساکت است: /aɪəl/.",
+          "keyWords": [
+            "aisle",
+            "beforehand"
+          ]
+        },
+        {
+          "speaker": "Priya",
+          "english": "Already on it! Are the fire-exit checklists updated for this quarter?",
+          "persian": "همین الان انجامش می‌دهم! آیا چک‌لیست خروجی اضطراری این فصل به‌روز است؟",
+          "ipa": "/ˈtʃɛklɪsts/",
+          "tip": "توجه به جزئیات قبل از بازرسی بسیار حیاتی است.",
+          "keyWords": [
+            "checklists"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Let's review the binder together tomorrow morning at nine instead.",
+          "persian": "بیایید به جایش فردا صبح ساعت نه زونکن را با هم مرور کنیم.",
+          "ipa": "/ˈbaɪndər ɪnˈstɛd/",
+          "tip": "«binder» زونکن نگهداری مدارک کاغذی است.",
+          "keyWords": [
+            "binder",
+            "instead"
+          ]
+        },
+        {
+          "speaker": "Priya",
+          "english": "Works for me—I'll bring the logs straight to your office.",
+          "persian": "عالیه؛ گزارش‌ها را مستقیم می‌آورم دفترتان.",
+          "ipa": "/lɔːɡz streɪt/",
+          "tip": "تأیید سریع و منظم.",
+          "keyWords": [
+            "logs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_assigning_a_task",
+      "title": "TOEIC: Assigning a new task",
+      "titlePersian": "TOEIC: واگذاری شفاف یک وظیفه جدید",
+      "level": "B1",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "محول کردن یک کار جدید با توضیح خروجی مورد انتظار، منابع لازم و مهلت دقیق.",
+      "culturalTipPersian": "وقتی کاری می‌گیرید، همیشه در پایان تاریخ تحویل و اولویت آن را با جمله کوتاه تأیید کنید.",
+      "lines": [
+        {
+          "speaker": "Director",
+          "english": "Hi Alex, do you have capacity to take on a quick research task?",
+          "persian": "سلام الکس، ظرفیت داری یک کار تحقیقاتی کوتاه را بر عهده بگیری؟",
+          "ipa": "/kəˈpæsəti teɪk ɑːn/",
+          "tip": "«have capacity» یعنی در برنامه‌ات جا برای کار جدید داشتن.",
+          "keyWords": [
+            "capacity",
+            "take on"
+          ]
+        },
+        {
+          "speaker": "Alex",
+          "english": "Sure, I just finished the monthly newsletter so my afternoon is open.",
+          "persian": "حتماً، الان خبرنامه ماهانه را تمام کردم و بعدازظهرم آزاد است.",
+          "ipa": "/ˈnuːzlɛtər/",
+          "tip": "بیان وضعیت واقعی بار کاری حرفه‌ای است.",
+          "keyWords": [
+            "newsletter"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Wonderful. We need a comparison of three catering companies for the summit.",
+          "persian": "عالی. به یک مقایسه از سه شرکت پذیرایی برای همایش نیاز داریم.",
+          "ipa": "/kəmˈpærəsən ˈkeɪtərɪŋ/",
+          "tip": "«catering» خدمات تهیه و سرو غذا برای رویدادها است.",
+          "keyWords": [
+            "comparison",
+            "catering"
+          ]
+        },
+        {
+          "speaker": "Alex",
+          "english": "Got it—what criteria matter most besides price?",
+          "persian": "متوجه‌ام؛ غیر از قیمت چه معیارهایی از همه مهم‌تر است؟",
+          "ipa": "/kraɪˈtɪriə/",
+          "tip": "«criteria» معیارهای تصمیم‌گیری و مقایسه است.",
+          "keyWords": [
+            "criteria"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Vegetarian options, local ingredients, and reliable setup time.",
+          "persian": "گزینه‌های گیاهی، مواد اولیه محلی و زمان‌بندی مطمئن چیدمان.",
+          "ipa": "/ɪnˈɡriːdiənts/",
+          "tip": "تأکید بر سه معیار کلیدی مقایسه را دقیق می‌کند.",
+          "keyWords": [
+            "Vegetarian",
+            "ingredients"
+          ]
+        },
+        {
+          "speaker": "Alex",
+          "english": "Should I summarize it in a one-page table?",
+          "persian": "آن را در یک جدول تک‌صفحه‌ای خلاصه کنم؟",
+          "ipa": "/ˈsʌməˌraɪz/",
+          "tip": "پیشنهاد فرمت خروجی نشان‌دهنده هوش کاری است.",
+          "keyWords": [
+            "one-page table"
+          ]
+        },
+        {
+          "speaker": "Director",
+          "english": "Yes, that would be ideal! Aim to share it by Thursday noon.",
+          "persian": "بله، عالی می‌شود! سعی کن تا پنجشنبه ظهر به اشتراک بگذاری.",
+          "ipa": "/aɪˈdiːəl nuːn/",
+          "tip": "مهلت روشن از ابهام جلوگیری می‌کند.",
+          "keyWords": [
+            "Thursday noon"
+          ]
+        },
+        {
+          "speaker": "Alex",
+          "english": "Consider it done—I'll email you the draft early Thursday morning.",
+          "persian": "انجام‌شده بدانید؛ پنجشنبه صبح زود پیش‌نویس را برایتان ایمیل می‌کنم.",
+          "ipa": "/kənˈsɪdər ɪt dʌn/",
+          "tip": "«Consider it done» عبارتی مطمئن و حرفه‌ای برای پذیرش کار است.",
+          "keyWords": [
+            "Consider it done"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_job_interview",
+      "title": "TOEIC: Corporate job interview",
+      "titlePersian": "TOEIC: مصاحبه شغلی در شرکت بین‌المللی",
+      "level": "B2",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "پاسخ‌های دقیق به سؤال‌های استخدامی درباره سابقه سفر کاری، زبان دوم و کار با داده.",
+      "culturalTipPersian": "در سبک TOEIC مصاحبه‌کننده اغلب دو سؤال را به هم وصل می‌کند: سابقه فنی و شرایط کاری مثل سفر.",
+      "lines": [
+        {
+          "speaker": "Interviewer",
+          "english": "Your CV shows strong experience coordinating international suppliers.",
+          "persian": "رزومه‌تان سابقه قوی در هماهنگی تأمین‌کنندگان بین‌المللی نشان می‌دهد.",
+          "ipa": "/ˈkəʊɔːdɪneɪtɪŋ/",
+          "tip": "ارجاع مستقیم به رزومه شروع استاندارد مصاحبه است.",
+          "keyWords": [
+            "international suppliers"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Yes, for three years I worked directly with partners across Europe and Asia.",
+          "persian": "بله، سه سال مستقیم با شرکای اروپایی و آسیایی کار می‌کردم.",
+          "ipa": "/ˈpɑːrtnəz/",
+          "tip": "اشاره به گستره جغرافیایی تجربه را برجسته می‌کند.",
+          "keyWords": [
+            "Europe and Asia"
+          ]
+        },
+        {
+          "speaker": "Interviewer",
+          "english": "What tools did you rely on to prevent shipping errors?",
+          "persian": "از چه ابزارهایی برای جلوگیری از خطاهای حمل استفاده می‌کردید؟",
+          "ipa": "/rɪˈlaɪ ɒn/",
+          "tip": "«rely on» یعنی تکیه و استفاده منظم کردن از چیزی.",
+          "keyWords": [
+            "rely on"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Automated spreadsheet trackers paired with weekly vendor video check-ins.",
+          "persian": "ردیاب‌های خودکار صفحه‌گسترده همراه با تماس‌های تصویری هفتگی با تأمین‌کننده.",
+          "ipa": "/ˈspredʃiːt/",
+          "tip": "ترکیب ابزار + ارتباط انسانی همیشه عالی جواب می‌دهد.",
+          "keyWords": [
+            "spreadsheet trackers"
+          ]
+        },
+        {
+          "speaker": "Interviewer",
+          "english": "This role involves roughly ten percent domestic travel—does that work for you?",
+          "persian": "این نقش حدود ده درصد سفر کاری داخلی دارد؛ برایتان مناسب است؟",
+          "ipa": "/dəˈmɛstɪk ˈtrævəl/",
+          "tip": "«domestic travel» سفر درون‌کشوری است.",
+          "keyWords": [
+            "domestic travel"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "Absolutely, I enjoy visiting sites in person whenever it speeds up decisions.",
+          "persian": "حتماً، هر وقت تصمیم‌گیری را سریع‌تر کند از بازدید حضوری لذت می‌برم.",
+          "ipa": "/ɪn ˈpɜːsən/",
+          "tip": "نگرش مشتاق به سؤال شرطی مصاحبه.",
+          "keyWords": [
+            "in person"
+          ]
+        },
+        {
+          "speaker": "Interviewer",
+          "english": "Wonderful. How soon could you join us if selected?",
+          "persian": "عالی. اگر انتخاب شوید چقدر زود می‌توانید شروع کنید؟",
+          "ipa": "/sɪˈlɛktɪd/",
+          "tip": "پرسش درباره زمان شروع معمولاً نشانه مثبت است.",
+          "keyWords": [
+            "selected"
+          ]
+        },
+        {
+          "speaker": "Candidate",
+          "english": "I can start two weeks after signing to ensure a tidy handover.",
+          "persian": "دو هفته بعد از امضا می‌توانم شروع کنم تا تحویل کار مرتبی داشته باشم.",
+          "ipa": "/ˈtaɪdi ˈhændˌəʊvə/",
+          "tip": "احترام به کارفرمای قبلی شخصیت حرفه‌ای شما را نشان می‌دهد.",
+          "keyWords": [
+            "tidy handover"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_performance_review",
+      "title": "TOEIC: Annual performance review",
+      "titlePersian": "TOEIC: جلسه ارزیابی عملکرد سالانه",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "مرور دستاوردهای سال، دریافت هدف توسعه بعدی و صحبت حرفه‌ای درباره آموزش تخصصی.",
+      "culturalTipPersian": "جلسه ارزیابی عملکرد فرصت خوبی است تا با شواهد و اعداد، درخواست دوره آموزشی یا ارتقا بدهید.",
+      "lines": [
+        {
+          "speaker": "Manager",
+          "english": "Thanks for meeting today, Daniel! Overall you've had a standout year.",
+          "persian": "ممنون از حضور امروز دنیل! در کل سال درخشانی داشته‌ای.",
+          "ipa": "/ˈstændaʊt/",
+          "tip": "«standout» یعنی برجسته و متمایز از بقیه.",
+          "keyWords": [
+            "standout year"
+          ]
+        },
+        {
+          "speaker": "Daniel",
+          "english": "Thank you—I've really enjoyed leading the onboarding redesign.",
+          "persian": "ممنون؛ واقعاً از رهبری بازطراحی فرایند ورود کاربران لذت بردم.",
+          "ipa": "/ˈliːdɪŋ/",
+          "tip": "ارجاع سریع به پروژه کلیدی دستاورد را یادآوری می‌کند.",
+          "keyWords": [
+            "redesign"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Your customer retention metric improved by eleven percent this quarter.",
+          "persian": "شاخص حفظ مشتری تو این فصل یازده درصد بهبود یافته است.",
+          "ipa": "/rɪˈtɛnʃən ˈmɛtrɪk/",
+          "tip": "«retention» یعنی حفظ مشتریان فعلی.",
+          "keyWords": [
+            "retention",
+            "eleven percent"
+          ]
+        },
+        {
+          "speaker": "Daniel",
+          "english": "That was definitely a team effort with Support and Design.",
+          "persian": "آن قطعاً یک تلاش تیمی با پشتیبانی و طراحی بود.",
+          "ipa": "/ˈtiːm ˈɛfərt/",
+          "tip": "سهیم کردن تیم نشانه تواضع و بلوغ رهبری است.",
+          "keyWords": [
+            "team effort"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "For next year, I'd love to see you step into presenting to executives.",
+          "persian": "برای سال آینده دوست دارم بیشتر به مدیران ارشد ارائه بدهی.",
+          "ipa": "/ɪɡˈzɛkjətɪvz/",
+          "tip": "«executives» مدیران ارشد و تصمیم‌گیر شرکت هستند.",
+          "keyWords": [
+            "executives"
+          ]
+        },
+        {
+          "speaker": "Daniel",
+          "english": "I'd welcome that! Could the company sponsor a short public-speaking course?",
+          "persian": "استقبال می‌کنم! آیا شرکت می‌تواند هزینه یک دوره کوتاه فن بیان را پوشش دهد؟",
+          "ipa": "/ˈspɑːnsər/",
+          "tip": "«sponsor» یعنی تأمین هزینه دوره توسط شرکت.",
+          "keyWords": [
+            "sponsor",
+            "course"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Absolutely—we still have budget in our learning stipend for Q2.",
+          "persian": "حتماً؛ هنوز در بودجه آموزشی فصل دوم اعتبار داریم.",
+          "ipa": "/ˈstaɪpənd/",
+          "tip": "«stipend» کمک‌هزینه آموزشی یا رفاهی شرکت است.",
+          "keyWords": [
+            "stipend"
+          ]
+        },
+        {
+          "speaker": "Daniel",
+          "english": "Fantastic! I'll send two course options for your sign-off next Monday.",
+          "persian": "فوق‌العاده! دوشنبه بعد دو گزینه دوره برای تأییدتان می‌فرستم.",
+          "ipa": "/ˈɑːpʃənz/",
+          "tip": "پایان دقیق با اقدام مشخص بعدی.",
+          "keyWords": [
+            "course options"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_discussing_a_budget",
+      "title": "TOEIC: Discussing a department budget",
+      "titlePersian": "TOEIC: بررسی و تعدیل بودجه بخش",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "مقایسه هزینه‌های برنامه‌ریزی‌شده با هزینه واقعی و پیدا کردن راه‌های کاهش هزینه هوشمند.",
+      "culturalTipPersian": "عبارات مالی کلیدی: «over budget»، «cut costs»، «allocate funds» و «quarterly projection».",
+      "lines": [
+        {
+          "speaker": "Finance",
+          "english": "Looking at Q3 figures, your travel line is eight percent over budget.",
+          "persian": "با نگاه به ارقام فصل سوم، ردیف سفر شما هشت درصد از بودجه بیشتر شده.",
+          "ipa": "/ˈoʊvər ˈbʌdʒət/",
+          "tip": "«over budget» یعنی بیشتر از سقف تعیین‌شده.",
+          "keyWords": [
+            "over budget"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Right—two extra client visits in Chicago pushed airfare higher.",
+          "persian": "درسته؛ دو دیدار اضافه مشتری در شیکاگو هزینه پرواز را بالا برد.",
+          "ipa": "/ˈɛrfɛr/",
+          "tip": "«airfare» هزینه بلیط هواپیما است.",
+          "keyWords": [
+            "airfare"
+          ]
+        },
+        {
+          "speaker": "Finance",
+          "english": "Do you expect similar spending in Q4?",
+          "persian": "آیا در فصل چهارم هم هزینه مشابهی انتظار دارید؟",
+          "ipa": "/ˈsɪmələr ˈspɛndɪŋ/",
+          "tip": "پیش‌بینی دوره‌ای برای مدیریت نقدینگی حیاتی است.",
+          "keyWords": [
+            "spending"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "No, we're moving most check-ins to video calls to cut costs.",
+          "persian": "نه، بیشتر پیگیری‌ها را برای کاهش هزینه به ویدئوکال منتقل می‌کنیم.",
+          "ipa": "/kʌt kɔːsts/",
+          "tip": "«cut costs» یعنی کاهش هوشمندانه مخارج.",
+          "keyWords": [
+            "cut costs"
+          ]
+        },
+        {
+          "speaker": "Finance",
+          "english": "Smart move. Can we reallocate the unused workshop funds to cover Q3?",
+          "persian": "اقدام هوشمندانه‌ای است. می‌توانیم بودجه مصرف‌نشده کارگاه را برای پوشش فصل سوم جابه‌جا کنیم؟",
+          "ipa": "/ˌriːˈæləˌkeɪt/",
+          "tip": "«reallocate» یعنی تخصیص مجدد بودجه از یک ردیف به ردیف دیگر.",
+          "keyWords": [
+            "reallocate"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Yes, that workshop moved online, so those funds are completely free.",
+          "persian": "بله، آن کارگاه آنلاین شد پس آن مبلغ کاملاً آزاد است.",
+          "ipa": "/kəmˈpliːtli friː/",
+          "tip": "اتصال شفاف میان دو ردیف بودجه.",
+          "keyWords": [
+            "funds"
+          ]
+        },
+        {
+          "speaker": "Finance",
+          "english": "Great, I'll update the forecast spreadsheet before Friday's review.",
+          "persian": "عالی، جدول پیش‌بینی را قبل از بررسی جمعه به‌روز می‌کنم.",
+          "ipa": "/ˈfɔːrkæst/",
+          "tip": "«forecast» پیش‌بینی مالی آینده است.",
+          "keyWords": [
+            "forecast"
+          ]
+        },
+        {
+          "speaker": "Manager",
+          "english": "Thanks for catching that early and helping us keep the numbers balanced.",
+          "persian": "ممنون که زود متوجه شدی و کمک کردی ارقام متعادل بمانند.",
+          "ipa": "/ˈbælənst/",
+          "tip": "تعادل مالی و تشکر حرفه‌ای.",
+          "keyWords": [
+            "balanced"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_relocating_office",
+      "title": "TOEIC: Planning an office relocation",
+      "titlePersian": "TOEIC: هماهنگی جابه‌جایی و اسباب‌کشی دفتر شرکت",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "هماهنگی تاریخ جابه‌جایی، برچسب زدن کارتن‌ها، انتقال سرورها و اطلاع‌رسانی به مشتریان.",
+      "culturalTipPersian": "در سؤالات جابه‌جایی TOEIC به تاریخ انتقال وسایل و تاریخ شروع کار در دفتر جدید دقت کنید.",
+      "lines": [
+        {
+          "speaker": "Ops Lead",
+          "english": "Quick update—the moving company confirmed our relocation date for May twentieth.",
+          "persian": "آپدیت کوتاه؛ شرکت باربری تاریخ انتقال ما را برای بیستم می تأیید کرد.",
+          "ipa": "/ˌriːləʊˈkeɪʃən/",
+          "tip": "«relocation» یعنی انتقال مکان شرکت یا کارمند.",
+          "keyWords": [
+            "relocation date"
+          ]
+        },
+        {
+          "speaker": "Assistant",
+          "english": "Great! Should staff pack their own desks before Friday evening?",
+          "persian": "عالی! آیا کارکنان باید قبل از جمعه عصر میزهای خودشان را جمع کنند؟",
+          "ipa": "/pæk ðɛə dɛsks/",
+          "tip": "هماهنگی زودهنگام باعث نظم روز انتقال می‌شود.",
+          "keyWords": [
+            "pack"
+          ]
+        },
+        {
+          "speaker": "Ops Lead",
+          "english": "Yes—we'll distribute colour-coded crates and labels on Wednesday morning.",
+          "persian": "بله؛ چهارشنبه صبح سبدهای رنگی و برچسب‌ها را توزیع می‌کنیم.",
+          "ipa": "/ˈkʌlə ˈkəʊdɪd kreɪts/",
+          "tip": "«colour-coded» یعنی دسته‌بندی‌شده با رنگ برای پیدا کردن سریع.",
+          "keyWords": [
+            "crates",
+            "labels"
+          ]
+        },
+        {
+          "speaker": "Assistant",
+          "english": "What about the desktop monitors and IT equipment?",
+          "persian": "تکلیف مانیتورها و تجهیزات IT چه می‌شود؟",
+          "ipa": "/ɪˈkwɪpmənt/",
+          "tip": "در انگلیسی «equipment» همیشه مفرد به کار می‌رود (بدون s).",
+          "keyWords": [
+            "equipment"
+          ]
+        },
+        {
+          "speaker": "Ops Lead",
+          "english": "IT will unplug and wrap those separately so nothing gets damaged.",
+          "persian": "تیم IT آن‌ها را جداگانه باز و بسته‌بندی می‌کند تا آسیبی نبیند.",
+          "ipa": "/ˈdæmɪdʒd/",
+          "tip": "تفکیک تجهیزات حساس ریسک خرابی را کم می‌کند.",
+          "keyWords": [
+            "separately",
+            "damaged"
+          ]
+        },
+        {
+          "speaker": "Assistant",
+          "english": "Have we updated our postal address with suppliers and couriers yet?",
+          "persian": "آیا آدرس پستی جدید را هنوز به تأمین‌کنندگان و پیک‌ها داده‌ایم؟",
+          "ipa": "/ˈpəʊstəl əˈdrɛs/",
+          "tip": "فراموش نشدن اطلاع‌رسانی آدرس جدید حیاتی است.",
+          "keyWords": [
+            "postal address"
+          ]
+        },
+        {
+          "speaker": "Ops Lead",
+          "english": "Good reminder! I'll draft that notice right after this meeting.",
+          "persian": "یادآوری خوبی بود! درست بعد از این جلسه پیش‌نویس اطلاعیه را می‌نویسم.",
+          "ipa": "/drɑːft ˈnəʊtɪs/",
+          "tip": "«draft» یعنی تهیه نسخه اولیه متن.",
+          "keyWords": [
+            "draft"
+          ]
+        },
+        {
+          "speaker": "Assistant",
+          "english": "By Monday morning everyone can walk into the bright new floor ready to work.",
+          "persian": "تا دوشنبه صبح همه می‌توانند وارد طبقه جدید و روشن شوند و آماده کار باشند.",
+          "ipa": "/braɪt nuː flɔː/",
+          "tip": "چشم‌انداز مثبت پایان جلسه.",
+          "keyWords": [
+            "new floor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_marketing_campaign",
+      "title": "TOEIC: Planning a marketing campaign",
+      "titlePersian": "TOEIC: برنامه‌ریزی کمپین بازاریابی",
+      "level": "B2",
+      "accent": "🇺🇸 US",
+      "languageTag": "en-US",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "توافق روی مخاطب هدف، پیام اصلی، شبکه‌های انتشار و معیار سنجش موفقیت کمپین.",
+      "culturalTipPersian": "در بازاریابی اصطلاح «target audience» مخاطب هدف و «conversion rate» نرخ تبدیل بازدید به خرید است.",
+      "lines": [
+        {
+          "speaker": "Marketer",
+          "english": "Let's align on the summer campaign for our eco-friendly water bottles.",
+          "persian": "بیایید درباره کمپین تابستانی بطری‌های آب دوستدار محیط‌زیست هم‌راستا شویم.",
+          "ipa": "/ˌiːkoʊ ˈfrɛndli/",
+          "tip": "«eco-friendly» یعنی سازگار با محیط‌زیست.",
+          "keyWords": [
+            "campaign",
+            "eco-friendly"
+          ]
+        },
+        {
+          "speaker": "Designer",
+          "english": "Who is our primary target audience this season?",
+          "persian": "مخاطب هدف اصلی ما این فصل چه کسانی هستند؟",
+          "ipa": "/ˈtɑːrɡət ˈɔːdiəns/",
+          "tip": "شناخت دقیق مخاطب طراحی و پیام را مؤثر می‌کند.",
+          "keyWords": [
+            "target audience"
+          ]
+        },
+        {
+          "speaker": "Marketer",
+          "english": "Young commuters and outdoor hikers looking for lightweight, durable gear.",
+          "persian": "مسافران روزمره جوان و کوه‌پیمایانی که دنبال وسایل سبک و بادوامند.",
+          "ipa": "/kəˈmjuːtərz ˈdʊrəbəl/",
+          "tip": "«commuter» کسی است که هر روز مسیر خانه تا کار را طی می‌کند.",
+          "keyWords": [
+            "commuters",
+            "durable"
+          ]
+        },
+        {
+          "speaker": "Designer",
+          "english": "Got it—bold outdoor photography and short videos would fit best.",
+          "persian": "متوجه‌ام؛ عکاسی پرانرژی فضای باز و ویدئوهای کوتاه بهترین انتخاب است.",
+          "ipa": "/fəˈtɑːɡrəfi/",
+          "tip": "انتخاب فرمت متناسب با کانال انتشار.",
+          "keyWords": [
+            "short videos"
+          ]
+        },
+        {
+          "speaker": "Marketer",
+          "english": "Exactly! Let's focus eighty percent of spend on Instagram and short newsletters.",
+          "persian": "دقیقاً! هشتاد درصد بودجه را روی اینستاگرام و خبرنامه‌های کوتاه بگذاریم.",
+          "ipa": "/spɛnd/",
+          "tip": "در بازاریابی «spend» به عنوان اسم یعنی بودجه خرج‌شده.",
+          "keyWords": [
+            "newsletters"
+          ]
+        },
+        {
+          "speaker": "Designer",
+          "english": "Should we include a launch discount code to track results?",
+          "persian": "یک کد تخفیف معرفی بگذاریم تا نتایج را دقیق ردیابی کنیم؟",
+          "ipa": "/træk rɪˈzʌlts/",
+          "tip": "کد تخفیف اندازه‌گیری مستقیم فروش کمپین را ممکن می‌کند.",
+          "keyWords": [
+            "discount code"
+          ]
+        },
+        {
+          "speaker": "Marketer",
+          "english": "Yes—'SUMMER15' makes tracking conversion rates effortless.",
+          "persian": "بله؛ کد SUMMER15 ردیابی نرخ تبدیل را بی‌دردسر می‌کند.",
+          "ipa": "/kənˈvɜːrʒən reɪts/",
+          "tip": "«conversion rate» درصد کاربرانی است که خرید می‌کنند.",
+          "keyWords": [
+            "conversion rates"
+          ]
+        },
+        {
+          "speaker": "Designer",
+          "english": "Love it! First storyboard drafts will be in your inbox Thursday.",
+          "persian": "عالیه! اولین پیش‌نویس‌های استوری‌بورد پنجشنبه در ایمیلت خواهد بود.",
+          "ipa": "/ˈstɔːribɔːrd/",
+          "tip": "«storyboard» طرح تصویری اولیه ویدئو است.",
+          "keyWords": [
+            "storyboard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_toeic_listening_conversations_toeic_warranty_and_repair",
+      "title": "TOEIC: Warranty and repair request",
+      "titlePersian": "TOEIC: پیگیری گارانتی و تعمیر دستگاه",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "TOEIC Listening",
+      "descriptionPersian": "بررسی اعتبار گارانتی، شرح عیب دستگاه و انتخاب بین تعمیر رایگان یا تعویض.",
+      "culturalTipPersian": "در سؤالات گارانتی همیشه به تاریخ خرید و «proof of purchase» (رسید خرید) توجه کنید.",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "english": "Hi, my espresso machine stopped heating water, and it's only eight months old.",
+          "persian": "سلام، دستگاه اسپرسوسازم دیگر آب را گرم نمی‌کند و فقط هشت ماه از خریدش گذشته.",
+          "ipa": "/ˈhiːtɪŋ ˈwɔːtə/",
+          "tip": "ذکر عمر دستگاه نشان می‌دهد احتمالاً شامل گارانتی است.",
+          "keyWords": [
+            "stopped heating"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Oh dear, that shouldn't happen! Do you still have proof of purchase?",
+          "persian": "اوه، نباید چنین اتفاقی می‌افتاد! هنوز رسید خرید را دارید؟",
+          "ipa": "/pruːf əv ˈpɜːtʃəs/",
+          "tip": "«proof of purchase» مدرک رسمی خرید مثل فاکتور یا رسید است.",
+          "keyWords": [
+            "proof of purchase"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Yes, I bought it online last September and have the digital receipt.",
+          "persian": "بله، سپتامبر گذشته آنلاین خریدمش و رسید دیجیتال دارم.",
+          "ipa": "/ˈdɪdʒɪtəl rɪˈsiːt/",
+          "tip": "رسید ایمیلی امروزه در همه گارانتی‌ها معتبر است.",
+          "keyWords": [
+            "digital receipt"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Brilliant—it's well inside our two-year manufacturer warranty.",
+          "persian": "عالی؛ کاملاً داخل گارانتی دوساله سازنده است.",
+          "ipa": "/ˌmænjʊˈfæktʃərə ˈwɒrənti/",
+          "tip": "«warranty» ضمانت رسمی تعمیر یا تعویض کالا است.",
+          "keyWords": [
+            "warranty"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Great! How long does the repair usually take?",
+          "persian": "عالی! تعمیر معمولاً چقدر طول می‌کشد؟",
+          "ipa": "/rɪˈpɛə/",
+          "tip": "پرسش رایج قبل از ارسال دستگاه.",
+          "keyWords": [
+            "repair"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Around five working days after our service centre receives it.",
+          "persian": "حدود پنج روز کاری پس از اینکه مرکز خدمات تحویلش بگیرد.",
+          "ipa": "/ˈwɜːkɪŋ deɪz/",
+          "tip": "اعلام زمان شفاف انتظار مشتری را مدیریت می‌کند.",
+          "keyWords": [
+            "working days"
+          ]
+        },
+        {
+          "speaker": "Customer",
+          "english": "Do I need to pay for return shipping?",
+          "persian": "آیا لازم است هزینه ارسال برگشت را خودم بدهم؟",
+          "ipa": "/rɪˈtɜːn ˈʃɪpɪŋ/",
+          "tip": "در گارانتی معتبر معمولاً ارسال دوطرفه رایگان است.",
+          "keyWords": [
+            "return shipping"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Not at all—I'm emailing you a prepaid shipping label right now.",
+          "persian": "اصلاً نه؛ همین الان یک برچسب ارسال پیش‌پرداخت‌شده برایتان ایمیل می‌کنم.",
+          "ipa": "/ˌpriːˈpeɪd ˈleɪbəl/",
+          "tip": "«prepaid label» یعنی هزینه پست از قبل توسط شرکت پرداخت شده.",
+          "keyWords": [
+            "prepaid shipping label"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_listening_part_1_l1_accommodation_enquiry",
+      "title": "IELTS Part 1: Accommodation enquiry",
+      "titlePersian": "IELTS Part 1: استعلام اقامتگاه دانشجویی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Listening",
+      "descriptionPersian": "تمرین واقعی سبک بخش اول آیلتس: نام، شماره تلفن، کرایه هفتگی، ودیعه و تاریخ ورود.",
+      "culturalTipPersian": "در بخش ۱ آیلتس همیشه مراقب هجی نام‌ها، اعداد شبیه به هم (15 vs 50) و کلمات جایگزین (weekly vs monthly) باشید.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "english": "Good morning, Maple Student Housing. How can I help you?",
+          "persian": "صبح بخیر، مسکن دانشجویی میپل. چطور می‌توانم کمکتان کنم؟",
+          "ipa": "/ˈhaʊzɪŋ/",
+          "tip": "در مکالمات آیلتس معرفی دقیق نام مجموعه شنیده می‌شود.",
+          "keyWords": [
+            "Student Housing"
+          ]
+        },
+        {
+          "speaker": "Student",
+          "english": "Hello, I'm calling about the furnished studio advertised on Oak Avenue.",
+          "persian": "سلام، درباره سوئیت مبله آگهی‌شده در خیابان اوک تماس می‌گیرم.",
+          "ipa": "/ˈfɜːnɪʃt ˈstjuːdiəʊ/",
+          "tip": "دقت کنید آدرس خیابان و نام شهر ممکن است جای خالی آزمون باشد.",
+          "keyWords": [
+            "furnished studio"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Yes, that's still available! Rent is one hundred and eighty pounds per week.",
+          "persian": "بله، هنوز خالی است! اجاره هفتگی صدوهشتاد پوند است.",
+          "ipa": "/pə wiːk/",
+          "tip": "دقت کنید در بریتانیا اجاره دانشجویی معمولاً هفتگی اعلام می‌شود.",
+          "keyWords": [
+            "per week"
+          ]
+        },
+        {
+          "speaker": "Student",
+          "english": "Does that include electricity and fast broadband?",
+          "persian": "آیا این شامل برق و اینترنت پرسرعت هم می‌شود؟",
+          "ipa": "/ˈbrɔːdbænd/",
+          "tip": "در انگلیسی بریتانیایی به اینترنت ثابت خانگی «broadband» می‌گویند.",
+          "keyWords": [
+            "electricity",
+            "broadband"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Broadband and water are included; electricity is metered separately.",
+          "persian": "اینترنت و آب حساب شده‌اند؛ برق با کنتور جدا محاسبه می‌شود.",
+          "ipa": "/ˈmiːtəd ˈsɛpərətli/",
+          "tip": "این تفاوت در سؤال‌های True/False بسیار کلیدی است.",
+          "keyWords": [
+            "metered separately"
+          ]
+        },
+        {
+          "speaker": "Student",
+          "english": "Got it. Is there a deposit required to reserve it?",
+          "persian": "متوجه‌ام. برای رزرو آن ودیعه‌ای لازم است؟",
+          "ipa": "/dɪˈpɒzɪt rɪˈkwaɪəd/",
+          "tip": "«required» یعنی لازم و اجباری.",
+          "keyWords": [
+            "deposit"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Yes, a refundable deposit of four weeks' rent. Could I take your full name?",
+          "persian": "بله، یک ودیعه قابل استرداد معادل چهار هفته اجاره. ممکن است نام کاملتان را داشته باشم؟",
+          "ipa": "/rɪˈfʌndəbəl/",
+          "tip": "«refundable» یعنی قابل بازگشت پس از پایان قرارداد.",
+          "keyWords": [
+            "refundable"
+          ]
+        },
+        {
+          "speaker": "Student",
+          "english": "Of course—it's Amir Rahimi, spelled R-A-H-I-M-I, moving in September twelfth.",
+          "persian": "البته؛ امیر رحیمی، با املای R-A-H-I-M-I، تاریخ ورود دوازدهم سپتامبر.",
+          "ipa": "/sɛpˈtɛmbə twɛlfθ/",
+          "tip": "تمرین هجی سریع نام و تاریخ دقیق کلید نمره کامل Part 1 است.",
+          "keyWords": [
+            "September"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_listening_part_1_l1_course_registration",
+      "title": "IELTS Part 1: Course registration",
+      "titlePersian": "IELTS Part 1: ثبت‌نام در دوره آموزشی",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Listening",
+      "descriptionPersian": "پرسش درباره تاریخ شروع، روزهای کلاس، هزینه کتاب، تخفیف دانشجویی و روش پرداخت.",
+      "culturalTipPersian": "در بخش ۱ آیلتس روی اعدادی که گوینده اصلاح می‌کند (مثلاً «Tuesday? No, sorry, Wednesday») فوق‌العاده تمرکز کنید.",
+      "lines": [
+        {
+          "speaker": "Advisor",
+          "english": "Good afternoon, City Arts Centre. Which workshop are you interested in?",
+          "persian": "عصر بخیر، مرکز هنری شهر. به کدام کارگاه علاقه‌مندید؟",
+          "ipa": "/ˈwɜːkʃɒp/",
+          "tip": "پرسش ساده برای شروع ثبت‌نام.",
+          "keyWords": [
+            "workshop"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Hi, I'd like to enrol in the beginner digital photography course.",
+          "persian": "سلام، می‌خواهم در دوره مقدماتی عکاسی دیجیتال ثبت‌نام کنم.",
+          "ipa": "/ɪnˈrəʊl/",
+          "tip": "در انگلیسی بریتانیایی «enrol» با یک L و آمریکایی «enroll» با دو L نوشته می‌شود.",
+          "keyWords": [
+            "enrol",
+            "photography"
+          ]
+        },
+        {
+          "speaker": "Advisor",
+          "english": "Lovely choice! It runs for eight weeks on Tuesday evenings from six to eight.",
+          "persian": "انتخاب عالی! هشت هفته عصر سه‌شنبه‌ها از ساعت شش تا هشت برگزار می‌شود.",
+          "ipa": "/ˈtjuːzdeɪ ˈiːvnɪŋz/",
+          "tip": "ثبت دقیق مدت‌زمان (8 weeks) و روز هفته.",
+          "keyWords": [
+            "eight weeks",
+            "Tuesday"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Oh, is the Saturday morning class already full?",
+          "persian": "اوه، آیا کلاس صبح شنبه از قبل پر شده است؟",
+          "ipa": "/ˈɔːlrɛdi fʊl/",
+          "tip": "شنیدن دلیل تغییر انتخاب نکته رایج آیلتس است.",
+          "keyWords": [
+            "Saturday morning"
+          ]
+        },
+        {
+          "speaker": "Advisor",
+          "english": "Wait—let me double-check. Actually one spot just opened on Saturday at ten!",
+          "persian": "صبر کنید دوباره چک کنم. اتفاقاً همین الان یک جای خالی شنبه ساعت ده باز شد!",
+          "ipa": "/wʌn spɒt/",
+          "tip": "اینجا پاسخ نهایی شنبه ساعت ده است!",
+          "keyWords": [
+            "one spot"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Oh brilliant, I'll take that! How much is the total fee?",
+          "persian": "اوه عالی، همان را برمی‌دارم! هزینه کل چقدر است؟",
+          "ipa": "/ˈtəʊtəl fiː/",
+          "tip": "«total fee» مجموع شهریه است.",
+          "keyWords": [
+            "total fee"
+          ]
+        },
+        {
+          "speaker": "Advisor",
+          "english": "It's one hundred and forty pounds, including printed notes, or one hundred twenty with a student card.",
+          "persian": "صدوچهل پوند با جزوه چاپی، یا صدوبیست پوند با کارت دانشجویی.",
+          "ipa": "/ˈstjuːdənt kɑːd/",
+          "tip": "دقت کنید کدام قیمت شامل شرایط فرد است.",
+          "keyWords": [
+            "student card"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "I do have a valid student ID! Please book me under Sara Nouri.",
+          "persian": "من کارت دانشجویی معتبر دارم! لطفاً به نام سارا نوری ثبت کنید.",
+          "ipa": "/ˈvælɪd/",
+          "tip": "«valid» یعنی معتبر و منقضی‌نشده.",
+          "keyWords": [
+            "valid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo_ielts_listening_part_1_l1_booking_a_tour",
+      "title": "IELTS Part 1: Booking a weekend tour",
+      "titlePersian": "IELTS Part 1: رزرو تور گردشگری آخر هفته",
+      "level": "B1",
+      "accent": "🇬🇧 UK",
+      "languageTag": "en-GB",
+      "category": "Conversation",
+      "topic": "IELTS Listening",
+      "descriptionPersian": "ثبت تعداد نفرات، انتخاب تور روزانه، محدودیت غذایی، محل سوار شدن و کد رزرو.",
+      "culturalTipPersian": "در مکالمات رزرو آیلتس، همیشه حواستان به «allergies / dietary needs» و «pickup point» باشد.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "english": "Green Valley Tours, how may I help you plan your trip?",
+          "persian": "تورهای گرین ولی، چطور می‌توانم در برنامه‌ریزی سفرتان کمک کنم؟",
+          "ipa": "/plæn jɔː trɪp/",
+          "tip": "شروع استاندارد بخش ثبت سفارش تلفنی.",
+          "keyWords": [
+            "plan your trip"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Hi, I'd like to book the coastal castle day tour for three adults.",
+          "persian": "سلام، می‌خواهم تور یک‌روزه قلعه ساحلی را برای سه بزرگسال رزرو کنم.",
+          "ipa": "/θriː ˈædʌlts/",
+          "tip": "دقت به تعداد دقیق افراد (3 adults).",
+          "keyWords": [
+            "three adults"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Wonderful! We have departures on Friday and Sunday this week.",
+          "persian": "عالی! این هفته جمعه و یکشنبه حرکت داریم.",
+          "ipa": "/dɪˈpɑːtʃəz/",
+          "tip": "«departure» تاریخ یا ساعت حرکت تور است.",
+          "keyWords": [
+            "departures"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Sunday works best for us—what time does the coach pick up?",
+          "persian": "یکشنبه برای ما بهتر است؛ اتوبوس تور چه ساعتی سوار می‌کند؟",
+          "ipa": "/kəʊtʃ pɪk ʌp/",
+          "tip": "در انگلیسی بریتانیایی به اتوبوس مسافرتی «coach» می‌گویند.",
+          "keyWords": [
+            "coach",
+            "pick up"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Pickup is at eight-fifteen sharp outside the Central Library entrance.",
+          "persian": "سوار شدن رأس ساعت هشت و ربع بیرون ورودی کتابخانه مرکزی است.",
+          "ipa": "/eɪt ˌfɪfˈtiːn ʃɑːp/",
+          "tip": "«sharp» یعنی دقیقاً سر ساعت بدون تأخیر.",
+          "keyWords": [
+            "sharp",
+            "Central Library"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Great. Does lunch cater for vegetarian guests?",
+          "persian": "عالی. آیا ناهار گزینه گیاهی هم دارد؟",
+          "ipa": "/ˈkeɪtə fə/",
+          "tip": "«cater for» یعنی پاسخگوی نیاز غذایی خاص بودن.",
+          "keyWords": [
+            "cater for",
+            "vegetarian"
+          ]
+        },
+        {
+          "speaker": "Agent",
+          "english": "Yes, just let me note that down—one vegetarian meal, or more?",
+          "persian": "بله، بگذارید یادداشت کنم؛ یک غذای گیاهی یا بیشتر؟",
+          "ipa": "/nəʊt ðæt daʊn/",
+          "tip": "مکث و تأیید دقیق عدد.",
+          "keyWords": [
+            "note that down"
+          ]
+        },
+        {
+          "speaker": "Caller",
+          "english": "Just one, thank you! Could you confirm my booking reference number?",
+          "persian": "فقط یکی، ممنون! می‌توانید شماره پیگیری رزرو را تأیید کنید؟",
+          "ipa": "/ˈrɛfərəns ˈnʌmbə/",
+          "tip": "تکرار آهسته حروف و اعداد شماره رزرو.",
+          "keyWords": [
+            "reference number"
+          ]
+        }
+      ]
+    }
+  ]
+}
